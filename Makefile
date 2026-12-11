@@ -16,6 +16,7 @@ datos:
 	$(PY) scripts/generar_lean.py
 	$(PY) scripts/generar_lean_transitorios.py
 	$(PY) scripts/verificar_fragmentos.py
+	$(PY) scripts/readme_assets.py
 
 lean:
 	lake build

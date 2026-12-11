@@ -1,66 +1,66 @@
-<div align="center">
+<p align="center">
+  <img src="assets/lean.png" width="260" alt="LEANstitución Mexicana: a styrofoam cup of the CPEUM, 1917 / 2026, decide +kernel">
+</p>
 
-<img src="assets/lean.png" alt="LEANstitución Mexicana" width="260">
+<h1 align="center">LEANstitución Mexicana</h1>
 
-# LEANstitución Mexicana
+<p align="center">
+  The Constitution of Mexico, 1917 to 2026, written as a <a href="https://lean-lang.org">Lean 4</a> program.<br>
+  Quotes, dates and every percentage below are checked by Lean's kernel. This is what it found.
+</p>
 
-### La Constitución Política de los Estados Unidos Mexicanos, compilada.
-### Con warnings.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tiles-dark.svg">
+  <img src="assets/tiles-light.svg" width="100%" alt="30.8% of the text is spent; Art. 94 contradicts Art. 97, proved by the kernel; 602 reform transitories, 73.9% of them spent; 12 typos marked (sic) in the official text">
+</picture>
 
-[![Lean 4](https://img.shields.io/badge/Lean-4-blue?logo=lean)](https://lean-lang.org)
-[![Mathlib](https://img.shields.io/badge/Mathlib-no-lightgrey)](#cómo-funciona)
-[![sorry](https://img.shields.io/badge/sorry-0-brightgreen)](#cómo-funciona)
-[![código muerto](https://img.shields.io/badge/texto%20gastado-30.8%25-orange)](#el-número-código-muerto)
-[![contradicciones](https://img.shields.io/badge/contradicciones%20demostradas-1-red)](#hallazgos)
-[![texto](https://img.shields.io/badge/texto-DOF%2007--10--2026-green)](https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf)
-[![CI](https://github.com/AlejoReyna/LEANstitucion_Mexicana/actions/workflows/ci.yml/badge.svg)](.github/workflows/ci.yml)
+## What is wrong with it
 
-*416 páginas · 136 artículos · 1,661 unidades · 602 transitorios de reforma · 220 fechas de reforma · 1 kernel que no negocia*
+### A third of it is spent
 
-</div>
+30.8% of the CPEUM's 130,225 words (40,067) are spent: they regulate things that already happened.
 
----
+- **The articles are clean.** Only 2.7% of arts. 1 to 136 and the 1917 transitories is spent: 22 "Se deroga." stubs, the 19 transitories of 1917, and one paragraph overridden by a later reform.
+- **The transitories are not.** Every reform decree ships with its own transitory articles, and the Cámara de Diputados prints all of them at the end of the official text. There are **602 of them from 159 decrees**, and **73.9%** of their words are spent. They are migration scripts that ran once and stayed in the repo.
 
-## ¿Qué es esto?
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/text-dark.svg">
+  <img src="assets/text-light.svg" width="100%" alt="Stacked bar of the 130,225 words: 58.9% articles in force, 1.7% articles spent, 10.3% transitories in force, 29.1% transitories spent. Reform transitory words by presidential term: Salinas 1,041 (98.0% spent), Zedillo 3,946 (94.9%), Fox 1,799 (83.0%), Calderón 4,344 (95.0%), Peña Nieto 23,596 (78.7%), López Obrador 11,305 (53.6%), Sheinbaum 5,284 (55.0%)">
+</picture>
 
-**LEANstitución Mexicana** es una formalización en [Lean 4](https://lean-lang.org) de la
-CPEUM (texto vigente al **DOF 07-10-2026**), inspirada en
-[chiLEAN](https://github.com/maria-rcks/chiLEAN) y *leanvidhan*.
+The confidence band is **29.3% to 35.2%**. 208 of the 602 transitories were classified by reading them one by one, and 57 of those readings are uncertain. The kernel recomputes the total as if every uncertain reading were wrong, first in one direction and then in the other.
 
-La idea es tratar la Constitución como lo que, en la práctica, es: **un código fuente de
-1917 con más de cien años de parches encima**, mantenido por cientos de contribuidores que
-nunca corrieron los tests. Aquí nos encargamos de correrlos:
+<details>
+<summary><b>How the 602 transitories were classified</b></summary>
 
-- 🪦 **Código muerto**: transitorios vencidos, fracciones "Se deroga." que siguen ocupando
-  su lugar, párrafos que otra reforma ya dejó sin efecto.
-- 💥 **Contradicciones**: textuales *y* lógicas, demostradas por el kernel de Lean, no por
-  un ensayo de opinión.
-- 🧟 **Punteros colgantes**: referencias a instituciones que ya no existen.
-- 📜 **Historia**: cada unidad lleva sus fechas de reforma; la Constitución como `git log`.
+| Class | Transitories | Words | Example |
+| - | -: | -: | - |
+| Done | 191 | 4,492 | "entrará en vigor al día siguiente de su publicación" |
+| Expired or overridden | 308 | 33,420 | "el Congreso … en un plazo de 180 días" (from 2015) |
+| In force | 103 | 13,403 | judicial elections of 2028; Infonavit loans; "derechos laborales serán respetados" |
 
-El alcance es **sólo la Constitución**. No hay leyes secundarias, jurisprudencia ni
-tratados. Un solo archivo fuente, lo más limpio posible.
+- **394 by rules**, such as "enters into force the next day" or "within 180 days". The kernel audits every rule-based date against the cut-off and against the decree's own publication date.
+- **208 by reading**, each with a written reason in [`data/revision/transitorios_manual.json`](data/revision/transitorios_manual.json). 192 are the ones no rule could decide. The other 16 are rule decisions that a pre-publication audit of all 245 non-trivial rule cases found wrong, all in the same direction: the rule took the *first* deadline and missed that the same transitory runs to 2028 or 2033. Fixing them moved the figure from 35.4% to 30.8%.
+- Of the deadlines that expired, **79 were addressed to the Congreso de la Unión**. Whether Congress met them is not checked yet.
 
-> **Qué *no* es esto.** No es asesoría jurídica ni una tesis sobre cómo deben resolverse estas
-> tensiones. Un teorema que dice "ninguna presidencia satisface el art. 94 y el art. 97 a la
-> vez" es un hecho sobre el **texto**. Cómo lo aplica la Corte es otra historia (spoiler:
-> *lex posterior*).
+What the reading found:
 
----
+- **The Federal District's laws are still alive.** A 2016 transitory keeps "the norms applicable to the Distrito Federal" in force until they are replaced. The *Código Civil para el Distrito Federal* still governs Mexico City.
+- **Deadlines waiting for laws that never came.** The general laws on civil registries and on civic justice (both 2017) had deadlines, and the deadlines passed. Chile's version is the transitory still waiting for the Mining Code of 1983.
 
-## Hallazgos
+</details>
 
-Cada hallazgo tiene su archivo en `Leanstitucion/Hallazgos/`. Están citados *verbatim*, y el
-kernel comprueba la cita: lee la Constitución carácter por carácter.
+### It contradicts itself
 
-### 💥 1. Art. 94 ⟂ Art. 97: la presidencia de la Corte dura 2 años. También 4.
+**Art. 94 vs Art. 97. The Supreme Court presidency lasts two years. It also lasts four.**
 
-| | Art. 94, párr. 3 | Art. 97 |
-|---|---|---|
-| **Texto** | "La presidencia de la Corte se renovará **cada dos años** de manera rotatoria en función del número de votos que obtenga cada candidatura en la elección respectiva" | "**Cada cuatro años**, el **Pleno elegirá** de entre sus miembros al Presidente … el cual no podrá ser reelecto para el período inmediato posterior." |
-| **Última reforma** | DOF **02-06-2026** | ~1994. Nadie lo ha tocado desde entonces. |
+| | Art. 94, para. 3 | Art. 97 |
+| - | - | - |
+| **Text** | "La presidencia de la Corte se renovará **cada dos años** de manera rotatoria en función del número de votos que obtenga cada candidatura" | "**Cada cuatro años**, el **Pleno elegirá** de entre sus miembros al Presidente … el cual no podrá ser reelecto para el período inmediato posterior." |
+| **Says** | every two years, rotating by popular vote count | every four years, elected by the full court |
+| **Last touched** | DOF 02-06-2026 | DOF 31-12-1994 (the 2024 reform edited Art. 97 and left this paragraph alone) |
 
-Dos reformas judiciales (2024 y 2026) parcharon el 94. Ninguna hizo `grep "Presidente de la Suprema Corte"`.
+Two judicial reforms (2024 and 2026) patched Art. 94. Neither ran `grep "Presidente de la Suprema Corte"`.
 
 ```lean
 theorem art94_art97_inconsistentes :
@@ -70,29 +70,17 @@ theorem art94_art97_inconsistentes :
   exact absurd h (by decide)
 ```
 
-Se reduce a `2 = 4`. El mecanismo también choca por separado (votación popular contra
-elección interna del Pleno): hay un segundo teorema para quien quiera defender
-"presidencias de duración flexible".
+It reduces to `2 = 4`. A second theorem shows the mechanisms clash too (popular vote vs election by the full court), for anyone who wants to defend a flexible term. In practice the later rule wins (*lex posterior*). The text still says both. [`PresidenciaSCJN.lean`](Leanstitucion/Hallazgos/PresidenciaSCJN.lean)
 
-### 🧟 2. El Distrito Federal no murió: lo aliasaron
+### It points at things that no longer exist
 
-La reforma CDMX (DOF 29-01-2016) no reescribió las menciones al DF. Añadió el **Transitorio
-Décimo Cuarto**: *"todas las referencias … al Distrito Federal, deberán entenderse hechas a la
-Ciudad de México"*. En otras palabras:
+**The Distrito Federal did not die. It was aliased.** The 2016 Mexico City reform did not rewrite the mentions of the DF. It added a transitory saying every reference to the Distrito Federal "shall be understood as made to the Ciudad de México":
 
 ```c
 #define DISTRITO_FEDERAL CIUDAD_DE_MEXICO  /* TODO(2016): refactor */
 ```
 
-Diez años después quedan **6 unidades vivas** que dicen "Distrito Federal" (arts. 26, 73 ×3,
-79, 109). El alias las salva casi a todas. A una no:
-
-> **Art. 73, fr. VIII, 2o.**: "El Jefe de Gobierno informará igualmente a la **Asamblea
-> Legislativa del Distrito Federal**, al rendir la cuenta pública."
-
-Con el alias se lee "Asamblea Legislativa de la Ciudad de México", y ese órgano **nunca
-existió**: desde el 17-09-2018 se llama *Congreso de la Ciudad de México*. Es un puntero
-colgante producido por el preprocesador.
+Ten years later, 6 provisions in force still say "Distrito Federal". The alias saves all but one. **Art. 73, fr. VIII, 2o.** still has the head of government report to the "Asamblea Legislativa del Distrito Federal". Through the alias that reads "Asamblea Legislativa de la Ciudad de México", a body that **never existed**: since 2018 it is the *Congreso de la Ciudad de México*. A dangling pointer, produced by the preprocessor. [`DistritoFederal.lean`](Leanstitucion/Hallazgos/DistritoFederal.lean)
 
 ```lean
 theorem ALDF_puntero_colgante :
@@ -100,301 +88,80 @@ theorem ALDF_puntero_colgante :
     existe (aliasCDMX .asambleaLegislativaDF) corte = false := by decide
 ```
 
-### 🏁 3. La condición de carrera de enero de 2016
+**A race condition in January 2016.** The UMA paragraph (Art. 26-B) was published on 27-01-2016 and says "Distrito Federal". The Mexico City reform came out on 29-01-2016. Two PRs merged 48 hours apart: the first was born naming an entity with two days to live.
 
-El párrafo de la UMA (art. 26-B) se publicó el **27-01-2016** y escribe "Distrito Federal".
-La reforma CDMX salió el **29-01-2016**. Fueron dos PRs mergeados con 48 horas de diferencia:
-el primero nació hablando de una entidad a la que le quedaban dos días de vida.
+<details>
+<summary><b>12 typos kept on purpose, 22 tombstones, and the 1917 setup script</b></summary>
 
-### 🐛 4. Doce `(sic)`: WONTFIX oficial
+The Cámara de Diputados keeps **12 errata** marked `(sic DOF …)`, with the date each one was born. Three shipped in 1917. [`Sic.lean`](Leanstitucion/Hallazgos/Sic.lean)
 
-La Cámara de Diputados conserva **12 erratas** marcadas con `(sic DOF …)`, la fecha en que
-nacieron incluida. Tres vienen de fábrica (1917). Lo mejor de la colección:
-
-| Art. | Errata | Abierta desde |
-|---|---|---|
-| 47 | "El Estado **del** (sic) Nayarit" | 1917 (109 años) |
+| Art. | Typo | Open since |
+| - | - | - |
+| 47 | "El Estado **del** (sic) Nayarit" | 1917 (109 years) |
 | 72 | "discutido de nuevo por ésta**,,**" | 1917 |
 | 123 | "**dosicentos** habitantes" | 1978 |
 | 28 | "asociaciones … de **beneficiencia**" | 1993 |
 | 90 | "**La** (sic) **leyes** determinarán" | 2007 |
 
-### 🪦 5. El cementerio: 22 lápidas "Se deroga."
+**22 "Se deroga." stubs.** Repealing does not delete: the stub stays so nothing gets renumbered, because secondary laws cite fractions by number. A kernel does not reuse syscall numbers for the same reason. Art. 27 holds six of them, from the 1992 land reform. [`Derogados.lean`](Leanstitucion/Hallazgos/Derogados.lean)
 
-Derogar no borra: queda la lápida para no renumerar, porque las leyes secundarias citan
-fracciones por número. Es la misma razón por la que un kernel no reutiliza números de syscall.
-El **art. 27** es el panteón principal: X, XI, XII, XIII, XIV y XVI (≈10 % de sus unidades),
-cortesía de la reforma agraria de 1992.
+**The 19 transitories of 1917 are still printed.** "Congress shall elect the Justices of the Supreme Court … in the month of May" (of 1917). "The Ministry of Justice is abolished." 2,056 words of `setup.sh`, still in the repo a century later. The fourteenth was *amended* in 1921: a hotfix to a migration script that had already run.
 
-### ⚰️ 6. Los 19 transitorios de 1917 siguen impresos
+**`git log` trivia.** Art. 73 (powers of Congress) has 74 distinct reform dates and 103 provisions, and never repeals anything: it appends `XXIX-A`, `XXIX-B` … `XXIX-Z`. 18 articles are untouched since 1917, including Art. 136: "This Constitution shall not lose its force and vigor…". The only test that never failed.
 
-"El Congreso de la Unión elegirá a los Magistrados de la Suprema Corte … en el mes de mayo"
-(de 1917). "Queda suprimida la Secretaría de Justicia." Son **2,056 palabras** de
-`setup.sh` que siguen en el repo un siglo después. Dato curioso: al Decimocuarto lo
-*reformaron* en 1921. Hubo un hotfix a un script de migración que ya había corrido.
+</details>
 
-### 📈 7. Los datos de `git log`
+The full list, including findings not yet proved, is in [`docs/HALLAZGOS.md`](docs/HALLAZGOS.md) (in Spanish).
 
-- **Art. 73** (facultades del Congreso): **74 fechas de reforma distintas** y 103 unidades.
-  Nunca deroga nada: agrega `XXIX-A`, `XXIX-B` … `XXIX-Z`. Es el *god object* de la CPEUM.
-- **18 artículos intactos desde 1917**, entre ellos el **136**: "Esta Constitución no perderá
-  su fuerza y vigor…". El único test que nunca ha fallado.
-- **50.2 %** de las palabras del PDF oficial son *transitorios de decretos de reforma*: la
-  mitad del documento es el changelog. Y de esos transitorios, el **73.9 %** ya está gastado
-  (ver abajo).
+## How it works
 
-> Lista completa, incluidos los hallazgos pendientes de demostrar: [`docs/HALLAZGOS.md`](docs/HALLAZGOS.md).
+1. `scripts/descargar_cpeum.py` downloads the official PDF from the Cámara de Diputados and records its SHA-256.
+2. `scripts/extraer_texto.py` and `scripts/segmentar.py` split it into 136 articles, 1,661 provisions with their DOF reform dates, and 159 reform decrees with 602 transitories.
+3. `scripts/escanear_codigo_muerto.py` and `scripts/transitorios.py` classify every provision, then apply the hand readings from `data/revision/`.
+4. `scripts/generar_lean.py` and `scripts/generar_lean_transitorios.py` write it all as Lean. Text enters the kernel as a `List Nat` of code points, built at elaboration time by `txt!"…"`, so "Art. 97 says *Cada cuatro años*" is a subsequence search the kernel decides.
+5. `lake build` checks every quote against the text, audits every date, and proves every count and percentage in this README.
 
----
+No Mathlib, no `sorry`, no `native_decide`, no custom axioms. Main theorems use no axioms, or only `propext`.
 
-## El número: código muerto
-
-### TL;DR: el **30.8 %** del texto de la CPEUM está gastado (banda de confianza: 29.3 %–35.2 %).
-
-**Definición** (la misma de [chiLEAN](https://github.com/maria-rcks/chiLEAN)): una palabra está
-*gastada* si regula algo que ya ocurrió. Eso incluye transitorios con el plazo vencido o el efecto
-consumado, normas superadas por otra posterior y fracciones derogadas. No es un juicio de valor: un
-transitorio que dice "entrará en vigor al día siguiente" hizo su trabajo y está gastado igual. Las
-menciones a instituciones extintas (DF, ALDF) son **referencias rotas**, otra categoría, y no
-entran en el porcentaje.
-
-Medido en palabras sobre todo el texto normativo: arts. 1–136, los 19 transitorios de 1917 y los
-**602 transitorios de los 159 decretos de reforma** que trae el PDF (DOF 1993→). Las anotaciones
-"Párrafo reformado DOF…" quedan fuera, porque son changelog y no código.
-
-| Capa | Palabras | Gastado | Banda |
-|---|---:|---:|---|
-| Articulado + transitorios 1917 | 78,910 | **2.73 %** | — |
-| Transitorios de reforma | 51,315 | **73.88 %** | 70.17 %–85.12 % |
-| **CPEUM completa** | **130,225** | **30.76 %** | **29.30 %–35.19 %** |
-
-El articulado está bastante limpio. La mugre se acumula en los transitorios, que son scripts de
-migración: corren una vez y luego se quedan impresos para siempre.
-
-#### Articulado
-
-| Categoría | Unidades | Palabras | |
-|---|---:|---:|---|
-| Derogadas ("Se deroga.") | 22 | 67 | lápidas |
-| Vencidas (transitorios 1917) | 19 | 2,056 | `setup.sh` de hace un siglo |
-| Sombreadas (art. 97 presidencia) | 1 | 32 | `if (false)` |
-| *Referencias rotas* (citan DF/ALDF) | 6 | 731 | vivas, con un puntero roto dentro (no cuentan como gastadas) |
-
-#### Transitorios de reforma
-
-Los 602 se clasificaron en dos pasadas. **394 por reglas** ("entrará en vigor al día siguiente",
-"en un plazo de 180 días"…). **208 por lectura, uno por uno**, cada uno con su razón en
-[`data/revision/transitorios_manual.json`](data/revision/transitorios_manual.json): los 192 que
-ninguna regla resolvía y 16 donde la regla se equivocaba.
-
-**Auditoría antes de publicar el número (11-12-2026).** Se releyeron a mano los 245 transitorios no
-triviales que había clasificado una regla. 16 estaban mal, todos en la misma dirección: la regla
-tomaba el *primer* plazo ("dentro de los 180 días…") e ignoraba que el mismo transitorio fija
-periodos hasta 2028 o 2033 (reforma judicial de 2024), la Fuerza Armada en seguridad pública hasta
-2028, o reglas permanentes (Fondo Mexicano del Petróleo, *must-carry*, concesiones ferroviarias). El
-número bajó de 35.4 % a 30.8 %. También se cortaron dos firmas ("Sen. …, Rúbricas") que se habían
-colado como texto de transitorio.
-
-| Clase | Transitorios | Palabras | Ejemplo |
-|---|---:|---:|---|
-| Agotado | 191 | 4,492 | "entrará en vigor al día siguiente de su publicación" |
-| Vencido o superado | 308 | 33,420 | "el Congreso … en un plazo de 180 días" (de 2015) |
-| Vigente | 103 | 13,403 | elección judicial de 2028; créditos Infonavit; "derechos laborales serán respetados" |
-
-De los vencidos por regla, **133 tenían un plazo** y **79 de esos plazos se los ponían al Congreso
-de la Unión**.
-
-**La banda.** De las 208 lecturas, 57 tienen confianza media: por ejemplo, "¿siguen en trámite
-amparos de antes de 2011?". El kernel recalcula el total suponiendo que *todas* las dudosas están
-mal en una dirección y luego en la otra. Así sale el 29.3 %–35.2 %. Ninguna lectura la revisó un
-abogado; está escrito en el JSON y aquí.
-
-**Lo que encontró la lectura:**
-- **Las leyes del DF siguen vivas.** El transitorio de 2016 que dice "las normas … aplicables al
-  Distrito Federal continuarán aplicándose hasta que inicie la vigencia de aquellos que lo
-  sustituyan" está vigente: el *Código Civil para el Distrito Federal* sigue rigiendo en la CDMX.
-- **Otro `#define`.** El transitorio de la UMA (2016) dice que todas las menciones al salario
-  mínimo como unidad de cuenta "se entenderán referidas a la UMA". Es el mismo patrón de alias que
-  el del DF.
-- **Plazos esperando leyes que no llegaron.** Las leyes generales de registros civiles (2017) y de
-  justicia cívica (2017) tenían plazo, y el plazo venció. Es el equivalente mexicano del transitorio
-  chileno que sigue esperando el Código de Minería de 1983.
-- **Otra referencia rota.** Un transitorio de 2015 ordena a "la Asamblea Legislativa del Distrito
-  Federal" prever recursos para la justicia de adolescentes, cada año.
-
-chiLEAN reporta 48.0 % para Chile. México sale más limpio en el articulado, pero arrastra 602
-transitorios.
-
-> **Dos diferencias con chiLEAN que conviene tener presentes**
-> - En Chile las disposiciones transitorias son parte del texto constitucional. En México, los
->   transitorios de los decretos de reforma acompañan al decreto y la Cámara los compila al final.
->   Si se excluyen del universo, lo gastado baja a **2.7 %** del articulado.
-> - "Gastado" mide el *texto*, no todos sus *efectos*. Un transitorio como "los juicios iniciados
->   antes continuarán conforme a la ley anterior" puede seguir rigiendo casos pendientes
->   (ultraactividad). La lectura los dejó como vigentes cuando el proceso podía seguir abierto;
->   el clasificador por reglas no hace esa distinción.
-
-#### Qué hace el kernel aquí
-
-La clasificación es humana o heurística (Python y lectura). El kernel hace dos cosas:
-
-1. **La aritmética.** Las sumas, los porcentajes y la banda de confianza sobre las 2,263 entradas.
-2. **La auditoría de fechas.** Comprueba que cada transitorio "vencido" tenga su límite antes del
-   corte, que cada "vigente" lo tenga después y que ningún límite sea anterior a su propio decreto.
+The kernel audit has already paid for itself. On its first run `fechas_coherentes` **failed**: the classifier was reading "según Decreto publicado el 3 de octubre de 1990" as a deadline, and marking transitories expired by dates older than their own decree. The build stayed red until the bug was fixed.
 
 ```lean
 theorem fechas_coherentes : transitorios.all Transitorio.coherente = true := by decide +kernel
 
 theorem pct_documento :
     puntosBasicos gastadoDocumento palabrasDocumento = 3076 ∧
-    puntosBasicos gastadoDocumentoMin palabrasDocumento = 3396 ∧
-    puntosBasicos gastadoDocumentoMax palabrasDocumento = 3734 := by decide +kernel
+    puntosBasicos gastadoDocumentoMin palabrasDocumento = 2930 ∧
+    puntosBasicos gastadoDocumentoMax palabrasDocumento = 3519 := by decide +kernel
 ```
 
-> 🐛 **La auditoría ya se pagó sola.** En la primera corrida, `fechas_coherentes` **falló**. El
-> clasificador tomaba fechas como "según Decreto publicado el 3 de octubre de 1990" como si fueran
-> plazos y declaraba vencidos transitorios por fechas anteriores a su propia publicación. El kernel
-> no compiló hasta que se corrigió el bug. Esa es toda la tesis del proyecto en un commit.
+If the next reform moves any number, `lake build` fails and someone has to update the theorem. The diff of the Constitution becomes a diff of theorems.
 
-Si la próxima reforma mueve cualquier número, `lake build` falla y alguien tiene que actualizar el
-teorema. **El diff de la Constitución se vuelve un diff de teoremas.**
+## Run it
 
----
-
-## Cómo funciona
-
-```
- Cámara de Diputados (PDF, dominio público)
-        │  scripts/descargar_cpeum.py      → data/raw/AAAA-MM-DD/ + manifest con SHA-256
-        ▼
- texto plano                              scripts/extraer_texto.py
-        │  cuerpo.txt  |  decretos.txt
-        ▼
- artículos → unidades + anotaciones DOF   scripts/segmentar.py      → constitucion.json
-        │
-        ├─ escáner de código muerto        scripts/escanear_codigo_muerto.py
-        ├─ historial de reformas           scripts/historial_reformas.py
-        ▼
- Leanstitucion/Datos/Unidades.lean        scripts/generar_lean.py   (generado)
- Leanstitucion/Datos/Fragmentos.lean      (curado, verificado por scripts/verificar_fragmentos.py)
-        │
-        ▼
- kernel de Lean 4 ── Hallazgos/*.lean, Metricas/*.lean ── ✓ / ✗
-```
-
-### Tres decisiones de diseño
-
-**1. El texto entra al kernel como `List Nat`.** Los `String` de Lean están pensados para el
-compilador, y pedirle al kernel que razone sobre `"…".toList` equivale a pedirle que
-decodifique UTF-8 a mano. El elaborador `txt!"…"` convierte cada cita a puntos de código **en
-tiempo de elaboración**, así que el kernel recibe una lista literal de números. A partir de
-ahí, "el art. 97 dice *Cada cuatro años*" es una búsqueda de subsecuencia por recursión
-estructural, que se resuelve con `decide`.
-
-```lean
-theorem art97_dice_cuatro_anios :
-    art97_presidencia.dice (txt!"Cada cuatro años, el Pleno elegirá de entre sus miembros") = true := by
-  decide
-```
-
-**2. Las fechas son `Nat` con forma `AAAAMMDD`.** Es feo, pero el kernel compara `Nat` con GMP,
-así que *lex posterior* se demuestra en microsegundos.
-
-**3. Hay dos capas: anclaje textual y modelo lógico.** Primero se demuestra que el texto
-*dice* algo (búsqueda en `List Nat`). Después, sobre un modelo tipado de lo que dice
-(`Regla := ⟨2, .rotacionPorVotacionPopular⟩`), se demuestra la inconsistencia. El paso
-entre las dos capas, de "dice esto" a "significa esto", es la parte que hace un humano, y
-queda escrito en el docstring para que se pueda discutir en un PR.
-
-### Sin Mathlib
-
-Sólo el núcleo de Lean 4: `decide`, `omega`, `simp`, `rfl`. Probado con **Lean 4.36.0**. No depende de una biblioteca de 2 GB para probar que `2 ≠ 4`.
-Los teoremas principales no usan ningún axioma, o sólo `propext` (`#print axioms`) .
-
----
-
-## Estructura
-
-```
-leanstitucion-mexicana/
-├── README.md
-├── lakefile.toml · lean-toolchain
-├── Leanstitucion.lean                 # importa todo
-├── Main.lean                          # `lake exe reporte`
-├── Leanstitucion/
-│   ├── Core/
-│   │   ├── Fecha.lean                 # fechas DOF como Nat AAAAMMDD
-│   │   ├── Texto.lean                 # txt!"…", contiene, ocurrencias
-│   │   ├── Estructura.lean            # Unidad, Estado (vigente/derogada/vencida/sombreada/zombi)
-│   │   ├── Instituciones.lean         # registro con nacimiento/defunción, alias DF→CDMX
-│   │   ├── Transitorio.lean           # clases de transitorio + auditoría de fechas
-│   │   └── Reforma.lean               # decretos como parches sobre versiones
-│   ├── Datos/
-│   │   ├── Fragmentos.lean            # citas verbatim curadas
-│   │   ├── Unidades.lean              # GENERADO: 1,661 unidades (palabras, estado)
-│   │   └── Transitorios.lean          # GENERADO: 602 transitorios (fecha, clase, límite)
-│   ├── Hallazgos/
-│   │   ├── PresidenciaSCJN.lean       # 94 ⟂ 97
-│   │   ├── DistritoFederal.lean       # alias, puntero colgante, carrera de 2016
-│   │   ├── Sic.lean                   # las 12 erratas
-│   │   └── Derogados.lean             # el cementerio
-│   └── Metricas/
-│       ├── CodigoMuerto.lean          # % del articulado, calculado por el kernel
-│       └── Transitorios.lean          # 602 transitorios auditados + % total
-├── scripts/                           # pipeline en Python (sólo stdlib + pypdf)
-├── data/
-│   ├── raw/                           # (ignorado por git) PDFs descargados + manifest
-│   └── processed/                     # JSON y TXT derivados, versionados
-├── docs/HALLAZGOS.md                  # lista completa: demostrados y por investigar
-└── .github/workflows/ci.yml
-```
-
----
-
-## Uso
+Needs [elan](https://github.com/leanprover/elan) (Lean 4.36.0) and Python 3.10+ with `pypdf`.
 
 ```bash
-# Lean (vía elan)
-lake build                 # compila y verifica TODO; si un teorema falla, falla el build
-lake exe reporte           # imprime el resumen
-
-# Pipeline de datos (Python ≥ 3.10)
-python3 -m pip install -r requirements.txt
-python3 scripts/descargar_cpeum.py
-python3 scripts/extraer_texto.py data/raw/<fecha>/CPEUM.pdf
-python3 scripts/segmentar.py
-python3 scripts/escanear_codigo_muerto.py
-python3 scripts/historial_reformas.py
-python3 scripts/transitorios.py --muestra 10     # clasifica y muestra ejemplos por clase
-python3 scripts/generar_lean.py
-python3 scripts/generar_lean_transitorios.py
-python3 scripts/verificar_fragmentos.py
-# o simplemente:
-make datos && lake build
+lake build                         # check every quote, date and number
+lake exe reporte                   # print the summary
+make datos                         # rebuild data/ and the generated Lean from the PDF
+python3 scripts/readme_assets.py   # redraw the images in this README from data/
 ```
 
----
+## How it was made
 
-## Contribuir
+- Follows [chiLEAN](https://github.com/maria-rcks/chiLEAN), which did this for the Constitution of Chile, and [leanvidhan](https://github.com/Kuberwastaken/leanvidhan), for India. "Spent" uses chiLEAN's definition. One difference matters when comparing: in Chile the transitory provisions are part of the constitution itself. In Mexico they travel with each reform decree and the Cámara compiles them. Leave them out and the figure is 2.7%.
+- The text is the official compiled edition, last reform DOF 07-10-2026.
+- Quotes, dates and arithmetic are checked by the kernel. Whether a transitory is spent is a judgment: by rule for 394, by an AI-assisted reading for 208. No lawyer has reviewed the readings.
+- "Spent" measures the *text*, not all its *effects*. A transitory saying "cases already filed continue under the old law" can still govern pending cases. The reading kept those as in force when a case could still be open.
+- The images above are generated from `data/` by `scripts/readme_assets.py`.
 
-Ver [`CONTRIBUTING.md`](CONTRIBUTING.md). En corto:
+## Limits
 
-1. **Un hallazgo = un archivo** en `Hallazgos/`, con la cita verbatim en `Fragmentos.lean`, un teorema de
-   anclaje textual y, si aplica, un teorema lógico.
-2. **Cero `sorry`, cero `native_decide`, cero `axiom`.** Si el kernel no lo puede revisar, no es un
-   hallazgo; es una opinión, y va a `docs/HALLAZGOS.md` en la sección *Por investigar*.
-3. **Distingue "el texto dice" de "el texto significa".** El paso de uno a otro va en el docstring
-   y se discute en el PR.
-4. Humor sí, sarcasmo contra personas no. Nos reímos del texto, no de quien lo redactó.
+This is a model of the wording. It knows nothing about case law, the Supreme Court, or how practice resolves a clash. It is not an official edition and not legal advice.
 
----
+## Sources and license
 
-## Licencia
+Code and proofs: [Apache 2.0](LICENSE). Constitutional text: not subject to copyright (Ley Federal del Derecho de Autor, art. 14, fr. VIII), from the [Cámara de Diputados](https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf). See [NOTICE](NOTICE).
 
-Código: MIT. El texto de la Constitución es de dominio público (art. 14, fr. VII, Ley Federal
-del Derecho de Autor). Las fuentes son la Cámara de Diputados, el DOF y la SCJN.
-
-<div align="center">
-<sub>"Esta Constitución no perderá su fuerza y vigor, aun cuando por alguna rebelión se interrumpa su observancia." (Art. 136)<br>
-Tampoco la pierde por un <code>lake build</code> en rojo. Pero ayuda saberlo.</sub>
-</div>
+<p align="center"><sub>"Esta Constitución no perderá su fuerza y vigor, aun cuando por alguna rebelión se interrumpa su observancia." (Art. 136)<br>
+Nor does it lose it over a red <code>lake build</code>. But it helps to know.</sub></p>

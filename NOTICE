@@ -1,0 +1,31 @@
+LEANstitución Mexicana
+Copyright 2026 Alexis Alberto Reyna Sánchez
+
+This product includes software and formal proofs licensed under the
+Apache License, Version 2.0. See the LICENSE file for the full license text.
+
+-------------------------------------------------------------------------------
+Official legal text (public domain)
+-------------------------------------------------------------------------------
+
+The verbatim text of the Constitución Política de los Estados Unidos Mexicanos
+(CPEUM), its reform decrees and their transitory articles come from the
+compiled edition published by the Cámara de Diputados del H. Congreso de la
+Unión (last reform DOF 07-10-2026):
+
+  https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf
+
+Legislative texts are not protected by copyright in Mexico (Ley Federal del
+Derecho de Autor, art. 14, fr. VIII). This project claims no copyright over
+them and is not an official edition of the Cámara de Diputados, the Diario
+Oficial de la Federación or the Mexican State.
+
+-------------------------------------------------------------------------------
+Inspiration
+-------------------------------------------------------------------------------
+
+The idea of type-checking a constitution in Lean 4 and measuring its spent
+text follows chiLEAN (https://github.com/maria-rcks/chiLEAN), for the
+Constitution of Chile, and leanvidhan
+(https://github.com/Kuberwastaken/leanvidhan), for the Constitution of India.
+No code from either project is included here.
