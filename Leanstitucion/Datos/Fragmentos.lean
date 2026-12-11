@@ -11,6 +11,9 @@ los cortes de palabra del PDF reparados ("públi co" → "público"). Nada más 
 tal cual, en el texto descargado. Si una reforma lo cambia, el CI lo detecta.
 -/
 
+-- Las citas largas son listas literales de ~500 elementos.
+set_option maxRecDepth 10000
+
 namespace Leanstitucion.Datos
 
 def art94_p3 : Unidad where
@@ -49,7 +52,7 @@ def art73_XXIXW : Unidad where
   estado := .zombi
   texto := txt!"XXIX-W. Para expedir leyes en materia de responsabilidad hacendaria que tengan por objeto el manejo sostenible de las finanzas públicas en la Federación, los Estados, Municipios y el Distrito Federal, con base en el principio establecido en el párrafo segundo del artículo 25;"
 
-def art47 : Unidad where
+def art47_nayarit : Unidad where
   articulo := 47
   etiqueta := "párrafo único"
   texto := txt!"Artículo 47. El Estado del (sic DOF 05-02-1917) Nayarit tendrá la extensión territorial y límites que comprende actualmente el Territorio de Tepic."

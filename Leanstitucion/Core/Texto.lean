@@ -19,9 +19,9 @@ abbrev Texto := List Nat
 open Lean Elab Term in
 /-- `txt!"Cada cuatro años"` : `Texto`, ya desplegado a puntos de código. -/
 elab "txt!" s:str : term => do
-  let nat := mkConst ``Nat
-  let nil := mkApp (mkConst ``List.nil [levelZero]) nat
-  let cons := mkApp (mkConst ``List.cons [levelZero]) nat
+  let nat := Lean.mkConst ``Nat
+  let nil := mkApp (Lean.mkConst ``List.nil [Level.zero]) nat
+  let cons := mkApp (Lean.mkConst ``List.cons [Level.zero]) nat
   return s.getString.toList.foldr (fun c acc => mkApp2 cons (mkRawNatLit c.toNat) acc) nil
 
 namespace Texto
@@ -44,7 +44,7 @@ def ocurrencias (aguja : Texto) : Texto → Nat
 
 /-- De vuelta a `String`, sólo para imprimir. (No es instancia de `ToString` a propósito:
 `Texto` es `List Nat` y chocaría con la instancia de listas.) -/
-def aCadena (t : Texto) : String := (t.map Char.ofNat).asString
+def aCadena (t : Texto) : String := String.ofList (t.map Char.ofNat)
 
 theorem contiene_nil (s : Texto) : contiene [] s = true := by
   cases s <;> rfl

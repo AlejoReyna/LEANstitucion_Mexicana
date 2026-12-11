@@ -21,6 +21,8 @@ Estados:
 | D5 | **12 erratas `(sic)`**, 3 de ellas de 1917. La más vieja ("El Estado del Nayarit") lleva 109 años. | 27, 28, 47, 72×2, 90, 111, 115, 117, 123×3 | `Hallazgos/Sic.lean` |
 | D6 | **22 lápidas "Se deroga."**: 6 en el art. 27, 4 en el 3º, 4 en el 105. El art. 73 tiene 0 aunque es el más reformado. | varios | `Hallazgos/Derogados.lean` |
 | D7 | **Código muerto: 2.73 % estricto, 3.65 % con zombis.** Calculado por el kernel a partir de 1,661 unidades. | todo | `Metricas/CodigoMuerto.lean` |
+| D9 | **Transitorios de reforma: 64.73 %–98.73 % muertos.** 602 transitorios de 159 decretos: 191 agotados, 206 vencidos, 13 vigentes, 192 indeterminados. El kernel audita que cada límite sea coherente con la fecha de corte y con la publicación del decreto. | DOF 1993→ | `Metricas/Transitorios.lean` |
+| D10 | **CPEUM completa: 27.20 %–41.17 % de código muerto** (130,351 palabras). | todo | `Metricas/Transitorios.lean` |
 | D8 | **Derogar no borra** (teorema general sobre el modelo de reformas): una unidad derogada sigue existiendo con texto "Se deroga.". | — | `Core/Reforma.lean` |
 
 ## 🔬 Medidos (pipeline), pendientes de llevar al kernel
@@ -53,10 +55,13 @@ una nota.
 3. **Referencias cruzadas a fracciones derogadas.** La heurística v0 encuentra 0. Hace falta un
    parser real de referencias ("la fracción X del artículo 27", "el inciso e) de la fracción I
    del 105") para confirmarlo en todo el texto, incluidos los transitorios.
-4. **Transitorios vencidos de decretos de reforma (1993→).** Son 157 decretos. Clasificar cada
-   transitorio en *cumplido / con plazo vencido sin cumplir / vigente*. Aquí se espera el grueso
-   del código muerto real, y probablemente el hallazgo más fuerte del proyecto: plazos
-   constitucionales para expedir leyes que vencieron sin que el Congreso legislara.
+4. **Revisión humana de los 192 transitorios indeterminados.** Es lo que abre el intervalo
+   27.2 %–41.2 %; cada uno revisado lo cierra. Después de eso viene el hallazgo fuerte: de los
+   **82 plazos vencidos dirigidos al Congreso de la Unión**, ¿cuántos se cumplieron a tiempo?
+   Hay que cruzarlos con la fecha de publicación de la ley secundaria respectiva en el DOF. Un
+   plazo incumplido es una omisión legislativa, y la SCJN ya ha declarado varias.
+4b. **Transitorios anteriores a 1993.** El PDF sólo trae los transitorios de decretos desde
+   el 03-09-1993. Los de 1921–1993 hay que sacarlos de los decretos originales del DOF.
 5. **Consejo de la Judicatura Federal en transitorios.** Los transitorios de DOF 15-09-2024 siguen
    asignándole funciones durante la transición. Hay que verificar si alguno lo hace después de su
    extinción (01-09-2025, fecha a confirmar).

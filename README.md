@@ -8,12 +8,12 @@
 [![Lean 4](https://img.shields.io/badge/Lean-4-blue?logo=lean)](https://lean-lang.org)
 [![Mathlib](https://img.shields.io/badge/Mathlib-no-lightgrey)](#cómo-funciona)
 [![sorry](https://img.shields.io/badge/sorry-0-brightgreen)](#cómo-funciona)
-[![código muerto](https://img.shields.io/badge/código%20muerto-2.73%25-orange)](#el-número-código-muerto)
+[![código muerto](https://img.shields.io/badge/código%20muerto-27.2%25–41.2%25-orange)](#el-número-código-muerto)
 [![contradicciones](https://img.shields.io/badge/contradicciones%20demostradas-1-red)](#hallazgos)
 [![texto](https://img.shields.io/badge/texto-DOF%2007--10--2026-green)](https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf)
 [![CI](https://github.com/AlejoReyna/LEANstitucion_Mexicana/actions/workflows/ci.yml/badge.svg)](.github/workflows/ci.yml)
 
-*416 páginas · 136 artículos · 1,661 unidades normativas · 220 fechas de reforma · 1 kernel que no negocia*
+*416 páginas · 136 artículos · 1,661 unidades · 602 transitorios de reforma · 220 fechas de reforma · 1 kernel que no negocia*
 
 </div>
 
@@ -137,8 +137,9 @@ cortesía de la reforma agraria de 1992.
   Nunca deroga nada: agrega `XXIX-A`, `XXIX-B` … `XXIX-Z`. Es el *god object* de la CPEUM.
 - **18 artículos intactos desde 1917**, entre ellos el **136**: "Esta Constitución no perderá
   su fuerza y vigor…". El único test que nunca ha fallado.
-- **50.2 %** de las palabras del PDF oficial son *transitorios de decretos de reforma*. La
-  mitad del documento es el changelog.
+- **50.2 %** de las palabras del PDF oficial son *transitorios de decretos de reforma*: la
+  mitad del documento es el changelog. Y de esos transitorios, al menos el **64.7 %** ya está
+  muerto (ver abajo).
 
 > Lista completa, incluidos los hallazgos pendientes de demostrar: [`docs/HALLAZGOS.md`](docs/HALLAZGOS.md).
 
@@ -146,32 +147,69 @@ cortesía de la reforma agraria de 1992.
 
 ## El número: código muerto
 
-Medido en **palabras** sobre arts. 1–136 más los transitorios de 1917 (78,910 palabras). Las
-anotaciones de reforma y los transitorios de decretos quedan fuera: son changelog, no código.
+### TL;DR: entre **27.2 %** y **41.2 %** de la CPEUM es código muerto.
+
+Medido en palabras sobre todo el texto normativo: arts. 1–136, los 19 transitorios de 1917 y los
+**602 transitorios de los 159 decretos de reforma** que trae el PDF (DOF 1993→). Las anotaciones
+"Párrafo reformado DOF…" quedan fuera, porque son changelog y no código.
+
+| Capa | Palabras | Muerto (mín.) | Muerto (máx.) |
+|---|---:|---:|---:|
+| Articulado + transitorios 1917 | 78,910 | **2.73 %** | 3.65 % |
+| Transitorios de reforma | 51,441 | **64.73 %** | 98.73 % |
+| **CPEUM completa** | **130,351** | **27.20 %** | **41.17 %** |
+
+El articulado está bastante limpio. La mugre se acumula en los transitorios, que son scripts de
+migración: corren una vez y luego se quedan impresos para siempre.
+
+#### Articulado
 
 | Categoría | Unidades | Palabras | |
 |---|---:|---:|---|
 | Derogadas ("Se deroga.") | 22 | 67 | lápidas |
 | Vencidas (transitorios 1917) | 19 | 2,056 | `setup.sh` de hace un siglo |
 | Sombreadas (art. 97 presidencia) | 1 | 32 | `if (false)` |
-| **Muerto estricto** | **42** | **2,155** | **2.73 %** |
-| Zombis (citan DF/ALDF) | 6 | 731 | vivas, con un puntero roto dentro |
-| **Muerto + zombis** | **48** | **2,886** | **3.65 %** |
+| Zombis (citan DF/ALDF) | 6 | 731 | vivas, con un puntero roto dentro (sólo en el máx.) |
 
-El porcentaje no viene de un script de Python en el que haya que confiar: **lo calcula el kernel**
-a partir de los metadatos de las 1,661 unidades.
+#### Transitorios de reforma
+
+| Clase | Transitorios | Palabras | Ejemplo |
+|---|---:|---:|---|
+| Agotado | 191 | 4,492 | "entrará en vigor al día siguiente de su publicación" |
+| Vencido | 206 | 28,810 | "el Congreso … en un plazo de 180 días" (de 2015) |
+| Vigente | 13 | 651 | senadores electos "hasta el 31 de agosto de 2030" |
+| Indeterminado | 192 | 17,488 | "en tanto se expide la ley…" (necesita lectura humana) |
+
+De los vencidos, **140 tenían un plazo** y **82 de esos plazos se los ponían al Congreso de la
+Unión**. Si el Congreso cumplió o no queda fuera de este repo. Lo que sí sabemos es que el reloj
+ya llegó a cero.
+
+El intervalo sale de lo indeterminado: si todo eso estuviera vivo, el total es 27.2 %; si todo
+estuviera muerto, 41.2 %. Lo honesto es reportar el intervalo y no un número inventado.
+
+#### Qué hace el kernel aquí
+
+El clasificador es heurístico (Python, `scripts/transitorios.py`). El kernel hace dos cosas:
+
+1. **La aritmética.** Las sumas y los porcentajes sobre las 2,263 entradas.
+2. **La auditoría de fechas.** Comprueba que cada transitorio "vencido" tenga su límite antes del
+   corte, que cada "vigente" lo tenga después y que ningún límite sea anterior a su propio decreto.
 
 ```lean
-theorem pct_muerto_estricto : puntosBasicos palabrasMuertas palabrasTotales = 273 := by
-  decide +kernel
+theorem fechas_coherentes : transitorios.all Transitorio.coherente = true := by decide +kernel
+
+theorem pct_documento :
+    puntosBasicos muertoDocumentoMin palabrasDocumento = 2720 ∧
+    puntosBasicos muertoDocumentoMax palabrasDocumento = 4117 := by decide +kernel
 ```
 
-Si la próxima reforma mueve el número, `lake build` falla y alguien tiene que actualizar el
-teorema. **El diff de la Constitución se vuelve un diff de teoremas.**
+> 🐛 **La auditoría ya se pagó sola.** En la primera corrida, `fechas_coherentes` **falló**. El
+> clasificador tomaba fechas como "según Decreto publicado el 3 de octubre de 1990" como si fueran
+> plazos y declaraba vencidos transitorios por fechas anteriores a su propia publicación. El kernel
+> no compiló hasta que se corrigió el bug. Esa es toda la tesis del proyecto en un commit.
 
-> ¿Por qué tan bajo? Porque la CPEUM sí se limpia: las reformas de 2024–2025 borraron de verdad
-> las menciones a IFE, PGR, CJF, IFT, COFECE e INEE (el escáner encuentra 0). El código muerto mexicano no
-> está en el texto vigente: está en el **50 % del PDF que son transitorios**. Esa es la v0.2.
+Si la próxima reforma mueve cualquier número, `lake build` falla y alguien tiene que actualizar el
+teorema. **El diff de la Constitución se vuelve un diff de teoremas.**
 
 ---
 
@@ -222,8 +260,8 @@ queda escrito en el docstring para que se pueda discutir en un PR.
 
 ### Sin Mathlib
 
-Sólo el núcleo de Lean 4: `decide`, `omega`, `simp`, `rfl`. Compila en segundos y no depende
-de una biblioteca de 2 GB para probar que `2 ≠ 4`.
+Sólo el núcleo de Lean 4: `decide`, `omega`, `simp`, `rfl`. Probado con **Lean 4.36.0**. No depende de una biblioteca de 2 GB para probar que `2 ≠ 4`.
+Los teoremas principales no usan ningún axioma, o sólo `propext` (`#print axioms`).
 
 ---
 
@@ -241,17 +279,20 @@ leanstitucion-mexicana/
 │   │   ├── Texto.lean                 # txt!"…", contiene, ocurrencias
 │   │   ├── Estructura.lean            # Unidad, Estado (vigente/derogada/vencida/sombreada/zombi)
 │   │   ├── Instituciones.lean         # registro con nacimiento/defunción, alias DF→CDMX
+│   │   ├── Transitorio.lean           # clases de transitorio + auditoría de fechas
 │   │   └── Reforma.lean               # decretos como parches sobre versiones
 │   ├── Datos/
 │   │   ├── Fragmentos.lean            # citas verbatim curadas
-│   │   └── Unidades.lean              # GENERADO: 1,661 unidades (palabras, estado)
+│   │   ├── Unidades.lean              # GENERADO: 1,661 unidades (palabras, estado)
+│   │   └── Transitorios.lean          # GENERADO: 602 transitorios (fecha, clase, límite)
 │   ├── Hallazgos/
 │   │   ├── PresidenciaSCJN.lean       # 94 ⟂ 97
 │   │   ├── DistritoFederal.lean       # alias, puntero colgante, carrera de 2016
 │   │   ├── Sic.lean                   # las 12 erratas
 │   │   └── Derogados.lean             # el cementerio
 │   └── Metricas/
-│       └── CodigoMuerto.lean          # el porcentaje, calculado por el kernel
+│       ├── CodigoMuerto.lean          # % del articulado, calculado por el kernel
+│       └── Transitorios.lean          # 602 transitorios auditados + % total
 ├── scripts/                           # pipeline en Python (sólo stdlib + pypdf)
 ├── data/
 │   ├── raw/                           # (ignorado por git) PDFs descargados + manifest
@@ -276,7 +317,9 @@ python3 scripts/extraer_texto.py data/raw/<fecha>/CPEUM.pdf
 python3 scripts/segmentar.py
 python3 scripts/escanear_codigo_muerto.py
 python3 scripts/historial_reformas.py
+python3 scripts/transitorios.py --muestra 10     # clasifica y muestra ejemplos por clase
 python3 scripts/generar_lean.py
+python3 scripts/generar_lean_transitorios.py
 python3 scripts/verificar_fragmentos.py
 # o simplemente:
 make datos && lake build

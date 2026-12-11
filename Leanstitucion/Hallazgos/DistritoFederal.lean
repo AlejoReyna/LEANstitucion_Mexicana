@@ -27,31 +27,31 @@ open Leanstitucion Leanstitucion.Datos Leanstitucion.Institucion
 
 theorem transitorio_es_un_alias :
     transitorio14_cdmx.dice (txt!"se hagan al Distrito Federal, deberán entenderse hechas a la Ciudad de México") = true := by
-  decide
+  decide +kernel
 
 theorem art73_cita_a_la_ALDF :
     art73_VIII_2o.dice (txt!"informará igualmente a la Asamblea Legislativa del Distrito Federal") = true := by
-  decide
+  decide +kernel
 
 /-- El 73-VIII-2o. dice "Distrito Federal" dos veces. -/
 theorem art73_menciona_DF_dos_veces :
     Texto.ocurrencias (txt!"Distrito Federal") art73_VIII_2o.texto = 2 := by
-  decide
+  decide +kernel
 
 /-! ## El alias funciona… -/
 
-theorem alias_DF_resuelve : existe (aliasCDMX .distritoFederal) corte = true := by decide
-theorem alias_gobierno_resuelve : existe (aliasCDMX .gobiernoDF) corte = true := by decide
+theorem alias_DF_resuelve : existe (aliasCDMX .distritoFederal) corte = true := by decide +kernel
+theorem alias_gobierno_resuelve : existe (aliasCDMX .gobiernoDF) corte = true := by decide +kernel
 
 /-! ## …salvo cuando no -/
 
-theorem ALDF_extinta : existe .asambleaLegislativaDF corte = false := by decide
+theorem ALDF_extinta : existe .asambleaLegislativaDF corte = false := by decide +kernel
 
 /-- **Puntero colgante.** Ni el nombre original ni su alias existen a la fecha de corte. -/
 theorem ALDF_puntero_colgante :
     existe .asambleaLegislativaDF corte = false ∧
     existe (aliasCDMX .asambleaLegislativaDF) corte = false := by
-  decide
+  decide +kernel
 
 /-- Y no es un problema de fechas: el destino del alias no existe en *ninguna* fecha. -/
 theorem alias_ALDF_nunca_existio (f : Fecha) :
@@ -67,6 +67,6 @@ escribiendo "Distrito Federal" para una entidad a la que le quedaban 72 horas. -
 theorem uma_nacio_antes_que_la_cdmx :
     art26_B_uma.ultimaReforma < dof 29 1 2016 ∧
     (dof 29 1 2016).codigo - art26_B_uma.ultimaReforma.codigo = 2 := by
-  decide
+  decide +kernel
 
 end Leanstitucion.Hallazgos.DistritoFederal

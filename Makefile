@@ -12,7 +12,9 @@ datos:
 	$(PY) scripts/segmentar.py
 	$(PY) scripts/escanear_codigo_muerto.py
 	$(PY) scripts/historial_reformas.py
+	$(PY) scripts/transitorios.py
 	$(PY) scripts/generar_lean.py
+	$(PY) scripts/generar_lean_transitorios.py
 	$(PY) scripts/verificar_fragmentos.py
 
 lean:
