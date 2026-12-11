@@ -1345,6 +1345,135 @@
    "confianza": "alta",
    "razon": "validez continua de certificados",
    "texto_inicio": "Los certificados de nacionalidad mexicana expedidos con anterioridad a la entrad"
+  },
+  {
+   "id": "19970320/10/1",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "recuperación de nacionalidad 'en cualquier tiempo' (reformado 2004): derecho permanente",
+   "texto_inicio": "Quienes hayan perdido su nacionalidad mexicana por na cimiento, por haber adquir",
+   "corrige_regla": true
+  },
+  {
+   "id": "20130611/81/7",
+   "clase": "VIGENTE",
+   "confianza": "media",
+   "razon": "must-carry/must-offer: obligaciones continuas de concesionarios, no sólo el plazo de 180 días",
+   "texto_inicio": "Una vez constituido el Instituto Federal de Telecomunicaciones conforme a lo dis",
+   "corrige_regla": true
+  },
+  {
+   "id": "20131220/85/13",
+   "clase": "VIGENTE",
+   "confianza": "media",
+   "razon": "reglas permanentes del Fondo Mexicano del Petróleo (prelación de ingresos, 4.7 % del PIB); coherente con 85/14",
+   "texto_inicio": "El Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo será un fi",
+   "corrige_regla": true
+  },
+  {
+   "id": "20190326/108/4",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "Fuerza Armada en seguridad pública durante nueve años: hasta 2028",
+   "texto_inicio": "Durante los nueve años siguientes a l a entrada en vigor del presente Decreto, e",
+   "corrige_regla": true
+  },
+  {
+   "id": "20190326/108/6",
+   "clase": "VIGENTE",
+   "confianza": "media",
+   "razon": "evaluaciones anuales con horizonte de seis años; retomado por el decreto de 2022",
+   "texto_inicio": "Los Ejecutivos de las entidades federativas presentarán ante el Consejo Nacional",
+   "corrige_regla": true
+  },
+  {
+   "id": "20240915/131/1",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "la parte restante de cargos judiciales se elige en 2028 (reformado DOF 02-06-2026)",
+   "texto_inicio": "El Proceso Electoral Extraordinario 2024 -2025 dará inicio el día de la entrada ",
+   "corrige_regla": true
+  },
+  {
+   "id": "20240915/131/3",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "Sala Superior en funciones hasta 2028; periodos que vencen en 2033",
+   "texto_inicio": "Las Magistradas y Magistrados de la Sala Superior del Tribunal Electoral del Pod",
+   "corrige_regla": true
+  },
+  {
+   "id": "20240915/131/4",
+   "clase": "VIGENTE",
+   "confianza": "media",
+   "razon": "fija periodos del Tribunal de Disciplina que vencen en 2030 y 2033",
+   "texto_inicio": "El Consejo de la Judicatura Federal continuará ejerciendo las facultades y atrib",
+   "corrige_regla": true
+  },
+  {
+   "id": "20240915/131/6",
+   "clase": "VIGENTE",
+   "confianza": "media",
+   "razon": "tope de remuneraciones y reglas de haber de retiro con efectos continuos",
+   "texto_inicio": "Las remuneraciones de las personas servidoras públicas del Poder Judicial de la ",
+   "corrige_regla": true
+  },
+  {
+   "id": "20240915/131/7",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "renovación de poderes judiciales locales debe concluir en 2028",
+   "texto_inicio": "El Congreso de la Unión tendrá un plazo de noventa días natural es a partir de l",
+   "corrige_regla": true
+  },
+  {
+   "id": "20240915/131/9",
+   "clase": "VIGENTE",
+   "confianza": "media",
+   "razon": "derechos laborales y pensiones complementarias con cargo a presupuestos futuros",
+   "texto_inicio": "Los derechos laborales de las personas trabajadoras del Poder Judicial de la Fed",
+   "corrige_regla": true
+  },
+  {
+   "id": "20241030/134/2",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "régimen permanente de concesiones ferroviarias de pasajeros",
+   "texto_inicio": "Los particulares que cuenten con concesiones para prestar el servicio de transpo",
+   "corrige_regla": true
+  },
+  {
+   "id": "20241220/141/8",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "títulos habilitantes del IFT extinto continúan vigentes",
+   "texto_inicio": "Los títulos habilitantes otorgados por el Instituto Federal de Telecomunicacione",
+   "corrige_regla": true
+  },
+  {
+   "id": "20260410/153/2",
+   "clase": "VIGENTE",
+   "confianza": "media",
+   "razon": "haberes de retiro ya concedidos se conservan: derecho protegido",
+   "texto_inicio": "Los haberes de retiro concedidos conforme al m arco constitucional vigente con a",
+   "corrige_regla": true
+  },
+  {
+   "id": "20260423/154/7",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "tope presupuestal a congresos locales en ejercicios fiscales subsecuentes",
+   "texto_inicio": "Las entidades federativas cuyas legislaturas, a la entrada en vigor del presente",
+   "corrige_regla": true
+  },
+  {
+   "id": "20260602/156/1",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "cargos judiciales se eligen en 2028; permanencias hasta 2028",
+   "texto_inicio": "Los cargos de personas juzgadoras de los Poderes Judiciales federal y locales qu",
+   "corrige_regla": true
   }
- ]
+ ],
+ "auditoria": "2026-12-11: se releyeron los 245 transitorios no triviales clasificados por regla; 16 corregidos (corrige_regla=true). Error típico: la regla toma el primer plazo e ignora contenido posterior que corre a 2028–2033."
 }

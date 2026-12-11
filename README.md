@@ -8,7 +8,7 @@
 [![Lean 4](https://img.shields.io/badge/Lean-4-blue?logo=lean)](https://lean-lang.org)
 [![Mathlib](https://img.shields.io/badge/Mathlib-no-lightgrey)](#cómo-funciona)
 [![sorry](https://img.shields.io/badge/sorry-0-brightgreen)](#cómo-funciona)
-[![código muerto](https://img.shields.io/badge/texto%20gastado-35.4%25-orange)](#el-número-código-muerto)
+[![código muerto](https://img.shields.io/badge/texto%20gastado-30.8%25-orange)](#el-número-código-muerto)
 [![contradicciones](https://img.shields.io/badge/contradicciones%20demostradas-1-red)](#hallazgos)
 [![texto](https://img.shields.io/badge/texto-DOF%2007--10--2026-green)](https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf)
 [![CI](https://github.com/AlejoReyna/LEANstitucion_Mexicana/actions/workflows/ci.yml/badge.svg)](.github/workflows/ci.yml)
@@ -138,7 +138,7 @@ cortesía de la reforma agraria de 1992.
 - **18 artículos intactos desde 1917**, entre ellos el **136**: "Esta Constitución no perderá
   su fuerza y vigor…". El único test que nunca ha fallado.
 - **50.2 %** de las palabras del PDF oficial son *transitorios de decretos de reforma*: la
-  mitad del documento es el changelog. Y de esos transitorios, el **85.6 %** ya está gastado
+  mitad del documento es el changelog. Y de esos transitorios, el **73.9 %** ya está gastado
   (ver abajo).
 
 > Lista completa, incluidos los hallazgos pendientes de demostrar: [`docs/HALLAZGOS.md`](docs/HALLAZGOS.md).
@@ -147,7 +147,7 @@ cortesía de la reforma agraria de 1992.
 
 ## El número: código muerto
 
-### TL;DR: el **35.4 %** del texto de la CPEUM está gastado (banda de confianza: 34.0 %–37.3 %).
+### TL;DR: el **30.8 %** del texto de la CPEUM está gastado (banda de confianza: 29.3 %–35.2 %).
 
 **Definición** (la misma de [chiLEAN](https://github.com/maria-rcks/chiLEAN)): una palabra está
 *gastada* si regula algo que ya ocurrió. Eso incluye transitorios con el plazo vencido o el efecto
@@ -163,8 +163,8 @@ Medido en palabras sobre todo el texto normativo: arts. 1–136, los 19 transito
 | Capa | Palabras | Gastado | Banda |
 |---|---:|---:|---|
 | Articulado + transitorios 1917 | 78,910 | **2.73 %** | — |
-| Transitorios de reforma | 51,441 | **85.56 %** | 81.87 %–90.45 % |
-| **CPEUM completa** | **130,351** | **35.42 %** | **33.96 %–37.34 %** |
+| Transitorios de reforma | 51,315 | **73.88 %** | 70.17 %–85.12 % |
+| **CPEUM completa** | **130,225** | **30.76 %** | **29.30 %–35.19 %** |
 
 El articulado está bastante limpio. La mugre se acumula en los transitorios, que son scripts de
 migración: corren una vez y luego se quedan impresos para siempre.
@@ -180,22 +180,31 @@ migración: corren una vez y luego se quedan impresos para siempre.
 
 #### Transitorios de reforma
 
-Los 602 se clasificaron en dos pasadas. **410 por reglas** ("entrará en vigor al día siguiente",
-"en un plazo de 180 días"…). Los **192 que ninguna regla resolvía, por lectura uno por uno**, cada
-uno con su razón en [`data/revision/transitorios_manual.json`](data/revision/transitorios_manual.json).
+Los 602 se clasificaron en dos pasadas. **394 por reglas** ("entrará en vigor al día siguiente",
+"en un plazo de 180 días"…). **208 por lectura, uno por uno**, cada uno con su razón en
+[`data/revision/transitorios_manual.json`](data/revision/transitorios_manual.json): los 192 que
+ninguna regla resolvía y 16 donde la regla se equivocaba.
+
+**Auditoría antes de publicar el número (11-12-2026).** Se releyeron a mano los 245 transitorios no
+triviales que había clasificado una regla. 16 estaban mal, todos en la misma dirección: la regla
+tomaba el *primer* plazo ("dentro de los 180 días…") e ignoraba que el mismo transitorio fija
+periodos hasta 2028 o 2033 (reforma judicial de 2024), la Fuerza Armada en seguridad pública hasta
+2028, o reglas permanentes (Fondo Mexicano del Petróleo, *must-carry*, concesiones ferroviarias). El
+número bajó de 35.4 % a 30.8 %. También se cortaron dos firmas ("Sen. …, Rúbricas") que se habían
+colado como texto de transitorio.
 
 | Clase | Transitorios | Palabras | Ejemplo |
 |---|---:|---:|---|
 | Agotado | 191 | 4,492 | "entrará en vigor al día siguiente de su publicación" |
-| Vencido o superado | 324 | 39,526 | "el Congreso … en un plazo de 180 días" (de 2015) |
-| Vigente | 87 | 7,423 | elección judicial de 2028; créditos Infonavit; "derechos laborales serán respetados" |
+| Vencido o superado | 308 | 33,420 | "el Congreso … en un plazo de 180 días" (de 2015) |
+| Vigente | 103 | 13,403 | elección judicial de 2028; créditos Infonavit; "derechos laborales serán respetados" |
 
-De los vencidos por regla, **140 tenían un plazo** y **82 de esos plazos se los ponían al Congreso
+De los vencidos por regla, **133 tenían un plazo** y **79 de esos plazos se los ponían al Congreso
 de la Unión**.
 
-**La banda.** De las 192 lecturas, 50 tienen confianza media: por ejemplo, "¿siguen en trámite
+**La banda.** De las 208 lecturas, 57 tienen confianza media: por ejemplo, "¿siguen en trámite
 amparos de antes de 2011?". El kernel recalcula el total suponiendo que *todas* las dudosas están
-mal en una dirección y luego en la otra. Así sale el 34.0 %–37.3 %. Ninguna lectura la revisó un
+mal en una dirección y luego en la otra. Así sale el 29.3 %–35.2 %. Ninguna lectura la revisó un
 abogado; está escrito en el JSON y aquí.
 
 **Lo que encontró la lectura:**
@@ -235,7 +244,7 @@ La clasificación es humana o heurística (Python y lectura). El kernel hace dos
 theorem fechas_coherentes : transitorios.all Transitorio.coherente = true := by decide +kernel
 
 theorem pct_documento :
-    puntosBasicos gastadoDocumento palabrasDocumento = 3542 ∧
+    puntosBasicos gastadoDocumento palabrasDocumento = 3076 ∧
     puntosBasicos gastadoDocumentoMin palabrasDocumento = 3396 ∧
     puntosBasicos gastadoDocumentoMax palabrasDocumento = 3734 := by decide +kernel
 ```

@@ -41,7 +41,9 @@ PUBLICADO = re.compile(r"Publicado en el Diario Oficial de la Federación el (\d
 ENCABEZADO = re.compile(r"^\s*(?:art[íi]culos?\s+)?transitorios?\.?\s*$", re.M | re.I)
 FIRMA = re.compile(
     r"^\s*(?:México,\s*D\.\s*F\.|Ciudad de México,\s*a|Sal[óo]n de Sesiones|SAL[ÓO]N DE SESIONES|Dado en"
-    r"|En cumplimiento de lo dispuesto|Dip\.|Sen\.)", re.M)
+    r"|En cumplimiento de lo dispuesto|Dip\.|Sen\.)"
+    # pypdf a veces parte palabras ("Ciudad d e México", "Méxi co") y la firma queda a media línea
+    r"|C\s*i\s*u\s*d\s*a\s*d\s+d\s*e\s+M\s*[ée]\s*x\s*i\s*c\s*o\s*,\s*a\s+\d{1,2}\s+de\s+\w+\s+de\s+\d{4}\.\s*-", re.M)
 ORDINAL = (r"(?:[ÚU]NICO|PRIMERO|SEGUNDO|TERCERO|CUARTO|QUINTO|SEXTO|S[ÉE]PTIMO|OCTAVO|NOVENO|D[ÉE]CIMO"
            r"(?:\s*(?:PRIMERO|SEGUNDO|TERCERO|CUARTO|QUINTO|SEXTO|S[ÉE]PTIMO|OCTAVO|NOVENO))?"
            r"|VIG[ÉE]SIMO(?:\s*(?:PRIMERO|SEGUNDO|TERCERO|CUARTO|QUINTO|SEXTO|S[ÉE]PTIMO|OCTAVO|NOVENO))?"

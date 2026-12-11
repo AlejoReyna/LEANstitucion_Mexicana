@@ -21,8 +21,8 @@ Estados:
 | D5 | **12 erratas `(sic)`**, 3 de ellas de 1917. La más vieja ("El Estado del Nayarit") lleva 109 años. | 27, 28, 47, 72×2, 90, 111, 115, 117, 123×3 | `Hallazgos/Sic.lean` |
 | D6 | **22 lápidas "Se deroga."**: 6 en el art. 27, 4 en el 3º, 4 en el 105. El art. 73 tiene 0 aunque es el más reformado. | varios | `Hallazgos/Derogados.lean` |
 | D7 | **Código muerto: 2.73 % estricto, 3.65 % con zombis.** Calculado por el kernel a partir de 1,661 unidades. | todo | `Metricas/CodigoMuerto.lean` |
-| D9 | **Transitorios de reforma: 85.56 % gastados** (banda 81.87 %–90.45 %). 602 transitorios de 159 decretos: 410 clasificados por reglas, con fechas auditadas por el kernel, y 192 por lectura con razón escrita (50 de confianza media). | DOF 1993→ | `Metricas/Transitorios.lean`, `data/revision/` |
-| D10 | **CPEUM completa: 35.42 % del texto gastado** (banda 33.96 %–37.34 %; definición chiLEAN; 130,351 palabras). | todo | `Metricas/Transitorios.lean` |
+| D9 | **Transitorios de reforma: 73.88 % gastados** (banda 70.17 %–85.12 %). 602 transitorios de 159 decretos: 394 clasificados por reglas, con fechas auditadas por el kernel, y 208 por lectura con razón escrita (57 de confianza media; 16 corrigen a la regla tras auditar los 245 no triviales). | DOF 1993→ | `Metricas/Transitorios.lean`, `data/revision/` |
+| D10 | **CPEUM completa: 30.76 % del texto gastado** (banda 29.30 %–35.19 %; definición chiLEAN; 130,225 palabras). | todo | `Metricas/Transitorios.lean` |
 | D8 | **Derogar no borra** (teorema general sobre el modelo de reformas): una unidad derogada sigue existiendo con texto "Se deroga.". | — | `Core/Reforma.lean` |
 
 ## 🔬 Medidos (pipeline y lectura), pendientes de llevar al kernel
@@ -64,11 +64,11 @@ una nota.
 3. **Referencias cruzadas a fracciones derogadas.** La heurística v0 encuentra 0. Hace falta un
    parser real de referencias ("la fracción X del artículo 27", "el inciso e) de la fracción I
    del 105") para confirmarlo en todo el texto, incluidos los transitorios.
-4. **¿Cumplió el Congreso?** De los **82 plazos vencidos dirigidos al Congreso de la Unión**,
+4. **¿Cumplió el Congreso?** De los **79 plazos vencidos dirigidos al Congreso de la Unión**,
    ¿cuántos se cumplieron a tiempo? Hay que cruzarlos con la fecha de publicación de la ley
    respectiva en el DOF. Casos ya identificados por la lectura: la ley general de registros
    civiles y la de justicia cívica (ambas de 2017) siguen sin expedirse.
-4a. **Revisión jurídica de las 50 lecturas dudosas** (`dudoso: true`) para cerrar la banda.
+4a. **Revisión jurídica de las 57 lecturas dudosas** (`dudoso: true`) para cerrar la banda.
 4b. **Transitorios anteriores a 1993.** El PDF sólo trae los transitorios de decretos desde
    el 03-09-1993. Los de 1921–1993 hay que sacarlos de los decretos originales del DOF.
 5. **Consejo de la Judicatura Federal en transitorios.** Los transitorios de DOF 15-09-2024 siguen

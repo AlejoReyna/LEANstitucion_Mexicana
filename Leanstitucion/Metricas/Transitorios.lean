@@ -11,9 +11,11 @@ instituciones extintas (DF, ALDF) son *referencias rotas*, otra categoría.
 
 Universo: los 602 transitorios de los 159 decretos de reforma publicados desde el 03-09-1993.
 
-* 410 se clasificaron por reglas (`scripts/transitorios.py`).
-* 192 por lectura, uno por uno (`data/revision/transitorios_manual.json`), cada uno con su
-  razón. 50 de esas lecturas tienen confianza media y llevan `dudoso := true`.
+* 394 se clasificaron por reglas (`scripts/transitorios.py`).
+* 208 por lectura, uno por uno (`data/revision/transitorios_manual.json`), cada uno con su
+  razón: los 192 que las reglas no resolvían y 16 donde la regla se equivocaba (auditoría
+  del 11-12-2026: la regla tomaba el primer plazo e ignoraba contenido que corre a 2028–2033).
+  57 lecturas tienen confianza media y llevan `dudoso := true`.
 
 El kernel:
 
@@ -44,20 +46,20 @@ theorem fechas_coherentes : transitorios.all Transitorio.coherente = true := by 
 
 theorem clases :
     (transitorios.filter (·.clase == .agotado)).length = 191 ∧
-    (transitorios.filter (·.clase == .vencido)).length = 324 ∧
-    (transitorios.filter (·.clase == .vigente)).length = 87 ∧
+    (transitorios.filter (·.clase == .vencido)).length = 308 ∧
+    (transitorios.filter (·.clase == .vigente)).length = 103 ∧
     (transitorios.filter (·.clase == .indeterminado)).length = 0 := by decide +kernel
 
-theorem cincuenta_lecturas_dudosas : (transitorios.filter (·.dudoso)).length = 50 := by
+theorem lecturas_dudosas : (transitorios.filter (·.dudoso)).length = 57 := by
   decide +kernel
 
-theorem palabras_transitorios : palabrasTransitorios = 51441 := by decide +kernel
+theorem palabras_transitorios : palabrasTransitorios = 51315 := by decide +kernel
 
-/-- **85.56 %** de los transitorios de reforma está gastado (banda: 81.87 %–90.45 %). -/
+/-- **73.88 %** de los transitorios de reforma está gastado (banda: 70.17 %–85.12 %). -/
 theorem pct_transitorios :
-    puntosBasicos palabrasTransitoriosGastadas palabrasTransitorios = 8556 ∧
-    puntosBasicos palabrasTransitoriosGastadasMin palabrasTransitorios = 8187 ∧
-    puntosBasicos palabrasTransitoriosGastadasMax palabrasTransitorios = 9045 := by decide +kernel
+    puntosBasicos palabrasTransitoriosGastadas palabrasTransitorios = 7388 ∧
+    puntosBasicos palabrasTransitoriosGastadasMin palabrasTransitorios = 7017 ∧
+    puntosBasicos palabrasTransitoriosGastadasMax palabrasTransitorios = 8512 := by decide +kernel
 
 /-! ## Total: articulado + transitorios de 1917 + transitorios de reforma -/
 
@@ -66,12 +68,12 @@ def gastadoDocumento : Nat := palabrasMuertas + palabrasTransitoriosGastadas
 def gastadoDocumentoMin : Nat := palabrasMuertas + palabrasTransitoriosGastadasMin
 def gastadoDocumentoMax : Nat := palabrasMuertas + palabrasTransitoriosGastadasMax
 
-theorem palabras_documento : palabrasDocumento = 130351 := by decide +kernel
+theorem palabras_documento : palabrasDocumento = 130225 := by decide +kernel
 
-/-- **35.42 % de la CPEUM está gastado** (banda de confianza: 33.96 %–37.34 %). -/
+/-- **30.76 % de la CPEUM está gastado** (banda de confianza: 29.30 %–35.19 %). -/
 theorem pct_documento :
-    puntosBasicos gastadoDocumento palabrasDocumento = 3542 ∧
-    puntosBasicos gastadoDocumentoMin palabrasDocumento = 3396 ∧
-    puntosBasicos gastadoDocumentoMax palabrasDocumento = 3734 := by decide +kernel
+    puntosBasicos gastadoDocumento palabrasDocumento = 3076 ∧
+    puntosBasicos gastadoDocumentoMin palabrasDocumento = 2930 ∧
+    puntosBasicos gastadoDocumentoMax palabrasDocumento = 3519 := by decide +kernel
 
 end Leanstitucion.Metricas
