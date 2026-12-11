@@ -8,7 +8,7 @@
 [![Lean 4](https://img.shields.io/badge/Lean-4-blue?logo=lean)](https://lean-lang.org)
 [![Mathlib](https://img.shields.io/badge/Mathlib-no-lightgrey)](#cómo-funciona)
 [![sorry](https://img.shields.io/badge/sorry-0-brightgreen)](#cómo-funciona)
-[![código muerto](https://img.shields.io/badge/código%20muerto-27.2%25–41.2%25-orange)](#el-número-código-muerto)
+[![código muerto](https://img.shields.io/badge/texto%20gastado-27.2%25–40.6%25-orange)](#el-número-código-muerto)
 [![contradicciones](https://img.shields.io/badge/contradicciones%20demostradas-1-red)](#hallazgos)
 [![texto](https://img.shields.io/badge/texto-DOF%2007--10--2026-green)](https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf)
 [![CI](https://github.com/AlejoReyna/LEANstitucion_Mexicana/actions/workflows/ci.yml/badge.svg)](.github/workflows/ci.yml)
@@ -139,7 +139,7 @@ cortesía de la reforma agraria de 1992.
   su fuerza y vigor…". El único test que nunca ha fallado.
 - **50.2 %** de las palabras del PDF oficial son *transitorios de decretos de reforma*: la
   mitad del documento es el changelog. Y de esos transitorios, al menos el **64.7 %** ya está
-  muerto (ver abajo).
+  gastado (ver abajo).
 
 > Lista completa, incluidos los hallazgos pendientes de demostrar: [`docs/HALLAZGOS.md`](docs/HALLAZGOS.md).
 
@@ -147,17 +147,24 @@ cortesía de la reforma agraria de 1992.
 
 ## El número: código muerto
 
-### TL;DR: entre **27.2 %** y **41.2 %** de la CPEUM es código muerto.
+### TL;DR: entre **27.2 %** y **40.6 %** del texto de la CPEUM está gastado.
+
+**Definición** (la misma de [chiLEAN](https://github.com/maria-rcks/chiLEAN)): una palabra está
+*gastada* si regula algo que ya ocurrió. Eso incluye transitorios con el plazo vencido o el efecto
+consumado, normas superadas por otra posterior y fracciones derogadas. No es un juicio de valor: un
+transitorio que dice "entrará en vigor al día siguiente" hizo su trabajo y está gastado igual. Las
+menciones a instituciones extintas (DF, ALDF) son **referencias rotas**, otra categoría, y no
+entran en el porcentaje.
 
 Medido en palabras sobre todo el texto normativo: arts. 1–136, los 19 transitorios de 1917 y los
 **602 transitorios de los 159 decretos de reforma** que trae el PDF (DOF 1993→). Las anotaciones
 "Párrafo reformado DOF…" quedan fuera, porque son changelog y no código.
 
-| Capa | Palabras | Muerto (mín.) | Muerto (máx.) |
+| Capa | Palabras | Gastado (mín.) | Gastado (máx.) |
 |---|---:|---:|---:|
-| Articulado + transitorios 1917 | 78,910 | **2.73 %** | 3.65 % |
+| Articulado + transitorios 1917 | 78,910 | **2.73 %** | 2.73 % |
 | Transitorios de reforma | 51,441 | **64.73 %** | 98.73 % |
-| **CPEUM completa** | **130,351** | **27.20 %** | **41.17 %** |
+| **CPEUM completa** | **130,351** | **27.20 %** | **40.61 %** |
 
 El articulado está bastante limpio. La mugre se acumula en los transitorios, que son scripts de
 migración: corren una vez y luego se quedan impresos para siempre.
@@ -169,7 +176,7 @@ migración: corren una vez y luego se quedan impresos para siempre.
 | Derogadas ("Se deroga.") | 22 | 67 | lápidas |
 | Vencidas (transitorios 1917) | 19 | 2,056 | `setup.sh` de hace un siglo |
 | Sombreadas (art. 97 presidencia) | 1 | 32 | `if (false)` |
-| Zombis (citan DF/ALDF) | 6 | 731 | vivas, con un puntero roto dentro (sólo en el máx.) |
+| *Referencias rotas* (citan DF/ALDF) | 6 | 731 | vivas, con un puntero roto dentro (no cuentan como gastadas) |
 
 #### Transitorios de reforma
 
@@ -185,7 +192,17 @@ Unión**. Si el Congreso cumplió o no queda fuera de este repo. Lo que sí sabe
 ya llegó a cero.
 
 El intervalo sale de lo indeterminado: si todo eso estuviera vivo, el total es 27.2 %; si todo
-estuviera muerto, 41.2 %. Lo honesto es reportar el intervalo y no un número inventado.
+estuviera gastado, 40.6 %. chiLEAN da un solo número (48.0 % para Chile) porque leyó cada
+disposición. Aquí faltan por leer 192 transitorios, y mientras tanto lo honesto es reportar el
+intervalo.
+
+> **Dos diferencias con chiLEAN que conviene tener presentes**
+> - En Chile las disposiciones transitorias son parte del texto constitucional. En México, los
+>   transitorios de los decretos de reforma acompañan al decreto y la Cámara los compila al final.
+>   Si se excluyen del universo, lo gastado baja a **2.7 %** del articulado.
+> - "Gastado" mide el *texto*, no los *efectos*. Un transitorio como "los juicios iniciados antes
+>   continuarán conforme a la ley anterior" puede seguir rigiendo casos pendientes
+>   (ultraactividad). El clasificador no distingue eso.
 
 #### Qué hace el kernel aquí
 
@@ -200,7 +217,7 @@ theorem fechas_coherentes : transitorios.all Transitorio.coherente = true := by 
 
 theorem pct_documento :
     puntosBasicos muertoDocumentoMin palabrasDocumento = 2720 ∧
-    puntosBasicos muertoDocumentoMax palabrasDocumento = 4117 := by decide +kernel
+    puntosBasicos muertoDocumentoMax palabrasDocumento = 4061 := by decide +kernel
 ```
 
 > 🐛 **La auditoría ya se pagó sola.** En la primera corrida, `fechas_coherentes` **falló**. El

@@ -22,7 +22,7 @@ Estados:
 | D6 | **22 lápidas "Se deroga."**: 6 en el art. 27, 4 en el 3º, 4 en el 105. El art. 73 tiene 0 aunque es el más reformado. | varios | `Hallazgos/Derogados.lean` |
 | D7 | **Código muerto: 2.73 % estricto, 3.65 % con zombis.** Calculado por el kernel a partir de 1,661 unidades. | todo | `Metricas/CodigoMuerto.lean` |
 | D9 | **Transitorios de reforma: 64.73 %–98.73 % muertos.** 602 transitorios de 159 decretos: 191 agotados, 206 vencidos, 13 vigentes, 192 indeterminados. El kernel audita que cada límite sea coherente con la fecha de corte y con la publicación del decreto. | DOF 1993→ | `Metricas/Transitorios.lean` |
-| D10 | **CPEUM completa: 27.20 %–41.17 % de código muerto** (130,351 palabras). | todo | `Metricas/Transitorios.lean` |
+| D10 | **CPEUM completa: 27.20 %–40.61 % del texto gastado** (definición chiLEAN: regula algo que ya ocurrió; 130,351 palabras). | todo | `Metricas/Transitorios.lean` |
 | D8 | **Derogar no borra** (teorema general sobre el modelo de reformas): una unidad derogada sigue existiendo con texto "Se deroga.". | — | `Core/Reforma.lean` |
 
 ## 🔬 Medidos (pipeline), pendientes de llevar al kernel
@@ -56,7 +56,7 @@ una nota.
    parser real de referencias ("la fracción X del artículo 27", "el inciso e) de la fracción I
    del 105") para confirmarlo en todo el texto, incluidos los transitorios.
 4. **Revisión humana de los 192 transitorios indeterminados.** Es lo que abre el intervalo
-   27.2 %–41.2 %; cada uno revisado lo cierra. Después de eso viene el hallazgo fuerte: de los
+   27.2 %–40.6 %; cada uno revisado lo cierra. Después de eso viene el hallazgo fuerte: de los
    **82 plazos vencidos dirigidos al Congreso de la Unión**, ¿cuántos se cumplieron a tiempo?
    Hay que cruzarlos con la fecha de publicación de la ley secundaria respectiva en el DOF. Un
    plazo incumplido es una omisión legislativa, y la SCJN ya ha declarado varias.

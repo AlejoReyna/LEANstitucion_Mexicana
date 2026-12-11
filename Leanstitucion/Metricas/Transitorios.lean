@@ -48,17 +48,23 @@ theorem pct_transitorios_min :
 theorem pct_transitorios_max :
     puntosBasicos palabrasTransitoriosNoVigentes palabrasTransitorios = 9873 := by decide +kernel
 
-/-! ## Total: articulado + transitorios de 1917 + transitorios de reforma -/
+/-! ## Total: articulado + transitorios de 1917 + transitorios de reforma
+
+Definición de [chiLEAN](https://github.com/maria-rcks/chiLEAN): una palabra está **gastada**
+si regula algo que ya ocurrió (transitorios vencidos o agotados, normas superadas por otra
+posterior, lápidas). No es un juicio de valor: una migración ya ejecutada está gastada aunque
+haya sido necesaria. Las referencias a instituciones extintas (DF, ALDF) son *referencias
+rotas*, otra categoría, y no entran en esta cuenta. -/
 
 def palabrasDocumento : Nat := palabrasTotales + palabrasTransitorios
 def muertoDocumentoMin : Nat := palabrasMuertas + palabrasTransitoriosMuertas
-def muertoDocumentoMax : Nat := palabrasSospechosas + palabrasTransitoriosNoVigentes
+def muertoDocumentoMax : Nat := palabrasMuertas + palabrasTransitoriosNoVigentes
 
 theorem palabras_documento : palabrasDocumento = 130351 := by decide +kernel
 
-/-- **La CPEUM completa: entre 27.20 % y 41.17 % de código muerto.** -/
+/-- **La CPEUM completa: entre 27.20 % y 40.61 % del texto está gastado.** -/
 theorem pct_documento :
     puntosBasicos muertoDocumentoMin palabrasDocumento = 2720 ∧
-    puntosBasicos muertoDocumentoMax palabrasDocumento = 4117 := by decide +kernel
+    puntosBasicos muertoDocumentoMax palabrasDocumento = 4061 := by decide +kernel
 
 end Leanstitucion.Metricas
