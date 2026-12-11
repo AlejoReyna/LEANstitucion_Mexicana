@@ -1,7 +1,7 @@
 PY ?= python3
 PDF ?= $(lastword $(sort $(wildcard data/raw/*/CPEUM.pdf)))
 
-.PHONY: descargar datos lean reporte todo limpiar
+.PHONY: descargar datos lean reporte auditar todo limpiar
 
 descargar:
 	$(PY) scripts/descargar_cpeum.py
@@ -24,7 +24,10 @@ lean:
 reporte: lean
 	lake exe reporte
 
-todo: datos reporte
+auditar: lean
+	bash scripts/audit.sh
+
+todo: datos reporte auditar
 
 limpiar:
 	rm -rf .lake

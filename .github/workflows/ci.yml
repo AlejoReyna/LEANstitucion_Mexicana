@@ -14,9 +14,8 @@ jobs:
       - uses: leanprover/lean-action@v1
         with:
           build-args: "--wfail"
-      - name: Sin sorry / native_decide / axiom
-        run: |
-          ! grep -rnE '\bsorry\b|native_decide|^axiom ' Leanstitucion Main.lean
+      - name: Audit (sorry, native_decide, axioms, source hash)
+        run: bash scripts/audit.sh
       - run: lake exe reporte
 
   datos:

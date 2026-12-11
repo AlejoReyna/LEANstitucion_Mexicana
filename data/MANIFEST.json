@@ -1,0 +1,16 @@
+{
+  "source": "Cámara de Diputados del H. Congreso de la Unión, Leyes Federales Vigentes",
+  "norm": "Constitución Política de los Estados Unidos Mexicanos (CPEUM), texto vigente compilado",
+  "latest_reform": "DOF 07-10-2026",
+  "files": [
+    {
+      "file": "CPEUM.pdf",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "bytes": 3146661,
+      "pages": 416,
+      "sha256": "cefb525ae8dfc97a7da40597d2ee918fe254d4bfce88301ff3c9959ced9e6e65",
+      "retrieved": "2026-12-11"
+    }
+  ],
+  "note": "The PDF itself is not committed (data/raw/ is ignored). scripts/descargar_cpeum.py downloads it and writes a manifest with the same fields; scripts/extraer_texto.py records this SHA-256 in data/processed/extraccion.json. If the Cámara republishes the PDF, the hash changes and the pipeline must be rerun."
+}

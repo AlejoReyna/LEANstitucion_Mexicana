@@ -121,7 +121,7 @@ The full list, including findings not yet proved, is in [`docs/HALLAZGOS.md`](do
 4. `scripts/generar_lean.py` and `scripts/generar_lean_transitorios.py` write it all as Lean. Text enters the kernel as a `List Nat` of code points, built at elaboration time by `txt!"…"`, so "Art. 97 says *Cada cuatro años*" is a subsequence search the kernel decides.
 5. `lake build` checks every quote against the text, audits every date, and proves every count and percentage in this README.
 
-No Mathlib, no `sorry`, no `native_decide`, no custom axioms. Main theorems use no axioms, or only `propext`.
+No Mathlib, no `sorry`, no `native_decide`, no custom axioms. [`Audit.lean`](Audit.lean) prints the axioms of all 47 theorems: 35 use none, 12 use only `propext`. [`scripts/audit.sh`](scripts/audit.sh) fails the build otherwise. Technical details are in [`docs/REFERENCE.md`](docs/REFERENCE.md).
 
 The kernel audit has already paid for itself. On its first run `fechas_coherentes` **failed**: the classifier was reading "según Decreto publicado el 3 de octubre de 1990" as a deadline, and marking transitories expired by dates older than their own decree. The build stayed red until the bug was fixed.
 
@@ -143,6 +143,7 @@ Needs [elan](https://github.com/leanprover/elan) (Lean 4.36.0) and Python 3.10+ 
 ```bash
 lake build                         # check every quote, date and number
 lake exe reporte                   # print the summary
+bash scripts/audit.sh              # no sorry, no native_decide, standard axioms only, source hash
 make datos                         # rebuild data/ and the generated Lean from the PDF
 python3 scripts/readme_assets.py   # redraw the images in this README from data/
 ```
