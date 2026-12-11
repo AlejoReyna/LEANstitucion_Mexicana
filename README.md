@@ -307,7 +307,7 @@ queda escrito en el docstring para que se pueda discutir en un PR.
 ### Sin Mathlib
 
 Sólo el núcleo de Lean 4: `decide`, `omega`, `simp`, `rfl`. Probado con **Lean 4.36.0**. No depende de una biblioteca de 2 GB para probar que `2 ≠ 4`.
-Los teoremas principales no usan ningún axioma, o sólo `propext` (`#print axioms`).
+Los teoremas principales no usan ningún axioma, o sólo `propext` (`#print axioms`) .
 
 ---
 
