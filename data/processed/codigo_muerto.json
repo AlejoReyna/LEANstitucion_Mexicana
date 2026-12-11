@@ -1,0 +1,422 @@
+{
+  "resumen": {
+    "palabras_articulado": 76854,
+    "palabras_transitorios_1917": 2056,
+    "palabras_total": 78910,
+    "palabras_muertas": {
+      "DEROGADA": 67,
+      "VENCIDA": 2056,
+      "SOMBREADA": 32,
+      "ZOMBI": 731
+    },
+    "pct_muerto_estricto": 2.73,
+    "pct_muerto_con_zombis": 3.66,
+    "conteos": {
+      "DEROGADA": 22,
+      "VENCIDA": 19,
+      "SOMBREADA": 1,
+      "ZOMBI": 6,
+      "SIC": 12
+    },
+    "punteros_colgantes": 1
+  },
+  "hallazgos": [
+    {
+      "tipo": "DEROGADA",
+      "articulo": 3,
+      "unidad": 2,
+      "texto": "Párrafo tercero. Se deroga."
+    },
+    {
+      "tipo": "DEROGADA",
+      "articulo": 3,
+      "unidad": 18,
+      "texto": "d) Se deroga."
+    },
+    {
+      "tipo": "DEROGADA",
+      "articulo": 3,
+      "unidad": 27,
+      "texto": "III. Se deroga."
+    },
+    {
+      "tipo": "DEROGADA",
+      "articulo": 3,
+      "unidad": 35,
+      "texto": "IX. Se deroga"
+    },
+    {
+      "tipo": "ZOMBI",
+      "articulo": 26,
+      "unidad": 11,
+      "referencias": [
+        {
+          "institucion": "Distrito Federal",
+          "extinta_desde": 20160130,
+          "alias": "Ciudad de México",
+          "puntero_colgante": false
+        }
+      ],
+      "texto": "El organismo calculará en los términos que señale la ley, el valor de la Unidad de Medida y Actualización que será utilizada como unidad de cuenta, índice, base"
+    },
+    {
+      "tipo": "DEROGADA",
+      "articulo": 26,
+      "unidad": 13,
+      "texto": "C. Se deroga"
+    },
+    {
+      "tipo": "DEROGADA",
+      "articulo": 27,
+      "unidad": 35,
+      "texto": "X. (Se deroga)"
+    },
+    {
+      "tipo": "DEROGADA",
+      "articulo": 27,
+      "unidad": 36,
+      "texto": "XI. (Se deroga)"
+    },
+    {
+      "tipo": "DEROGADA",
+      "articulo": 27,
+      "unidad": 37,
+      "texto": "XII. (Se deroga)"
+    },
+    {
+      "tipo": "DEROGADA",
+      "articulo": 27,
+      "unidad": 38,
+      "texto": "XIII. (Se deroga)"
+    },
+    {
+      "tipo": "DEROGADA",
+      "articulo": 27,
+      "unidad": 39,
+      "texto": "XIV. (Se deroga)"
+    },
+    {
+      "tipo": "DEROGADA",
+      "articulo": 27,
+      "unidad": 47,
+      "texto": "XVI. (Se deroga)"
+    },
+    {
+      "tipo": "SIC",
+      "articulo": 27,
+      "unidad": 52,
+      "desde": 19830203
+    },
+    {
+      "tipo": "SIC",
+      "articulo": 28,
+      "unidad": 7,
+      "desde": 19930820
+    },
+    {
+      "tipo": "SIC",
+      "articulo": 47,
+      "unidad": 0,
+      "desde": 19170205
+    },
+    {
+      "tipo": "SIC",
+      "articulo": 72,
+      "unidad": 3,
+      "desde": 19170205
+    },
+    {
+      "tipo": "SIC",
+      "articulo": 72,
+      "unidad": 11,
+      "desde": 19231124
+    },
+    {
+      "tipo": "ZOMBI",
+      "articulo": 73,
+      "unidad": 17,
+      "referencias": [
+        {
+          "institucion": "Asamblea Legislativa del DF",
+          "extinta_desde": 20180917,
+          "alias": "Asamblea Legislativa de la Ciudad de México",
+          "puntero_colgante": true
+        },
+        {
+          "institucion": "Gobierno del DF",
+          "extinta_desde": 20160130,
+          "alias": "Gobierno de la Ciudad de México",
+          "puntero_colgante": false
+        }
+      ],
+      "texto": "2o. Aprobar anualmente los montos de endeudamiento que deberán incluirse en la ley de ingresos, que en su caso requiera el Gobierno del Distrito Federal y las e"
+    },
+    {
+      "tipo": "ZOMBI",
+      "articulo": 73,
+      "unidad": 18,
+      "referencias": [
+        {
+          "institucion": "Distrito Federal",
+          "extinta_desde": 20160130,
+          "alias": "Ciudad de México",
+          "puntero_colgante": false
+        }
+      ],
+      "texto": "3o. Establecer en las leyes las bases generales, para que los Estados, el Distrito Federal y los Municipi os puedan incurrir en endeudamiento; los límites y mod"
+    },
+    {
+      "tipo": "ZOMBI",
+      "articulo": 73,
+      "unidad": 96,
+      "referencias": [
+        {
+          "institucion": "Distrito Federal",
+          "extinta_desde": 20160130,
+          "alias": "Ciudad de México",
+          "puntero_colgante": false
+        }
+      ],
+      "texto": "XXIX-W. Para expedir leyes en materia de responsabilidad hacendaria que tengan por objeto el manejo sostenible de las finanzas públicas en la Federación, los Es"
+    },
+    {
+      "tipo": "DEROGADA",
+      "articulo": 76,
+      "unidad": 10,
+      "texto": "IX. Se deroga."
+    },
+    {
+      "tipo": "DEROGADA",
+      "articulo": 78,
+      "unidad": 6,
+      "texto": "V. Se deroga."
+    },
+    {
+      "tipo": "ZOMBI",
+      "articulo": 79,
+      "unidad": 17,
+      "referencias": [
+        {
+          "institucion": "Distrito Federal",
+          "extinta_desde": 20160130,
+          "alias": "Ciudad de México",
+          "puntero_colgante": false
+        }
+      ],
+      "texto": "III. Investigar los actos u omisiones que impliquen alguna irregularidad o conducta ilícita en el ingreso, egreso, manejo, custodia y aplicación de fondos y rec"
+    },
+    {
+      "tipo": "DEROGADA",
+      "articulo": 89,
+      "unidad": 21,
+      "texto": "XVIII. Se deroga"
+    },
+    {
+      "tipo": "DEROGADA",
+      "articulo": 89,
+      "unidad": 22,
+      "texto": "XIX. Se deroga"
+    },
+    {
+      "tipo": "SIC",
+      "articulo": 90,
+      "unidad": 1,
+      "desde": 20070802
+    },
+    {
+      "tipo": "DEROGADA",
+      "articulo": 95,
+      "unidad": 2,
+      "texto": "II. Se deroga"
+    },
+    {
+      "tipo": "SOMBREADA",
+      "articulo": 97,
+      "unidad": 9,
+      "sombreada_por": 94,
+      "razon": "Art. 94 (ref. DOF 15-09-2024 y 02-06-2026): presidencia rotatoria cada dos años por votación popular",
+      "texto": "Cada cuatro años, el Pleno elegirá de entre sus miembros al Presidente de la Suprema Corte de Justicia de la Nación, el cual no podrá ser reelecto para el perío"
+    },
+    {
+      "tipo": "DEROGADA",
+      "articulo": 105,
+      "unidad": 6,
+      "texto": "e) Se deroga."
+    },
+    {
+      "tipo": "DEROGADA",
+      "articulo": 105,
+      "unidad": 7,
+      "texto": "f) Se deroga."
+    },
+    {
+      "tipo": "DEROGADA",
+      "articulo": 105,
+      "unidad": 23,
+      "texto": "e) Se deroga."
+    },
+    {
+      "tipo": "DEROGADA",
+      "articulo": 105,
+      "unidad": 26,
+      "texto": "h) Se deroga"
+    },
+    {
+      "tipo": "DEROGADA",
+      "articulo": 107,
+      "unidad": 41,
+      "texto": "XIV. Se deroga;"
+    },
+    {
+      "tipo": "DEROGADA",
+      "articulo": 107,
+      "unidad": 48,
+      "texto": "XVIII. Se deroga."
+    },
+    {
+      "tipo": "ZOMBI",
+      "articulo": 109,
+      "unidad": 10,
+      "referencias": [
+        {
+          "institucion": "Distrito Federal",
+          "extinta_desde": 20160130,
+          "alias": "Ciudad de México",
+          "puntero_colgante": false
+        }
+      ],
+      "texto": "Los entes públicos estatales y muni cipales, así como del Distrito Federal y sus demarcaciones territoriales, contarán con órganos internos de control, que tend"
+    },
+    {
+      "tipo": "SIC",
+      "articulo": 111,
+      "unidad": 5,
+      "desde": 19821228
+    },
+    {
+      "tipo": "SIC",
+      "articulo": 115,
+      "unidad": 3,
+      "desde": 19830203
+    },
+    {
+      "tipo": "SIC",
+      "articulo": 117,
+      "unidad": 7,
+      "desde": 19170205
+    },
+    {
+      "tipo": "SIC",
+      "articulo": 123,
+      "unidad": 32,
+      "desde": 19780109
+    },
+    {
+      "tipo": "SIC",
+      "articulo": 123,
+      "unidad": 52,
+      "desde": 19621121
+    },
+    {
+      "tipo": "SIC",
+      "articulo": 123,
+      "unidad": 112,
+      "desde": 19601205
+    },
+    {
+      "tipo": "VENCIDA",
+      "transitorio": "Primero",
+      "palabras": 181
+    },
+    {
+      "tipo": "VENCIDA",
+      "transitorio": "Segundo",
+      "palabras": 78
+    },
+    {
+      "tipo": "VENCIDA",
+      "transitorio": "Tercero",
+      "palabras": 35
+    },
+    {
+      "tipo": "VENCIDA",
+      "transitorio": "Cuarto",
+      "palabras": 39
+    },
+    {
+      "tipo": "VENCIDA",
+      "transitorio": "Quinto",
+      "palabras": 78
+    },
+    {
+      "tipo": "VENCIDA",
+      "transitorio": "Sexto",
+      "palabras": 178
+    },
+    {
+      "tipo": "VENCIDA",
+      "transitorio": "Séptimo",
+      "palabras": 50
+    },
+    {
+      "tipo": "VENCIDA",
+      "transitorio": "Octavo",
+      "palabras": 23
+    },
+    {
+      "tipo": "VENCIDA",
+      "transitorio": "Noveno",
+      "palabras": 41
+    },
+    {
+      "tipo": "VENCIDA",
+      "transitorio": "Décimo",
+      "palabras": 60
+    },
+    {
+      "tipo": "VENCIDA",
+      "transitorio": "Decimoprimero",
+      "palabras": 38
+    },
+    {
+      "tipo": "VENCIDA",
+      "transitorio": "Decimosegundo",
+      "palabras": 60
+    },
+    {
+      "tipo": "VENCIDA",
+      "transitorio": "Decimotercero",
+      "palabras": 32
+    },
+    {
+      "tipo": "VENCIDA",
+      "transitorio": "Decimocuarto",
+      "palabras": 8
+    },
+    {
+      "tipo": "VENCIDA",
+      "transitorio": "Decimoquinto",
+      "palabras": 48
+    },
+    {
+      "tipo": "VENCIDA",
+      "transitorio": "Decimos exto",
+      "palabras": 76
+    },
+    {
+      "tipo": "VENCIDA",
+      "transitorio": "Decimoséptimo",
+      "palabras": 41
+    },
+    {
+      "tipo": "VENCIDA",
+      "transitorio": "Decimoctavo",
+      "palabras": 3
+    },
+    {
+      "tipo": "VENCIDA",
+      "transitorio": "Decimonoveno",
+      "palabras": 987
+    }
+  ]
+}

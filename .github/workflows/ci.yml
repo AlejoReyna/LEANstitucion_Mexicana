@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "0 12 * * 1"   # cada lunes: ¿hubo reforma nueva?
+
+jobs:
+  lean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          build-args: "--wfail"
+      - name: Sin sorry / native_decide / axiom
+        run: |
+          ! grep -rnE '\bsorry\b|native_decide|^axiom ' Leanstitucion Main.lean
+      - run: lake exe reporte
+
+  datos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: ¿Cambió el texto vigente?
+        run: |
+          python3 scripts/descargar_cpeum.py --solo-pdf
+          python3 scripts/extraer_texto.py data/raw/*/CPEUM.pdf
+          python3 scripts/verificar_fragmentos.py

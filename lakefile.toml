@@ -1,0 +1,15 @@
+name = "leanstitucion"
+version = "0.1.0"
+defaultTargets = ["Leanstitucion", "reporte"]
+# Sin Mathlib: sólo el núcleo de Lean 4. Todo lo que se afirma aquí lo revisa el kernel.
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[lean_lib]]
+name = "Leanstitucion"
+
+[[lean_exe]]
+name = "reporte"
+root = "Main"

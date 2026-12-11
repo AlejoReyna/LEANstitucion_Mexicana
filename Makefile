@@ -1,0 +1,27 @@
+PY ?= python3
+PDF ?= $(lastword $(sort $(wildcard data/raw/*/CPEUM.pdf)))
+
+.PHONY: descargar datos lean reporte todo limpiar
+
+descargar:
+	$(PY) scripts/descargar_cpeum.py
+
+datos:
+	@test -n "$(PDF)" || (echo "No hay PDF en data/raw/. Corre 'make descargar' o pasa PDF=ruta"; exit 1)
+	$(PY) scripts/extraer_texto.py $(PDF)
+	$(PY) scripts/segmentar.py
+	$(PY) scripts/escanear_codigo_muerto.py
+	$(PY) scripts/historial_reformas.py
+	$(PY) scripts/generar_lean.py
+	$(PY) scripts/verificar_fragmentos.py
+
+lean:
+	lake build
+
+reporte: lean
+	lake exe reporte
+
+todo: datos reporte
+
+limpiar:
+	rm -rf .lake

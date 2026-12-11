@@ -1,0 +1,19 @@
+import Leanstitucion
+
+open Leanstitucion Leanstitucion.Metricas
+
+def pct (pb : Nat) : String :=
+  let r := pb % 100
+  s!"{pb / 100}.{if r < 10 then "0" else ""}{r} %"
+
+def main : IO Unit := do
+  IO.println "LEANstitución Mexicana · reporte"
+  IO.println s!"  texto vigente a:          {corte}"
+  IO.println s!"  unidades analizadas:      {todas.length}"
+  IO.println s!"  palabras:                 {palabrasTotales}"
+  IO.println s!"  código muerto (estricto): {pct (puntosBasicos palabrasMuertas palabrasTotales)}"
+  IO.println s!"  código muerto (+zombis):  {pct (puntosBasicos palabrasSospechosas palabrasTotales)}"
+  IO.println s!"  lápidas \"Se deroga.\":     {Hallazgos.Derogados.derogadasTotales}"
+  IO.println s!"  erratas (sic):            {Hallazgos.Sic.erratas.length}"
+  IO.println "  contradicciones demostradas: Art. 94 ⟂ Art. 97 (presidencia SCJN)"
+  IO.println "  punteros colgantes:          Art. 73-VIII-2o → Asamblea Legislativa del DF"
