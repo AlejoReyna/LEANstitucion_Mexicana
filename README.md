@@ -113,15 +113,40 @@ The Cámara de Diputados keeps **12 errata** marked `(sic DOF …)`, with the da
 
 The full list, including findings not yet proved, is in [`docs/HALLAZGOS.md`](docs/HALLAZGOS.md) (in Spanish).
 
+### Every reform, replayed byte by byte — and mutation-tested
+
+The Supreme Court (SCJN) publishes a chronological compilation: one PDF per article containing every dated version since 1917. Parsed by position (the version label sits in the left margin, outside the body column), it yields **155 histories** — the 136 articles plus the 19 transitories of 1917 — and **1,036 dated versions**.
+
+Each version is stored as a list of edits over the previous one: **881 reforms, 16,383 edits** in total. The kernel replays every history from its 1917 original, checking length and fingerprint after **each** reform, and proves the final text equals the SCJN's latest version byte for byte (`aXXX_ok`, one per article).
+
+Then the histories are sabotaged. Breaking the first edit of every reform five ways — shift it, drop it, flip a bit, delete one byte too many, apply it twice — produces **4,405 mutants**. The kernel rejects **4,038**. The other **367 survive, and every one of them is equivalent**: applied to the same text it produces exactly the same bytes as the original edit, so it is a second spelling of the same change, not a false history that slipped through. **Zero non-equivalent mutants survive** (`suma_clasificaciones_todas`, with the exact count per article in each generated file).
+
+Cross-checking the two official sources against each other: **84 of the 136 articles are identical** between the SCJN compilation and the Cámara edition once typography is normalised ([`data/processed/cotejo.json`](data/processed/cotejo.json)); most of the rest differ only in typography. One open case is documented in [`docs/HALLAZGOS.md`](docs/HALLAZGOS.md): in the SCJN's 2024 version of Art. 99 a sentence about the Tribunal's staff relations appears twice in a row; the Cámara text has it once. Which printing is faithful to the DOF decree has not been settled here, so no claim is made about it.
+
+On top of the replayed text sits a small language for writing reforms against it:
+
+```lean
+cita presidencia_cuatro_1994 : art 97 al 19941231 dice "Cada cuatro años, el Pleno elegirá"
+
+iniciativa Dosicentos "Reforma que corrige la errata «dosicentos» del art. 123" al 20270101 where
+  en art 123 reemplaza "dosicentos (sic)" por "doscientos"
+
+#revisa Dosicentos   -- meta-level warnings (extinct institutions, UMA, ambiguous targets)
+#prueba Dosicentos   -- re-checks every registered invariant in the kernel, post-reform
+```
+
+`cita` generates a kernel theorem that the quoted bytes stood in that article on that date. `iniciativa` refuses to elaborate unless the replaced text exists in the article at that date, and generates the reformed history plus kernel proofs that it replays correctly. Three examples live in [`Leanstitucion/Iniciativas/`](Leanstitucion/Iniciativas/): aligning Art. 97 with Art. 94, removing the ALDF from Art. 73-VIII, and fixing "dosicentos".
+
 ## How it works
 
 1. `scripts/descargar_cpeum.py` downloads the official PDF from the Cámara de Diputados and records its SHA-256.
 2. `scripts/extraer_texto.py` and `scripts/segmentar.py` split it into 136 articles, 1,661 provisions with their DOF reform dates, and 159 reform decrees with 602 transitories.
 3. `scripts/escanear_codigo_muerto.py` and `scripts/transitorios.py` classify every provision, then apply the hand readings from `data/revision/`.
-4. `scripts/generar_lean.py` and `scripts/generar_lean_transitorios.py` write it all as Lean. Text enters the kernel as a `List Nat` of code points, built at elaboration time by `txt!"…"`, so "Art. 97 says *Cada cuatro años*" is a subsequence search the kernel decides.
-5. `lake build` checks every quote against the text, audits every date, and proves every count and percentage in this README.
+4. `scripts/descargar_scjn.py` downloads the SCJN's 161 per-article PDFs (hashes in [`data/MANIFEST.json`](data/MANIFEST.json)); `scripts/historia_scjn.py` separates the margin label of each version from the body text and dates it; `scripts/cotejar_fuentes.py` diffs the SCJN's latest text against the Cámara's.
+5. `scripts/generar_lean.py`, `scripts/generar_lean_transitorios.py` and `scripts/generar_lean_historia.py` write it all as Lean. Snapshot text enters the kernel as a `List Nat` of code points (`txt!"…"`), and history text as a single Nat in base 256 (`bytes!"…"`), so splicing a reform or checking a quote is arithmetic the kernel decides.
+6. `lake build` checks every quote against the text, audits every date, replays all 155 histories from 1917, classifies all 4,405 mutants, and proves every count and percentage in this README.
 
-No Mathlib, no `sorry`, no `native_decide`, no custom axioms. [`Audit.lean`](Audit.lean) prints the axioms of all 47 theorems: 35 use none, 12 use only `propext`. [`scripts/audit.sh`](scripts/audit.sh) fails the build otherwise. Technical details are in [`docs/REFERENCE.md`](docs/REFERENCE.md).
+No Mathlib, no `sorry`, no `native_decide`, no custom axioms. [`Audit.lean`](Audit.lean) prints the axioms of all 377 theorems: 208 use none, 169 use only `propext`. [`scripts/audit.sh`](scripts/audit.sh) fails the build otherwise. Technical details are in [`docs/REFERENCE.md`](docs/REFERENCE.md).
 
 The kernel audit has already paid for itself. On its first run `fechas_coherentes` **failed**: the classifier was reading "según Decreto publicado el 3 de octubre de 1990" as a deadline, and marking transitories expired by dates older than their own decree. The build stayed red until the bug was fixed.
 
@@ -138,31 +163,32 @@ If the next reform moves any number, `lake build` fails and someone has to updat
 
 ## Run it
 
-Needs [elan](https://github.com/leanprover/elan) (Lean 4.36.0) and Python 3.10+ with `pypdf`.
+Needs [elan](https://github.com/leanprover/elan) (Lean 4.36.0) and Python with `pypdf` and `cryptography` ([`requirements.txt`](requirements.txt); some SCJN PDFs are AES-encrypted without a user password).
 
 ```bash
-lake build                         # check every quote, date and number
+lake build                         # check every quote, date, replay and number
 lake exe reporte                   # print the summary
-bash scripts/audit.sh              # no sorry, no native_decide, standard axioms only, source hash
-make datos                         # rebuild data/ and the generated Lean from the PDF
+bash scripts/audit.sh              # no sorry, no native_decide, standard axioms only, source hashes
+make descargar-scjn                # download the SCJN's 161 per-article PDFs
+make datos                         # rebuild data/ and the generated Lean from both PDFs' sets
 python3 scripts/readme_assets.py   # redraw the images in this README from data/
 ```
 
 ## How it was made
 
 - Follows [chiLEAN](https://github.com/maria-rcks/chiLEAN), which did this for the Constitution of Chile, and [leanvidhan](https://github.com/Kuberwastaken/leanvidhan), for India. "Spent" uses chiLEAN's definition. One difference matters when comparing: in Chile the transitory provisions are part of the constitution itself. In Mexico they travel with each reform decree and the Cámara compiles them. Leave them out and the figure is 2.7%.
-- The text is the official compiled edition, last reform DOF 07-10-2026.
-- Quotes, dates and arithmetic are checked by the kernel. Whether a transitory is spent is a judgment: by rule for 394, by an AI-assisted reading for 208. No lawyer has reviewed the readings.
+- The snapshot text is the Cámara's official compiled edition, last reform DOF 07-10-2026. The histories come from the SCJN's chronological compilation, cross-checked against the Cámara text (84 of 136 articles identical modulo typography; see the open Art. 99 case above).
+- Quotes, dates, replays and arithmetic are checked by the kernel. Whether a transitory is spent is a judgment: by rule for 394, by an AI-assisted reading for 208. No lawyer has reviewed the readings.
 - "Spent" measures the *text*, not all its *effects*. A transitory saying "cases already filed continue under the old law" can still govern pending cases. The reading kept those as in force when a case could still be open.
 - The images above are generated from `data/` by `scripts/readme_assets.py`.
 
 ## Limits
 
-This is a model of the wording. It knows nothing about case law, the Supreme Court, or how practice resolves a clash. It is not an official edition and not legal advice.
+This is a model of the wording. It knows nothing about case law, the Supreme Court, or how practice resolves a clash. It is not an official edition and not legal advice. The kernel verifies the histories against the *extracted* SCJN version texts; whether extraction matches the printed PDF is the trust boundary (one case, Art. 99, is documented as open). The 602 reform-decree transitories are classified from the Cámara snapshot, not replayed.
 
 ## Sources and license
 
-Code and proofs: [Apache 2.0](LICENSE). Constitutional text: not subject to copyright (Ley Federal del Derecho de Autor, art. 14, fr. VIII), from the [Cámara de Diputados](https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf). See [NOTICE](NOTICE).
+Code and proofs: [Apache 2.0](LICENSE). Constitutional text: not subject to copyright (Ley Federal del Derecho de Autor, art. 14, fr. VIII), from the [Cámara de Diputados](https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf) and the [SCJN's chronological compilation](https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos). See [NOTICE](NOTICE).
 
 <p align="center"><sub>"Esta Constitución no perderá su fuerza y vigor, aun cuando por alguna rebelión se interrumpa su observancia." (Art. 136)<br>
 Nor does it lose it over a red <code>lake build</code>. But it helps to know.</sub></p>

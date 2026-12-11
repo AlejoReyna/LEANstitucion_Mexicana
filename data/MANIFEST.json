@@ -12,5 +12,982 @@
       "retrieved": "2026-12-11"
     }
   ],
-  "note": "The PDF itself is not committed (data/raw/ is ignored). scripts/descargar_cpeum.py downloads it and writes a manifest with the same fields; scripts/extraer_texto.py records this SHA-256 in data/processed/extraccion.json. If the Cámara republishes the PDF, the hash changes and the pipeline must be rerun."
+  "note": "The PDF itself is not committed (data/raw/ is ignored). scripts/descargar_cpeum.py downloads it and writes a manifest with the same fields; scripts/extraer_texto.py records this SHA-256 in data/processed/extraccion.json. If the Cámara republishes the PDF, the hash changes and the pipeline must be rerun. La sección 'scjn' fija los hashes de los 161 PDFs de la compilación cronológica; scripts/historia_scjn.py los separa en data/processed/historia.json (no versionado, 7 MB: se regenera) y scripts/generar_lean_historia.py escribe Leanstitucion/Historia/Datos/.",
+  "scjn": {
+    "source": "Suprema Corte de Justicia de la Nación, Centro de Documentación y Análisis, Archivos y Compilación de Leyes: compilación cronológica de la CPEUM por artículo (un PDF por artículo, con todas sus versiones fechadas)",
+    "index_url": "https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos",
+    "retrieved": "2026-12-11",
+    "descargar": "python3 scripts/descargar_scjn.py (escribe data/raw/scjn/<fecha>/manifest.json; data/raw/ no se versiona)",
+    "pdfs": 161,
+    "agregado_sha256": "0e0a189bfb34308c0ee3fe31f5b16a22d4f3bd9e6648b9c0ccf2ad9d6b76e82d",
+    "agregado_formula": "SHA-256 de las líneas '<clave> <sha256>\\n' de esta lista, en orden de clave",
+    "archivos": [
+      {
+        "clave": "CPEUM-001",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-001.pdf",
+        "bytes": 177216,
+        "sha256": "fd7ca6c3718df03801828b33b1e06b03f0058a3daaf16bfbb18724fb986e480d"
+      },
+      {
+        "clave": "CPEUM-002",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-002_3.pdf",
+        "bytes": 216443,
+        "sha256": "7ae24d5d3f6c485da6f012ac03a4a98b89b51b34cd580f1f31364801de9c3381"
+      },
+      {
+        "clave": "CPEUM-003",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-003_5.pdf",
+        "bytes": 337930,
+        "sha256": "d850f4e501af053f23bb337dfdd4c145af1ad9d715b0a35bda65e86094a5c1e8"
+      },
+      {
+        "clave": "CPEUM-004",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-004_2.pdf",
+        "bytes": 303700,
+        "sha256": "051793e9d9b6a854a4a406626013d2825fc2677d170e1d8450802db5a195d740"
+      },
+      {
+        "clave": "CPEUM-005",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-005_0.pdf",
+        "bytes": 79049,
+        "sha256": "64169ecc5a85bad84028c0d67213f6387aafa395100810bf22e8c6b1ebcf49dc"
+      },
+      {
+        "clave": "CPEUM-006",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-006_0.pdf",
+        "bytes": 162288,
+        "sha256": "6707d674a7346b75268ba201128eb0b2db1e25041487148e1520849107f05394"
+      },
+      {
+        "clave": "CPEUM-007",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-007.pdf",
+        "bytes": 184972,
+        "sha256": "06f0d313feef11ae2a0f26bfa066fc7ca8886fa67e6dbdd579dc8fad2129c6ba"
+      },
+      {
+        "clave": "CPEUM-008",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-008.pdf",
+        "bytes": 193956,
+        "sha256": "b496b6b74bf34727c80794c30dee5ebf9991b42f3f798de7763a2bc9a4b90083"
+      },
+      {
+        "clave": "CPEUM-009",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-009_1.pdf",
+        "bytes": 193052,
+        "sha256": "99bae4b2fe4643f0ae5f2da2c500e57967803fccae379972be3aa9d2075df055"
+      },
+      {
+        "clave": "CPEUM-010",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-010_0.pdf",
+        "bytes": 47572,
+        "sha256": "c9741a900d0e2e15dad6ded2041ec37819b2c006f8e00588513165434ddf3c6a"
+      },
+      {
+        "clave": "CPEUM-011",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-011_0.pdf",
+        "bytes": 51007,
+        "sha256": "3a54c96d6c78fcd73a1c8c4df8163784571d2d779cf2865dc289f229b1a364d7"
+      },
+      {
+        "clave": "CPEUM-012",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-012_0.pdf",
+        "bytes": 39237,
+        "sha256": "6af3a5dd969d6ac686b5d22b9663c6305ca094552a768c4ddd250722ae6c949d"
+      },
+      {
+        "clave": "CPEUM-013",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-013_1.pdf",
+        "bytes": 43447,
+        "sha256": "94b8b9456e6bb54651414c02017dbd765a755b8ed70d16e7d0caae9b4494d40a"
+      },
+      {
+        "clave": "CPEUM-014",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-014_0.pdf",
+        "bytes": 34678,
+        "sha256": "1c30b88289863d2e0943e30217097d23c95e9ef7535d33acfb7f40226c41e615"
+      },
+      {
+        "clave": "CPEUM-015",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-015_0.pdf",
+        "bytes": 32869,
+        "sha256": "6955d0bf3859c26ee6938c4cb537f4303894bb83210d6d7b411f6ea1ef7da8ec"
+      },
+      {
+        "clave": "CPEUM-016",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-016_1.pdf",
+        "bytes": 202923,
+        "sha256": "24cb87ed02f61afc06753e40c7a0c7ce447a4d1c89376058b6fdf261d0d3fa63"
+      },
+      {
+        "clave": "CPEUM-017",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-017_0.pdf",
+        "bytes": 68734,
+        "sha256": "24c6fc33e2f2e4641918778d25def25eddb96f95799c8134a98148dd6ff54c84"
+      },
+      {
+        "clave": "CPEUM-018",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-018.pdf",
+        "bytes": 142869,
+        "sha256": "5dd2fdb3f7f02b4c7781e52697e528f6afdc2f1ca697141facec625a96c3d625"
+      },
+      {
+        "clave": "CPEUM-019",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-019_1.pdf",
+        "bytes": 111980,
+        "sha256": "f192688ff0c60c7530bba6979eda746fa049169cd651f0a4e6c1dbce86cdd26c"
+      },
+      {
+        "clave": "CPEUM-020",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-020_1.pdf",
+        "bytes": 206999,
+        "sha256": "e1868f3de68b07ff5476964b2ddcf7da54667e6f73b335ae373e3dd87b75e27c"
+      },
+      {
+        "clave": "CPEUM-021",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-021_3.pdf",
+        "bytes": 150637,
+        "sha256": "d33a0581666852836547762cc4df7581eacd6ca9fa4a144c6a7d87b46f4acf93"
+      },
+      {
+        "clave": "CPEUM-022",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-022.pdf",
+        "bytes": 72940,
+        "sha256": "4e9ff12910312755d7866b2d196e6e8cbfd981b0ed172accf02c6f123fcdb110"
+      },
+      {
+        "clave": "CPEUM-023",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-023_0.pdf",
+        "bytes": 27317,
+        "sha256": "ac7c7aa91e41bbc032eb5f75aad1674861da4920e878e9395ae159d205673a44"
+      },
+      {
+        "clave": "CPEUM-024",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-024_0.pdf",
+        "bytes": 35042,
+        "sha256": "58efc1f7ea10d56d8ad6eb047f75be7c05696b2615cc7fb0b812eeacbf472596"
+      },
+      {
+        "clave": "CPEUM-025",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-025_1.pdf",
+        "bytes": 115815,
+        "sha256": "da86054573910c1403f37f6a24ab7e94fe9112ad111fb13d470f3fbc6c4281c7"
+      },
+      {
+        "clave": "CPEUM-026",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-026_0.pdf",
+        "bytes": 120251,
+        "sha256": "0b2bf3e0bd74295a1c2136b41a8ac6374360315db399d859d416303714eb34a6"
+      },
+      {
+        "clave": "CPEUM-027",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-027_2.pdf",
+        "bytes": 1694487,
+        "sha256": "9c79d37ffc352a781d64833cada72a39f094a1b84d393982a1acb965e16d40d1"
+      },
+      {
+        "clave": "CPEUM-028",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-028_4.pdf",
+        "bytes": 658320,
+        "sha256": "d8a5d9aa9ede3a3f3a44fda126cefe1b4443c119a2e52c5414cfa3574fb093a1"
+      },
+      {
+        "clave": "CPEUM-029",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-029_0.pdf",
+        "bytes": 48718,
+        "sha256": "2edc1383200964da146ed849c5da1084f7136de02580b85790a3b0d49296b88c"
+      },
+      {
+        "clave": "CPEUM-030",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-030_0.pdf",
+        "bytes": 48069,
+        "sha256": "b515a1d4f4e7e7335b2c6426b950c14b824e5e69a61e26ac571210bbf44e2cd4"
+      },
+      {
+        "clave": "CPEUM-031",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-031_0.pdf",
+        "bytes": 59971,
+        "sha256": "c59ff6aedf1ff840a562ec4307d72eb7728f058c15424b4011ae9583ece4e96b"
+      },
+      {
+        "clave": "CPEUM-032",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-032_1.pdf",
+        "bytes": 43874,
+        "sha256": "47c54a31a945a8a6761ba479c0f835eff51f22fc479d14c18c12e358efab8c40"
+      },
+      {
+        "clave": "CPEUM-033",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-033_1.pdf",
+        "bytes": 31161,
+        "sha256": "819b03b27acd97a838740099d9080bdf103d07ca50e15c7ef4bcb97adf08143e"
+      },
+      {
+        "clave": "CPEUM-034",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-034_0.pdf",
+        "bytes": 31462,
+        "sha256": "fa6df8b65c2e17969ccf7047593ce9ea7881e0116b29b8290fb58f46486ebadc"
+      },
+      {
+        "clave": "CPEUM-035",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-035_2.pdf",
+        "bytes": 145124,
+        "sha256": "12aa5ca2468270d5cedbfc8f68a91ad18b1288db981b3c6f11488d962ad1ceba"
+      },
+      {
+        "clave": "CPEUM-036",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-036_0.pdf",
+        "bytes": 55755,
+        "sha256": "a0052b836caaefc649e4d7b97626b7081f3f38176e78e32f08f30fc03075a322"
+      },
+      {
+        "clave": "CPEUM-037",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-037.pdf",
+        "bytes": 49234,
+        "sha256": "e5f197e360352d735f25b84fb7e345df9837fc62243a8bdec5429a6b5400b220"
+      },
+      {
+        "clave": "CPEUM-038",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-038_0.pdf",
+        "bytes": 35912,
+        "sha256": "113340bc3d5881abb0da5794f72d9601d6ad9999b002cf3b20e8fd2539fd90f0"
+      },
+      {
+        "clave": "CPEUM-039",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-039.pdf",
+        "bytes": 27269,
+        "sha256": "bd0c6b889eff68543e31d8ba8c3e2d3a56d1e685068e0b72289d3a54a44faf05"
+      },
+      {
+        "clave": "CPEUM-040",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-040_0.pdf",
+        "bytes": 35908,
+        "sha256": "62bffc21a39277b3492db933f5121730daf74f50edcebd9942672d67923ba08f"
+      },
+      {
+        "clave": "CPEUM-041",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-041_6.pdf",
+        "bytes": 965722,
+        "sha256": "6dffab3b2536beafe11dde913e62813600e29e386680dc71ded947faece29faa"
+      },
+      {
+        "clave": "CPEUM-042",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-042.pdf",
+        "bytes": 32114,
+        "sha256": "04594b660cb9bc9b16ba73c69b52cf25989e8cb5590e996e3064f4729fab93b1"
+      },
+      {
+        "clave": "CPEUM-043",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-043.pdf",
+        "bytes": 60360,
+        "sha256": "35a628b9d040591a77f80e052f98283eddb96779df2ee9f1bec3c342eb4e408e"
+      },
+      {
+        "clave": "CPEUM-044",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-044.pdf",
+        "bytes": 31516,
+        "sha256": "bac5e8da9545ddad93981316540e3292067867a804a67864452a861e7370ba38"
+      },
+      {
+        "clave": "CPEUM-045",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-045.pdf",
+        "bytes": 55126,
+        "sha256": "d8cac9168bec39d9607bec240e7196250812ab7e1db86fcf4c42782a1f9305dc"
+      },
+      {
+        "clave": "CPEUM-046",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-046.pdf",
+        "bytes": 35172,
+        "sha256": "1accfafbdf05917e14ea9da1a893c1cc032f0e161388f9ee6d9f238b72343585"
+      },
+      {
+        "clave": "CPEUM-047",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-047.pdf",
+        "bytes": 27205,
+        "sha256": "2de6a1afbb0ed3e3b8c1c56d7532e3d6f1d3ca77d0300313a48fe5a0c876a564"
+      },
+      {
+        "clave": "CPEUM-048",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-048.pdf",
+        "bytes": 30720,
+        "sha256": "c938bfed738bf77a4a6896f7f9616af0ebe7363110600ebccf6883210988c82e"
+      },
+      {
+        "clave": "CPEUM-049",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-049.pdf",
+        "bytes": 160079,
+        "sha256": "db12602d20b6fb3ec543d1080c7c43c0b8905d2d4b81f4ed94b20a97019051ea"
+      },
+      {
+        "clave": "CPEUM-050",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-050.pdf",
+        "bytes": 27191,
+        "sha256": "0667cce1c453da79b89315eb849ea992d6b1e88543fe0446006713044a416273"
+      },
+      {
+        "clave": "CPEUM-051",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-051.pdf",
+        "bytes": 31130,
+        "sha256": "1e88aad9f5a361c8190c6695d4790f7c9ed65fc32021639d1079cb30f2b4f228"
+      },
+      {
+        "clave": "CPEUM-052",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-052.pdf",
+        "bytes": 47720,
+        "sha256": "ba19e7ebc2bcdceaf73698cc0e9a26dbcac6c320ff17de61d691bc98f09e84a0"
+      },
+      {
+        "clave": "CPEUM-053",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-053.pdf",
+        "bytes": 39580,
+        "sha256": "a520f5d1d03dcdb08570f8017516bf83dde29033b7705699e87a6486ca03729d"
+      },
+      {
+        "clave": "CPEUM-054",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-054.pdf",
+        "bytes": 85663,
+        "sha256": "37a839f0468a7241b29ac19aa9de481c950061a53bf0c04bd095b31affe748ee"
+      },
+      {
+        "clave": "CPEUM-055",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-055_2.pdf",
+        "bytes": 121385,
+        "sha256": "02b058f03eac1b09ea66a00d030bdca348fde65316dd5f8486bdd0f2edfe6a38"
+      },
+      {
+        "clave": "CPEUM-056",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-056.pdf",
+        "bytes": 48508,
+        "sha256": "ce86d00c3b3989b928dd53d8cdd4670865f60476683d092c5982b8de0cc30225"
+      },
+      {
+        "clave": "CPEUM-057",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-057.pdf",
+        "bytes": 29589,
+        "sha256": "828f00d56211b096817571d0c4b75c07f8ba650bb32ec521ad3889438e1422ff"
+      },
+      {
+        "clave": "CPEUM-058",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-058.pdf",
+        "bytes": 34886,
+        "sha256": "6f223c727468948724f3b82c63ac1e4cd2c466a63ae9ab1e660d2a762bd163f4"
+      },
+      {
+        "clave": "CPEUM-059",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-059_0.pdf",
+        "bytes": 36789,
+        "sha256": "238e5312d5330228c0a5e8e851b63054f41a4408463f1d3e17a0f24a3f6a4039"
+      },
+      {
+        "clave": "CPEUM-060",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-060_0.pdf",
+        "bytes": 59930,
+        "sha256": "6758ef4163ec5e1d583fa786c22a2300289de35d2bb1b46192eef57aac0aa290"
+      },
+      {
+        "clave": "CPEUM-061",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-061_0.pdf",
+        "bytes": 30736,
+        "sha256": "97cf686c692bfe30bea6e1ff03219d5babdf373e0dccbc545b35e1bdf567da94"
+      },
+      {
+        "clave": "CPEUM-062",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-062.pdf",
+        "bytes": 31671,
+        "sha256": "baf217abd6382f4c3059d31d1219438475a2450426b79bbca6be02578673e9e4"
+      },
+      {
+        "clave": "CPEUM-063",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-063.pdf",
+        "bytes": 54957,
+        "sha256": "adbd5578e13748a4fba59fcf073abc5137c4e1c36ae1b1d325783a3316d5fd9f"
+      },
+      {
+        "clave": "CPEUM-064",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-064.pdf",
+        "bytes": 27556,
+        "sha256": "67b42350a983d2b8f39909aa8799de79337e9f47fa444d8d0566cbc9256d12d3"
+      },
+      {
+        "clave": "CPEUM-065",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-065_1.pdf",
+        "bytes": 48125,
+        "sha256": "2f80545340b9bf48da78d82ab45a407296d86d2040fd627cb532022ea6eb5330"
+      },
+      {
+        "clave": "CPEUM-066",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-066.pdf",
+        "bytes": 36068,
+        "sha256": "059b86b6b67fc223e6f26b4a56c337cd0f49bedeb946680248710f9bbbc351b8"
+      },
+      {
+        "clave": "CPEUM-067",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-067.pdf",
+        "bytes": 46478,
+        "sha256": "67821cd3ae0957093fb74018fc7eec35c67b157fcd7425217bf6a57c25a84eb8"
+      },
+      {
+        "clave": "CPEUM-068",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-068.pdf",
+        "bytes": 104675,
+        "sha256": "ecad57002adf876ddde52ccf8e02d260ae5b6f3fb72a71c5b9f35e68a8bf7749"
+      },
+      {
+        "clave": "CPEUM-069",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-069.pdf",
+        "bytes": 41711,
+        "sha256": "c98ca3dd1656166f10ba4aad1734297b41222511740895447a5dff9395c26c6a"
+      },
+      {
+        "clave": "CPEUM-070",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-070.pdf",
+        "bytes": 74740,
+        "sha256": "d18bbe1d32f7306a8d118bc3471ad6a59005b38f4ef6f40da3680153ce4800ba"
+      },
+      {
+        "clave": "CPEUM-071",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-071.pdf",
+        "bytes": 45344,
+        "sha256": "21d0ff7ed39c92594d7ed5605640b368526d75d053e79aca5d3c17e294d7474d"
+      },
+      {
+        "clave": "CPEUM-072",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-072.pdf",
+        "bytes": 71429,
+        "sha256": "07bd5ef4a7a45e27af924fda81699c1346a264f7da3cc512fda30effdaa7452c"
+      },
+      {
+        "clave": "CPEUM-073",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-073_5.pdf",
+        "bytes": 5103278,
+        "sha256": "5c76e4f6e573230f0c7096bed0751a09985f83b1f33cbae7935293cc25cef1c2"
+      },
+      {
+        "clave": "CPEUM-074",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-074_0.pdf",
+        "bytes": 264918,
+        "sha256": "e80792dc2c061395ea7216fe0974bcb37f1bcad4a8a13c4906832124490afc99"
+      },
+      {
+        "clave": "CPEUM-075",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-075.pdf",
+        "bytes": 32933,
+        "sha256": "5c2e84f4d1c74ab5558d2ae48d316dcf1ea1db0145748f89f3e1d2f1838bcbdf"
+      },
+      {
+        "clave": "CPEUM-076",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-076_2.pdf",
+        "bytes": 243353,
+        "sha256": "decb110e653b938f07f2671ed833714b26f5244269bd40f0b2dad16a3a03eb76"
+      },
+      {
+        "clave": "CPEUM-077",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-077.pdf",
+        "bytes": 37078,
+        "sha256": "fbeb5399cb0ed8d08bf4dd5af0cf44552916ea3e45aeb70d9b1b39c8ae5dae84"
+      },
+      {
+        "clave": "CPEUM-078",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-078_2.pdf",
+        "bytes": 87238,
+        "sha256": "24a2da519ff70cb51d6fba4479aff8c9bfe144a25c7815e7e7e4beff58efe7bf"
+      },
+      {
+        "clave": "CPEUM-079",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-079.pdf",
+        "bytes": 254873,
+        "sha256": "a22824e0ca0c489fe4c58e458d61efbfec2d07c207775ed1e907257fbf044afa"
+      },
+      {
+        "clave": "CPEUM-080",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-080.pdf",
+        "bytes": 27213,
+        "sha256": "5d91b61beb16daaeb7a57da95680cfdac89fe04bd777930c9ad8ef3ec9902195"
+      },
+      {
+        "clave": "CPEUM-081",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-081_0.pdf",
+        "bytes": 29888,
+        "sha256": "65d9d72475325346f5830bd8465e1332449c4d6e615032263b0dca0601ab73ec"
+      },
+      {
+        "clave": "CPEUM-082_2",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-082_2_0.pdf",
+        "bytes": 130360,
+        "sha256": "9eb5a247bce1bb31d7dd5876f3c538b6ff62becb7f6b9177af9db104d527525b"
+      },
+      {
+        "clave": "CPEUM-083",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-083.pdf",
+        "bytes": 40758,
+        "sha256": "5516401af323e6be784e073c8e24d22073e2eee3f706d990e6d2a5bf00fbf943"
+      },
+      {
+        "clave": "CPEUM-084",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-084.pdf",
+        "bytes": 66971,
+        "sha256": "e097bb60db8ed822f07fb448ef9a7828d973843cffaeb5006cc5e094c1cf859e"
+      },
+      {
+        "clave": "CPEUM-085",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-085.pdf",
+        "bytes": 46345,
+        "sha256": "081fd8e7309398243be9c3711ac62f5b921f532ef4c1d5599a2d6caeb326af4c"
+      },
+      {
+        "clave": "CPEUM-086",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-086.pdf",
+        "bytes": 27255,
+        "sha256": "ab2f0822b4ff8fc6e4e75c252ef629689b1b8f5bc4cc0eeb354af35c256ac38d"
+      },
+      {
+        "clave": "CPEUM-087",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-087.pdf",
+        "bytes": 32582,
+        "sha256": "1241353f52c42fd7aa21c06fa32c94bb540413b690a45d33bb4b1e0b796f1ae4"
+      },
+      {
+        "clave": "CPEUM-088",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-088.pdf",
+        "bytes": 31563,
+        "sha256": "18b5cd620555cf17bc1ad5e991308ae929fabc744706e27a9f6aa805f5262162"
+      },
+      {
+        "clave": "CPEUM-089",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-089_4.pdf",
+        "bytes": 333993,
+        "sha256": "c95bd003549fd4c7a18f68b4bd4a53389d9cb0f1265b7b7c2581db18f0180d7c"
+      },
+      {
+        "clave": "CPEUM-090",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-090.pdf",
+        "bytes": 37428,
+        "sha256": "f4e31529f3e42018acc5302b407c2247583dab01813432e4398bbdb023bd4527"
+      },
+      {
+        "clave": "CPEUM-091",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-091_0.pdf",
+        "bytes": 29926,
+        "sha256": "eb527e619f1625ea9f1ad84b322c03decc36ca39a4e849b5c458c7968cc7874c"
+      },
+      {
+        "clave": "CPEUM-092",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-092.pdf",
+        "bytes": 31861,
+        "sha256": "e793c3475a6b3c82e8cebcafabd0969bb9d38afd3facf2ddae8af8c795642363"
+      },
+      {
+        "clave": "CPEUM-093",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-093.pdf",
+        "bytes": 53913,
+        "sha256": "8b1a1531d7fbd9f5d140d8890fccd8822024c3bda026849d418506d6c0a945d4"
+      },
+      {
+        "clave": "CPEUM-094",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-094_2.pdf",
+        "bytes": 187949,
+        "sha256": "c95293a84486bdec876b5ba138737f7792fbe057384ac48c88bac42df7e86840"
+      },
+      {
+        "clave": "CPEUM-095",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-095_0.pdf",
+        "bytes": 68431,
+        "sha256": "daeaf87d863f3a8718e1b512d84c636c69efbc371f12122364f0542c269201af"
+      },
+      {
+        "clave": "CPEUM-096",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-096_1.pdf",
+        "bytes": 94574,
+        "sha256": "2e6417dcc514da3fea6fd1d507a825e49a41acc80ba8aef637f403c2c63e2c0d"
+      },
+      {
+        "clave": "CPEUM-097",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-097_2.pdf",
+        "bytes": 147903,
+        "sha256": "ad9fc4436ea0d75e34459a7e3230108822e44bd412948ba6059c9dcd2f243f5f"
+      },
+      {
+        "clave": "CPEUM-098",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-098_1.pdf",
+        "bytes": 64338,
+        "sha256": "7b07e56fc2f24bcc4e36bb1ef583feab47e1705cc42342c75edba9a611465405"
+      },
+      {
+        "clave": "CPEUM-099",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-099_0.pdf",
+        "bytes": 181655,
+        "sha256": "9b0ec66a9229c3cadc363acf325d3c8dde9a9fdd8f4f06a1784e26a9ab8dea67"
+      },
+      {
+        "clave": "CPEUM-100",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-100_1.pdf",
+        "bytes": 142619,
+        "sha256": "a439ce33eb1846de0c909e207d4dfe979de317e03c78303272d37e4092ecf6b6"
+      },
+      {
+        "clave": "CPEUM-101",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-101_0.pdf",
+        "bytes": 76811,
+        "sha256": "f8f047f63bd524c32cf0ef6bf4a5d20948ed279a4b24a24d99b54f6dd1795e9f"
+      },
+      {
+        "clave": "CPEUM-102",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-102.pdf",
+        "bytes": 177631,
+        "sha256": "0db6ec677a0d4f3bdcd67513b934fa53cddf81b0ca2494719ef65e35c2373c19"
+      },
+      {
+        "clave": "CPEUM-103",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-103.pdf",
+        "bytes": 41005,
+        "sha256": "3bbe7cf0edac03bac413324c9bad844e8b2dda438fe1dcca5d0d48f1fa8d5cc8"
+      },
+      {
+        "clave": "CPEUM-104",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-104.pdf",
+        "bytes": 97269,
+        "sha256": "12742e262dfe5f7580b15562ffb951588a6887b381761dd5c5773c6537bd5e61"
+      },
+      {
+        "clave": "CPEUM-105",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-105_2.pdf",
+        "bytes": 316522,
+        "sha256": "6109c02ab3edf10f2d5dbdba916d1155db019161e205c47b1955543426d955a2"
+      },
+      {
+        "clave": "CPEUM-106",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-106.pdf",
+        "bytes": 35829,
+        "sha256": "dfc060d8d8645efb34c424663697b80704b4ccfd9df61326cf70f1a3b84d5fdf"
+      },
+      {
+        "clave": "CPEUM-107",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-107_1.pdf",
+        "bytes": 1029087,
+        "sha256": "f7749e2e0e3cb49ee030dcc32ea4aa4813b5578217f66f587b3767e5c39332e7"
+      },
+      {
+        "clave": "CPEUM-108",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-108.pdf",
+        "bytes": 100117,
+        "sha256": "7db458c466920981b13484f45cec48f66572d5b83c7f720f216c93794a824969"
+      },
+      {
+        "clave": "CPEUM-109",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-109.pdf",
+        "bytes": 57717,
+        "sha256": "b53dee9da93c5094eaa84635bd81673bdd9207a7ca4eccd4e1197fe17f2726e4"
+      },
+      {
+        "clave": "CPEUM-110",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-110_1.pdf",
+        "bytes": 101656,
+        "sha256": "b820d7a3a1bee012e308a5ede7e0815bf63d9129a6023976220397197e3e8d0d"
+      },
+      {
+        "clave": "CPEUM-111",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-111_0.pdf",
+        "bytes": 161386,
+        "sha256": "71e9b05f1813355db3eb7729c63c207cc5a0d518844fb4b941cba6abf26111d7"
+      },
+      {
+        "clave": "CPEUM-112",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-112.pdf",
+        "bytes": 30979,
+        "sha256": "f16f3bc7799a515c886fe4bf2c89e7514ed571f40200bb8962709e2828795683"
+      },
+      {
+        "clave": "CPEUM-113",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-113_2.pdf",
+        "bytes": 63979,
+        "sha256": "e7771f4c01650702d4b497e7583ce5b167d2edef208cca0525491b71aae14362"
+      },
+      {
+        "clave": "CPEUM-114",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-114.pdf",
+        "bytes": 37510,
+        "sha256": "4040c2805d29c62f004ea25d230bf56a49b5f5843ce089556a2f16cee2c10f58"
+      },
+      {
+        "clave": "CPEUM-115",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-115_2.pdf",
+        "bytes": 572001,
+        "sha256": "537985f1aedb7ac684315b1c9436a2c5f91597f163216b12395ea91fe07d92d6"
+      },
+      {
+        "clave": "CPEUM-116",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-116_9.pdf",
+        "bytes": 1540688,
+        "sha256": "663082770474076dab7eb38b9a7eff76815d8f4f6738ed535e5183b76eaa5053"
+      },
+      {
+        "clave": "CPEUM-117",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-117.pdf",
+        "bytes": 83129,
+        "sha256": "9f1ed652baa5a7938711b05871f26b4cfc3e87bb6e1cb2cb07a11e298456b2be"
+      },
+      {
+        "clave": "CPEUM-118",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-118_0.pdf",
+        "bytes": 30521,
+        "sha256": "aed5c05f111d6fc42ca7ffc1b4814eefd46a3794fc9f41fab67ff056f3fcd67b"
+      },
+      {
+        "clave": "CPEUM-119",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-119.pdf",
+        "bytes": 48492,
+        "sha256": "1040d1b77edff3b8680e0268e96e7ac6bb5a4354b88df122086b7e9a091aca2f"
+      },
+      {
+        "clave": "CPEUM-120",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-120.pdf",
+        "bytes": 30394,
+        "sha256": "30b467224de78de2a405f81ba9a7f4cddbbdc1786d0c7e362eabdeebabb4cc02"
+      },
+      {
+        "clave": "CPEUM-121",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-121.pdf",
+        "bytes": 38181,
+        "sha256": "818ced224ba24d0a2dc3781869bd597e036fc874d01fedb25b074bc2fe6e2c23"
+      },
+      {
+        "clave": "CPEUM-122",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-122_5.pdf",
+        "bytes": 1295727,
+        "sha256": "10db212aa91076613310a87dead8066efe2a83d0d3af408b3bea3c5450758011"
+      },
+      {
+        "clave": "CPEUM-123",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-123_9.pdf",
+        "bytes": 2689409,
+        "sha256": "0f0ccdb44340febe473e0a11a1c16aac62148f07cd2389955df3767db647d7ad"
+      },
+      {
+        "clave": "CPEUM-124",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-124.pdf",
+        "bytes": 29949,
+        "sha256": "ec1e1a7ccd8337c1fd23f5e666829b9e8ae90b205c3436f5df42b58735410306"
+      },
+      {
+        "clave": "CPEUM-125",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-125.pdf",
+        "bytes": 30110,
+        "sha256": "324b5cb278bbbc1e831cb15cc8fa03ca7e7635852e34239d8405fc16a9ad98e3"
+      },
+      {
+        "clave": "CPEUM-126",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-126.pdf",
+        "bytes": 27010,
+        "sha256": "36bffaff7e98f0756fc7e0d9d710e31c02939c999bd8e91ae5cb31926bd6cb46"
+      },
+      {
+        "clave": "CPEUM-127",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-127_1.pdf",
+        "bytes": 66158,
+        "sha256": "bf58c74ef12f9dbdacf6ae9635c63b674fd41fa2e1b72838ecf20c7dce6eea86"
+      },
+      {
+        "clave": "CPEUM-128",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-128.pdf",
+        "bytes": 27180,
+        "sha256": "623fd1f3de3fe096cc09ccc8c78331a7dbc8436681b22865a4a36a2c1d36ea5a"
+      },
+      {
+        "clave": "CPEUM-129",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-129_0.pdf",
+        "bytes": 31009,
+        "sha256": "87ecc45b71cc159a8d6bab514dc05e31abb8b96bc3cea0967a38b8bfb0233de1"
+      },
+      {
+        "clave": "CPEUM-130",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-130.pdf",
+        "bytes": 57763,
+        "sha256": "f466f40cc11d36c15eec068c4d55c3740fd334a6343d22c292ae97cdcd36f80b"
+      },
+      {
+        "clave": "CPEUM-131",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-131.pdf",
+        "bytes": 41345,
+        "sha256": "95b2e753f8a63b258c660abd2d011ee8136f9a5416b54849ce8828ff93f9f8d2"
+      },
+      {
+        "clave": "CPEUM-132",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-132.pdf",
+        "bytes": 29240,
+        "sha256": "80078cf79f6cbcd2d13ffd3ea53852738c7be86def7cb3753d98de1129c34057"
+      },
+      {
+        "clave": "CPEUM-133",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-133_0.pdf",
+        "bytes": 32946,
+        "sha256": "69205ff4685225cb629db835bab7c65a23b7260c16723f79594f1345946e19a7"
+      },
+      {
+        "clave": "CPEUM-134",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-134_1.pdf",
+        "bytes": 87025,
+        "sha256": "f6f837dd2080ed2bfdb5256752130f602fed4d49cff252a18c2e2badfd79d484"
+      },
+      {
+        "clave": "CPEUM-135",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-135.pdf",
+        "bytes": 33932,
+        "sha256": "d9b8cf09295d4e5ecb2a31e685b9721e7688d28742a0d90c691405bc0a2550ec"
+      },
+      {
+        "clave": "CPEUM-136",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-136.pdf",
+        "bytes": 29358,
+        "sha256": "dc9583c4264bead6262e48d8b58507cc9a6fef3597d6e5f295ae4b8de5f7257f"
+      },
+      {
+        "clave": "CPEUM-T-D%2016o.%20DOF%2010-02-2014",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-T-D%2016o.%20DOF%2010-02-2014.pdf",
+        "bytes": 43813,
+        "sha256": "9fca6396e1ee7e45009874daf52bb9bd175c239c762a0c84407b88810babb421"
+      },
+      {
+        "clave": "CPEUM-T-D%202o.%20DOF%2012-12-2005",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-T-D%202o.%20DOF%2012-12-2005_0.pdf",
+        "bytes": 108234,
+        "sha256": "cf953333a2eda8d970b9282a90ece4fe99557fe0d21501508568d52e1119e08f"
+      },
+      {
+        "clave": "CPEUM-T-D%203o.",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-T-D%203o..pdf",
+        "bytes": 106643,
+        "sha256": "4b1e5e15d9fd18e70a970c68922482e56e649e1e7e0d9fb963782f86da25c1f8"
+      },
+      {
+        "clave": "CPEUM-T-D%203o.%20DOF%2012-12-2005",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-T-D%203o.%20DOF%2012-12-2005.pdf",
+        "bytes": 105799,
+        "sha256": "3589defb0059f3b818973eb0644109b50a06825f5d0f3c78af2e0adf350f42a5"
+      },
+      {
+        "clave": "CPEUM-T-D%205o.%20DOF%2026-03-2019",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-T-D%205o.%20DOF%2026-03-2019.pdf",
+        "bytes": 121606,
+        "sha256": "73d1e1e4a3701ed8114e952f932f98555e9206203acacab87a8251692e76b40d"
+      },
+      {
+        "clave": "CPEUM-T-D%20Interpr%20al%20alcance%203o.%20DOF%2026-03-2019",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/CPEUM-T-D%20Interpr%20al%20alcance%203o.%20DOF%2026-03-2019.pdf",
+        "bytes": 121632,
+        "sha256": "8e05e8072725382e7cc69969141a9d02a9e049f3ec4f62f1fa2c8d326cbe4967"
+      },
+      {
+        "clave": "CPEUM-T1",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/2020-05/CPEUM-T1.pdf",
+        "bytes": 89995,
+        "sha256": "3653bc4d3617127271abf733d3a963edc4dabbdda4adac2a86e890b6571777d5"
+      },
+      {
+        "clave": "CPEUM-T10",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/2020-05/CPEUM-T10.pdf",
+        "bytes": 84507,
+        "sha256": "6970d5e70de9e1a0cc405bd75b430df7d69bab512e862ec581d70ad799726577"
+      },
+      {
+        "clave": "CPEUM-T11",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/2020-05/CPEUM-T11.pdf",
+        "bytes": 82113,
+        "sha256": "55254a2aba71aeb6bdc9af5094dd753cd391bbced5e08be6a19df6d3edd992c1"
+      },
+      {
+        "clave": "CPEUM-T12",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/2020-05/CPEUM-T12.pdf",
+        "bytes": 86471,
+        "sha256": "0754e79f912aaeaacc49f5f932fcd048f57373d40fa7faf28828b759eb20f5ae"
+      },
+      {
+        "clave": "CPEUM-T13",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/2020-05/CPEUM-T13.pdf",
+        "bytes": 84724,
+        "sha256": "4464ae75afd8ba86d4b29911a6d8a13efcc8fb4793f5a738ec3ea4c73036b108"
+      },
+      {
+        "clave": "CPEUM-T14",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/2020-05/CPEUM-T14.pdf",
+        "bytes": 112557,
+        "sha256": "94724d74af0c7d999ef75b707d216df64205ca9c0b7b5bdd5fff893d5dbabd6b"
+      },
+      {
+        "clave": "CPEUM-T15",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/2020-05/CPEUM-T15.pdf",
+        "bytes": 109629,
+        "sha256": "87d03a66cb18e67daf07b59ad06217463067a0f5c6a68840f2705f8b1517635b"
+      },
+      {
+        "clave": "CPEUM-T16",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/2020-05/CPEUM-T16.pdf",
+        "bytes": 169018,
+        "sha256": "a9e8dc00ac31d53d370ce95654e79a5f53d76f3077a43ebc99ca245be0565fbe"
+      },
+      {
+        "clave": "CPEUM-T17",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/2020-05/CPEUM-T17.pdf",
+        "bytes": 118931,
+        "sha256": "bba25629d6a7015e9c4e73b9f66cf7e23c2f616e69a27366ba170c72c5ba1b52"
+      },
+      {
+        "clave": "CPEUM-T18",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/2020-05/CPEUM-T18.pdf",
+        "bytes": 118820,
+        "sha256": "997b2eae02fe98be83d0cb584897d64882f43d65b0490964954cec5ba7082723"
+      },
+      {
+        "clave": "CPEUM-T19",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/2020-05/CPEUM-T19.pdf",
+        "bytes": 113471,
+        "sha256": "e9ab40c9935ef9921b208eb32dcf242f9e9f9c5b6676e81e12ae64bf48096ea7"
+      },
+      {
+        "clave": "CPEUM-T2",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/2020-05/CPEUM-T2.pdf",
+        "bytes": 85320,
+        "sha256": "e79d20a79b305781620a18ca4e34576cfedacc03b8ddaf98a5df8eae0eb0374a"
+      },
+      {
+        "clave": "CPEUM-T3",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/2020-05/CPEUM-T3.pdf",
+        "bytes": 85092,
+        "sha256": "8fa83f478f1a7112a589ebeed2d6adbcdafc4bd54d06da9d691e317521f51a2b"
+      },
+      {
+        "clave": "CPEUM-T4",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/2020-05/CPEUM-T4.pdf",
+        "bytes": 82899,
+        "sha256": "d64b7778ec8ef4500b2c604287eb202868a45322cf4d028b7865880cb179a59a"
+      },
+      {
+        "clave": "CPEUM-T5",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/2020-05/CPEUM-T5.pdf",
+        "bytes": 86006,
+        "sha256": "3032996fd1c5c3ef4faeadac713ed32e0a7818b9584ff5a6a6351e1542237ef5"
+      },
+      {
+        "clave": "CPEUM-T6",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/2020-05/CPEUM-T6.pdf",
+        "bytes": 90488,
+        "sha256": "bcc48c2a5a54d10f62a7c7ab0446940e2733ba0012dce7629b24b6f2ab9f04a3"
+      },
+      {
+        "clave": "CPEUM-T7",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/2020-05/CPEUM-T7.pdf",
+        "bytes": 84114,
+        "sha256": "83206e0f75fd94e8921202b6a595673505ab850a475076351435c45bde51570e"
+      },
+      {
+        "clave": "CPEUM-T8",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/2020-05/CPEUM-T8.pdf",
+        "bytes": 83217,
+        "sha256": "55acdb1c68215718b60dd181c249652d83159e619a7cab0ec051fd10118e3355"
+      },
+      {
+        "clave": "CPEUM-T9",
+        "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/documento/2020-05/CPEUM-T9.pdf",
+        "bytes": 84436,
+        "sha256": "236876053064e684b98f2991f12f718542beaee0e7b908521ec131313c82411d"
+      }
+    ]
+  }
 }

@@ -1,7 +1,8 @@
 # Hallazgos
 
 Texto base: CPEUM vigente, **última reforma DOF 07-10-2026**, PDF de la Cámara de Diputados
-(SHA-256 `cefb525a…6e65`, 416 págs.).
+(SHA-256 `cefb525a…6e65`, 416 págs.). Historia: compilación cronológica de la SCJN
+(161 PDFs por artículo, hashes en `data/MANIFEST.json` → `scjn`).
 
 Estados:
 - ✅ **demostrado**: hay teorema en Lean, sin `sorry`, y la cita está verificada contra el PDF.
@@ -24,6 +25,8 @@ Estados:
 | D9 | **Transitorios de reforma: 73.88 % gastados** (banda 70.17 %–85.12 %). 602 transitorios de 159 decretos: 394 clasificados por reglas, con fechas auditadas por el kernel, y 208 por lectura con razón escrita (57 de confianza media; 16 corrigen a la regla tras auditar los 245 no triviales). | DOF 1993→ | `Metricas/Transitorios.lean`, `data/revision/` |
 | D10 | **CPEUM completa: 30.76 % del texto gastado** (banda 29.30 %–35.19 %; definición chiLEAN; 130,225 palabras). | todo | `Metricas/Transitorios.lean` |
 | D8 | **Derogar no borra** (teorema general sobre el modelo de reformas): una unidad derogada sigue existiendo con texto "Se deroga.". | — | `Core/Reforma.lean` |
+| D11 | **Historia completa desde 1917.** Las 155 historias de la SCJN (136 artículos + 19 transitorios de 1917) se repiten en el kernel: 881 reformas y 16,383 ediciones, con longitud y huella correctas tras *cada* reforma y llegada byte por byte al texto vigente de la SCJN. | todos | `Historia/Datos/` (`<art>_ok`) |
+| D12 | **Mutación: ningún sobreviviente falso.** Romper la primera edición de cada reforma de 5 maneras da 4,405 mutantes; el kernel rechaza 4,038 y los 367 que sobreviven son equivalentes (producen los mismos bytes). Sobrevivientes no equivalentes: **0**. | todos | `Historia/Mutacion.lean`, `Historia/TotalesMutacion.lean` |
 
 ## 🔬 Medidos (pipeline y lectura), pendientes de llevar al kernel
 
@@ -87,3 +90,13 @@ una nota.
 9. **Evolución del art. 94.** Reconstruir texto a texto la integración de la SCJN (11 → 9
    integrantes; Salas → Pleno → secciones) y demostrar que la versión vigente es la única de la
    historia sin Salas.
+10. **Cotejo SCJN–Cámara, art. 99.** Sin tipografía, 84 de 136 artículos cotejan idénticos entre
+    las dos fuentes oficiales (`data/processed/cotejo.json`); el resto difiere en tipografía,
+    salvo el art. 99: en la versión SCJN de 2024 la frase «El personal del Tribunal regirá sus
+    relaciones de trabajo…» aparece dos veces seguidas y en la Cámara una. En los objetos de
+    texto del PDF de la SCJN son dos apariciones en el cuerpo (con la nota «REFORMADO 2021»
+    entre ambas), pero falta la inspección visual del PDF y contra el decreto del DOF antes de
+    afirmar un error de alguna fuente. (El art. 100 parecía el caso grave —la frase insertada
+    cinco veces rompiendo oraciones— pero era un error nuestro de extracción: un pie repetido
+    en `CPEUM-100.pdf` a y≈688–700 se colaba en el texto; corregido el umbral del parser a
+    y>680, el art. 100 coteja idéntico.)

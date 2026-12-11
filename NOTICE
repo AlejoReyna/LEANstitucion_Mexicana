@@ -20,6 +20,16 @@ Derecho de Autor, art. 14, fr. VIII). This project claims no copyright over
 them and is not an official edition of the Cámara de Diputados, the Diario
 Oficial de la Federación or the Mexican State.
 
+The chronological history of each article (every dated version since 1917)
+comes from the compilation published by the Suprema Corte de Justicia de la
+Nación, Centro de Documentación y Análisis, Archivos y Compilación de Leyes
+(one PDF per article):
+
+  https://www.scjn.gob.mx/constitucion-politica-de-los-estados-unidos-mexicanos
+
+The 161 PDFs are not committed; their URLs, sizes and SHA-256 hashes are
+pinned in data/MANIFEST.json (section "scjn").
+
 -------------------------------------------------------------------------------
 Inspiration
 -------------------------------------------------------------------------------
