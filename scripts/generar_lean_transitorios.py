@@ -18,7 +18,8 @@ def main() -> None:
     for d in data["decretos"]:
         for t in d["transitorios"]:
             lim = f"some {f(t['limite'])}" if t["limite"] else "none"
-            celdas.append(f"⟨{f(d['publicacion'])}, {t['palabras']}, {CLASE[t['clase']]}, {lim}⟩")
+            dudoso = "true" if t.get("dudoso") else "false"
+            celdas.append(f"⟨{f(d['publicacion'])}, {t['palabras']}, {CLASE[t['clase']]}, {lim}, {dudoso}⟩")
     out = ["-- ARCHIVO GENERADO por scripts/generar_lean_transitorios.py — no editar a mano.",
            "import Leanstitucion.Core.Transitorio", "", "namespace Leanstitucion.Datos", ""]
     nombres = []

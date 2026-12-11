@@ -181,12 +181,37 @@ def separar(texto: str) -> list[dict]:
     return res
 
 
+def aplicar_revision(decretos: list[dict]) -> int:
+    """Sobrescribe la clasificación automática con data/revision/transitorios_manual.json.
+    La llave es "publicación/índice de decreto/índice de transitorio"."""
+    ruta = DATA_PROC.parent / "revision" / "transitorios_manual.json"
+    if not ruta.exists():
+        return 0
+    etiquetas = {e["id"]: e for e in leer_json(ruta)["etiquetas"]}
+    n = 0
+    for di, d in enumerate(decretos):
+        for i, t in enumerate(d["transitorios"]):
+            e = etiquetas.get(f"{d['publicacion']}/{di}/{i}")
+            if not e:
+                continue
+            if not t["texto"].startswith(e["texto_inicio"][:40]):
+                raise SystemExit(f"La etiqueta {e['id']} ya no coincide con el texto: ¿cambió el PDF?")
+            t["clase"] = "VENCIDO" if e["clase"] == "GASTADO" else "VIGENTE"
+            t["regla"] = "lectura-manual"
+            t["limite"] = None
+            t["dudoso"] = e["confianza"] != "alta"
+            t["razon"] = e["razon"]
+            n += 1
+    return n
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--muestra", type=int, default=0, help="imprime N transitorios al azar por clase")
     args = ap.parse_args()
 
     decretos = separar((DATA_PROC / "decretos.txt").read_text(encoding="utf-8"))
+    revisados = aplicar_revision(decretos)
     todos = [t for d in decretos for t in d["transitorios"]]
     por_clase = collections.Counter(t["clase"] for t in todos)
     pal = collections.Counter()
@@ -199,9 +224,11 @@ def main() -> None:
         "por_clase": dict(por_clase),
         "palabras_por_clase": dict(pal),
         "palabras_total": total,
+        "pct_gastado": round(100 * (pal["AGOTADO"] + pal["VENCIDO"]) / total, 2),
         "pct_muerto_min": round(100 * (pal["AGOTADO"] + pal["VENCIDO"]) / total, 2),
         "pct_muerto_max": round(100 * (total - pal["VIGENTE"]) / total, 2),
         "por_regla": dict(collections.Counter(t["regla"] for t in todos)),
+        "revisados_a_mano": revisados,
     }
     escribir_json(DATA_PROC / "transitorios.json", {"resumen": resumen, "decretos": decretos})
     for k, v in resumen.items():

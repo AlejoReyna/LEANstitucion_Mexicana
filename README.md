@@ -8,7 +8,7 @@
 [![Lean 4](https://img.shields.io/badge/Lean-4-blue?logo=lean)](https://lean-lang.org)
 [![Mathlib](https://img.shields.io/badge/Mathlib-no-lightgrey)](#cómo-funciona)
 [![sorry](https://img.shields.io/badge/sorry-0-brightgreen)](#cómo-funciona)
-[![código muerto](https://img.shields.io/badge/texto%20gastado-27.2%25–40.6%25-orange)](#el-número-código-muerto)
+[![código muerto](https://img.shields.io/badge/texto%20gastado-35.4%25-orange)](#el-número-código-muerto)
 [![contradicciones](https://img.shields.io/badge/contradicciones%20demostradas-1-red)](#hallazgos)
 [![texto](https://img.shields.io/badge/texto-DOF%2007--10--2026-green)](https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf)
 [![CI](https://github.com/AlejoReyna/LEANstitucion_Mexicana/actions/workflows/ci.yml/badge.svg)](.github/workflows/ci.yml)
@@ -138,8 +138,8 @@ cortesía de la reforma agraria de 1992.
 - **18 artículos intactos desde 1917**, entre ellos el **136**: "Esta Constitución no perderá
   su fuerza y vigor…". El único test que nunca ha fallado.
 - **50.2 %** de las palabras del PDF oficial son *transitorios de decretos de reforma*: la
-  mitad del documento es el changelog. Y de esos transitorios, al menos el **64.7 %** ya está
-  gastado (ver abajo).
+  mitad del documento es el changelog. Y de esos transitorios, el **85.6 %** ya está gastado
+  (ver abajo).
 
 > Lista completa, incluidos los hallazgos pendientes de demostrar: [`docs/HALLAZGOS.md`](docs/HALLAZGOS.md).
 
@@ -147,7 +147,7 @@ cortesía de la reforma agraria de 1992.
 
 ## El número: código muerto
 
-### TL;DR: entre **27.2 %** y **40.6 %** del texto de la CPEUM está gastado.
+### TL;DR: el **35.4 %** del texto de la CPEUM está gastado (banda de confianza: 34.0 %–37.3 %).
 
 **Definición** (la misma de [chiLEAN](https://github.com/maria-rcks/chiLEAN)): una palabra está
 *gastada* si regula algo que ya ocurrió. Eso incluye transitorios con el plazo vencido o el efecto
@@ -160,11 +160,11 @@ Medido en palabras sobre todo el texto normativo: arts. 1–136, los 19 transito
 **602 transitorios de los 159 decretos de reforma** que trae el PDF (DOF 1993→). Las anotaciones
 "Párrafo reformado DOF…" quedan fuera, porque son changelog y no código.
 
-| Capa | Palabras | Gastado (mín.) | Gastado (máx.) |
-|---|---:|---:|---:|
-| Articulado + transitorios 1917 | 78,910 | **2.73 %** | 2.73 % |
-| Transitorios de reforma | 51,441 | **64.73 %** | 98.73 % |
-| **CPEUM completa** | **130,351** | **27.20 %** | **40.61 %** |
+| Capa | Palabras | Gastado | Banda |
+|---|---:|---:|---|
+| Articulado + transitorios 1917 | 78,910 | **2.73 %** | — |
+| Transitorios de reforma | 51,441 | **85.56 %** | 81.87 %–90.45 % |
+| **CPEUM completa** | **130,351** | **35.42 %** | **33.96 %–37.34 %** |
 
 El articulado está bastante limpio. La mugre se acumula en los transitorios, que son scripts de
 migración: corren una vez y luego se quedan impresos para siempre.
@@ -180,35 +180,54 @@ migración: corren una vez y luego se quedan impresos para siempre.
 
 #### Transitorios de reforma
 
+Los 602 se clasificaron en dos pasadas. **410 por reglas** ("entrará en vigor al día siguiente",
+"en un plazo de 180 días"…). Los **192 que ninguna regla resolvía, por lectura uno por uno**, cada
+uno con su razón en [`data/revision/transitorios_manual.json`](data/revision/transitorios_manual.json).
+
 | Clase | Transitorios | Palabras | Ejemplo |
 |---|---:|---:|---|
 | Agotado | 191 | 4,492 | "entrará en vigor al día siguiente de su publicación" |
-| Vencido | 206 | 28,810 | "el Congreso … en un plazo de 180 días" (de 2015) |
-| Vigente | 13 | 651 | senadores electos "hasta el 31 de agosto de 2030" |
-| Indeterminado | 192 | 17,488 | "en tanto se expide la ley…" (necesita lectura humana) |
+| Vencido o superado | 324 | 39,526 | "el Congreso … en un plazo de 180 días" (de 2015) |
+| Vigente | 87 | 7,423 | elección judicial de 2028; créditos Infonavit; "derechos laborales serán respetados" |
 
-De los vencidos, **140 tenían un plazo** y **82 de esos plazos se los ponían al Congreso de la
-Unión**. Si el Congreso cumplió o no queda fuera de este repo. Lo que sí sabemos es que el reloj
-ya llegó a cero.
+De los vencidos por regla, **140 tenían un plazo** y **82 de esos plazos se los ponían al Congreso
+de la Unión**.
 
-El intervalo sale de lo indeterminado: si todo eso estuviera vivo, el total es 27.2 %; si todo
-estuviera gastado, 40.6 %. chiLEAN da un solo número (48.0 % para Chile) porque leyó cada
-disposición. Aquí faltan por leer 192 transitorios, y mientras tanto lo honesto es reportar el
-intervalo.
+**La banda.** De las 192 lecturas, 50 tienen confianza media: por ejemplo, "¿siguen en trámite
+amparos de antes de 2011?". El kernel recalcula el total suponiendo que *todas* las dudosas están
+mal en una dirección y luego en la otra. Así sale el 34.0 %–37.3 %. Ninguna lectura la revisó un
+abogado; está escrito en el JSON y aquí.
+
+**Lo que encontró la lectura:**
+- **Las leyes del DF siguen vivas.** El transitorio de 2016 que dice "las normas … aplicables al
+  Distrito Federal continuarán aplicándose hasta que inicie la vigencia de aquellos que lo
+  sustituyan" está vigente: el *Código Civil para el Distrito Federal* sigue rigiendo en la CDMX.
+- **Otro `#define`.** El transitorio de la UMA (2016) dice que todas las menciones al salario
+  mínimo como unidad de cuenta "se entenderán referidas a la UMA". Es el mismo patrón de alias que
+  el del DF.
+- **Plazos esperando leyes que no llegaron.** Las leyes generales de registros civiles (2017) y de
+  justicia cívica (2017) tenían plazo, y el plazo venció. Es el equivalente mexicano del transitorio
+  chileno que sigue esperando el Código de Minería de 1983.
+- **Otra referencia rota.** Un transitorio de 2015 ordena a "la Asamblea Legislativa del Distrito
+  Federal" prever recursos para la justicia de adolescentes, cada año.
+
+chiLEAN reporta 48.0 % para Chile. México sale más limpio en el articulado, pero arrastra 602
+transitorios.
 
 > **Dos diferencias con chiLEAN que conviene tener presentes**
 > - En Chile las disposiciones transitorias son parte del texto constitucional. En México, los
 >   transitorios de los decretos de reforma acompañan al decreto y la Cámara los compila al final.
 >   Si se excluyen del universo, lo gastado baja a **2.7 %** del articulado.
-> - "Gastado" mide el *texto*, no los *efectos*. Un transitorio como "los juicios iniciados antes
->   continuarán conforme a la ley anterior" puede seguir rigiendo casos pendientes
->   (ultraactividad). El clasificador no distingue eso.
+> - "Gastado" mide el *texto*, no todos sus *efectos*. Un transitorio como "los juicios iniciados
+>   antes continuarán conforme a la ley anterior" puede seguir rigiendo casos pendientes
+>   (ultraactividad). La lectura los dejó como vigentes cuando el proceso podía seguir abierto;
+>   el clasificador por reglas no hace esa distinción.
 
 #### Qué hace el kernel aquí
 
-El clasificador es heurístico (Python, `scripts/transitorios.py`). El kernel hace dos cosas:
+La clasificación es humana o heurística (Python y lectura). El kernel hace dos cosas:
 
-1. **La aritmética.** Las sumas y los porcentajes sobre las 2,263 entradas.
+1. **La aritmética.** Las sumas, los porcentajes y la banda de confianza sobre las 2,263 entradas.
 2. **La auditoría de fechas.** Comprueba que cada transitorio "vencido" tenga su límite antes del
    corte, que cada "vigente" lo tenga después y que ningún límite sea anterior a su propio decreto.
 
@@ -216,8 +235,9 @@ El clasificador es heurístico (Python, `scripts/transitorios.py`). El kernel ha
 theorem fechas_coherentes : transitorios.all Transitorio.coherente = true := by decide +kernel
 
 theorem pct_documento :
-    puntosBasicos muertoDocumentoMin palabrasDocumento = 2720 ∧
-    puntosBasicos muertoDocumentoMax palabrasDocumento = 4061 := by decide +kernel
+    puntosBasicos gastadoDocumento palabrasDocumento = 3542 ∧
+    puntosBasicos gastadoDocumentoMin palabrasDocumento = 3396 ∧
+    puntosBasicos gastadoDocumentoMax palabrasDocumento = 3734 := by decide +kernel
 ```
 
 > 🐛 **La auditoría ya se pagó sola.** En la primera corrida, `fechas_coherentes` **falló**. El

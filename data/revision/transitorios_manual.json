@@ -1,0 +1,1350 @@
+{
+ "criterio": "chiLEAN: gastado = regula algo que ya ocurrió o fue superado. Vigente = sigue produciendo efectos (régimen permanente, derechos protegidos, presupuesto recurrente, fecha futura, procesos posiblemente en trámite).",
+ "revisor": "lectura asistida por IA (Claude), sin revisión de abogado",
+ "etiquetas": [
+  {
+   "id": "19930903/1/1",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "TFE de 1990 desapareció en 1996",
+   "texto_inicio": "Permanecerán en sus cargos los actuales Magistrados del Tribunal Federal Elector"
+  },
+  {
+   "id": "19930903/2/0",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "entrada en vigor",
+   "texto_inicio": "El presente Decreto entrará en vigor a partir del día siguiente de su publicació"
+  },
+  {
+   "id": "19931025/3/0",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "entrada en vigor a 30 días",
+   "texto_inicio": "El presente Decreto entrará en vigor treinta días después de su publicación en e"
+  },
+  {
+   "id": "19931025/3/1",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "Asamblea de Representantes 1991–1994",
+   "texto_inicio": "La Asamblea de Representantes del Distrito Federal electa para el periodo noviem"
+  },
+  {
+   "id": "19931025/3/6",
+   "clase": "VIGENTE",
+   "confianza": "media",
+   "razon": "protege derechos laborales adquiridos",
+   "texto_inicio": "Los servidores públicos que se readscriban a la administración pública del Distr"
+  },
+  {
+   "id": "19931025/3/8",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "régimen fiscal DF superado por CDMX",
+   "texto_inicio": "En tanto se reforman y expidan las disposiciones que coordinen el sistema fiscal"
+  },
+  {
+   "id": "19931025/3/9",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "normas del DF sustituidas",
+   "texto_inicio": "En tanto se expidan las nuevas normas aplicables al Distrito Federal continuarán"
+  },
+  {
+   "id": "19931025/3/10",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "facultad legislativa pasó a la ALDF (1996–99)",
+   "texto_inicio": "El Congreso de la Unión conservará la facultad de legislar, en el ámbito local, "
+  },
+  {
+   "id": "19941231/6/2",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "primeros ministros de 1995",
+   "texto_inicio": "Para la nominación y aprobación de los primeros ministros que integrarán la Supr"
+  },
+  {
+   "id": "19941231/6/10",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "LOPJF expedida en 1995",
+   "texto_inicio": "En tanto se expidan las disposiciones legales, reglamentarias y acuerdos general"
+  },
+  {
+   "id": "19941231/6/11",
+   "clase": "VIGENTE",
+   "confianza": "media",
+   "razon": "protege derechos laborales",
+   "texto_inicio": "Los derechos laborales de los servidores públicos del Poder Judicial de la Feder"
+  },
+  {
+   "id": "19960822/9/5",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "leyes electorales de 1996 expedidas",
+   "texto_inicio": "En tanto se expiden o reforman las leyes correspondientes, el Tribunal Federal E"
+  },
+  {
+   "id": "19960822/9/8",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "interpreta la Base Segunda del art. 122, ya reescrita en 2016",
+   "texto_inicio": "El requisito a que se refiere el párra fo segundo de la fracción I de la BASE SE"
+  },
+  {
+   "id": "19960822/9/11",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "régimen permanente de inmuebles federales",
+   "texto_inicio": "Continuarán bajo jurisdicción federal los inmuebles sitos en el Distrito Federal"
+  },
+  {
+   "id": "19960822/9/12",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "ordenamientos del DF sustituidos",
+   "texto_inicio": "Todos los ordenamientos que regulan hasta la fecha a los órganos locales en el D"
+  },
+  {
+   "id": "19970320/10/2",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "efectos para personas vivas nacidas bajo el régimen anterior",
+   "texto_inicio": "Las disposiciones vigentes con anterioridad a la entrada en vigor de este Decret"
+  },
+  {
+   "id": "19970320/10/3",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "Ley de Nacionalidad de 1998 expedida",
+   "texto_inicio": "En tanto el Congreso de la Unión emita las disposiciones correspondientes en mat"
+  },
+  {
+   "id": "19990611/13/3",
+   "clase": "GASTADO",
+   "confianza": "media",
+   "razon": "procesos iniciados antes de 1999 (27 años)",
+   "texto_inicio": "Los procesos a que aluden los artículos que se reforman, iniciados con anteriori"
+  },
+  {
+   "id": "19990628/16/1",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "plazo de un año (1999–2000)",
+   "texto_inicio": "Se fija como plazo máximo para la expedición de la ley reglamentaria de las atri"
+  },
+  {
+   "id": "19990730/18/2",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "la ASF sustituyó a la Contaduría Mayor en 2000",
+   "texto_inicio": "En tanto la entidad de fi scalización superior de la Federación no empiece a eje"
+  },
+  {
+   "id": "19990913/19/1",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "periodos de consejeros de 1999 concluidos",
+   "texto_inicio": "Los actuales integrantes del Consejo Consultivo de la Comisión Nacional de Derec"
+  },
+  {
+   "id": "19990913/19/3",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "Ley de la CNDH reformada",
+   "texto_inicio": "En tanto el Congreso de la Unión expide las reformas a la Ley de la Comisión Nac"
+  },
+  {
+   "id": "19991223/20/0",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "entrada en vigor a 90 días",
+   "texto_inicio": "El presente decreto entrará en vigor noventa días después de su publicación en e"
+  },
+  {
+   "id": "19991223/20/3",
+   "clase": "GASTADO",
+   "confianza": "media",
+   "razon": "ajuste único de convenios (1999)",
+   "texto_inicio": "Los estados y municipios realizarán los actos conducentes a efecto de que los co"
+  },
+  {
+   "id": "20000921/22/1",
+   "clase": "GASTADO",
+   "confianza": "media",
+   "razon": "normas reglamentarias expedidas hace 26 años",
+   "texto_inicio": "Las disposiciones legales vigentes continuarán aplicándose en lo que no se opong"
+  },
+  {
+   "id": "20010814/24/1",
+   "clase": "GASTADO",
+   "confianza": "media",
+   "razon": "adecuaciones legislativas de 2001",
+   "texto_inicio": "Al entrar en vigor estas reformas, el Congreso de la Unión y las Legislaturas de"
+  },
+  {
+   "id": "20010814/24/2",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "criterio permanente de distritación",
+   "texto_inicio": "Para establecer la demarcación territorial de los distritos electorales uninomin"
+  },
+  {
+   "id": "20010814/24/3",
+   "clase": "GASTADO",
+   "confianza": "media",
+   "razon": "traducción y difusión de 2001",
+   "texto_inicio": "El titular del Poder Ejecutivo Federal dispondrá que el texto íntegro de la expo"
+  },
+  {
+   "id": "20020614/25/0",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "vigor 2004 y periodo de adecuación",
+   "texto_inicio": "El presente Decreto entrará en vigor el 1o. de enero del segundo año siguient e "
+  },
+  {
+   "id": "20021112/26/3",
+   "clase": "VIGENTE",
+   "confianza": "media",
+   "razon": "requisito profesional vigente",
+   "texto_inicio": "Con el objetivo de impulsar la equidad en la calidad de los servicios de educaci"
+  },
+  {
+   "id": "20021112/26/4",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "plazos de 2004 a 2009",
+   "texto_inicio": "La educación preescolar será obligatoria para todos en los siguientes plazos: en"
+  },
+  {
+   "id": "20021112/26/5",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "obligación presupuestal recurrente",
+   "texto_inicio": "Los presupuestos federal, estatales, del Distrito Federal y municipales incluirá"
+  },
+  {
+   "id": "20021112/26/6",
+   "clase": "GASTADO",
+   "confianza": "media",
+   "razon": "convenios de 2002",
+   "texto_inicio": "Los gobiernos estatales y del Distrito Federal celebrarán con el gobierno federa"
+  },
+  {
+   "id": "20021112/26/7",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "reformas a la LGE impulsadas",
+   "texto_inicio": "Al entrar en vigor el presente Decreto, deberán impulsarse las reformas y adicio"
+  },
+  {
+   "id": "20040802/32/1",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "reformas a la LOCG impulsadas",
+   "texto_inicio": "Al entrar en vigor el p resente decreto, deberán impulsarse las reformas y adici"
+  },
+  {
+   "id": "20051212/38/1",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "plazos de 6 meses y 1 año (2005–06)",
+   "texto_inicio": "Los Estados de la Federación y el Distrito Federal contará n con seis meses a pa"
+  },
+  {
+   "id": "20060407/39/1",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "Ley del SNIEG expedida en 2008",
+   "texto_inicio": "En tanto se expide la Ley general a que se refiere el apartado B del Artículo 26"
+  },
+  {
+   "id": "20060407/39/2",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "transferencia al INEGI autónomo (2008)",
+   "texto_inicio": "A la entrada en vigor de la Ley a que se r efiere el apartado B del Artículo 26 "
+  },
+  {
+   "id": "20060407/39/3",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "régimen presupuestario permanente del INEGI",
+   "texto_inicio": "Conforme a las disposiciones aplicables, el régimen presupuestario del organismo"
+  },
+  {
+   "id": "20060407/39/4",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "asuntos en trámite en 2006",
+   "texto_inicio": "Los asuntos que se encuentren en trámite o pendientes de resolución a la entrada"
+  },
+  {
+   "id": "20060914/40/0",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "entrada en vigor",
+   "texto_inicio": "El presente Decreto iniciará su vigencia al día siguiente al de su publicación e"
+  },
+  {
+   "id": "20061204/41/1",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "LGRA expedida en 2016",
+   "texto_inicio": "En tanto no se modifique la legislación que regula la materia de responsabilidad"
+  },
+  {
+   "id": "20070802/48/0",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "entrada en vigor",
+   "texto_inicio": "El presente Decreto iniciará su vigencia el día siguiente al de su publicación e"
+  },
+  {
+   "id": "20071113/51/4",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "escalonamiento superado por la elección judicial de 2024",
+   "texto_inicio": "Para los efectos de la renovación escalona da de los Magistrados Electorales de "
+  },
+  {
+   "id": "20080618/53/2",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "sistema acusatorio pleno desde 2016",
+   "texto_inicio": "No obstante lo previsto en el artículo trans itorio segundo, el sistema procesal"
+  },
+  {
+   "id": "20080618/53/3",
+   "clase": "VIGENTE",
+   "confianza": "media",
+   "razon": "procesos del sistema mixto aún en trámite",
+   "texto_inicio": "Los procedimientos penales iniciados con anterioridad a la entrada en vigor del "
+  },
+  {
+   "id": "20080618/53/5",
+   "clase": "GASTADO",
+   "confianza": "media",
+   "razon": "el Congreso ya ejerció la facultad en delincuencia organizada",
+   "texto_inicio": "Las legislaciones en materia de delincuencia organizada de las entidades fede ra"
+  },
+  {
+   "id": "20080618/53/9",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "la SETEC se extinguió en 2016",
+   "texto_inicio": "La Federación creará un fondo especial para el financiamiento de las actividades"
+  },
+  {
+   "id": "20080618/53/10",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "el arraigo transitorio dependía de la entrada en vigor del sistema acusatorio (2016)",
+   "texto_inicio": "En tanto entra en vigor el sistema procesal acusatorio, los agentes del Minister"
+  },
+  {
+   "id": "20090430/57/1",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "validez continua de actos de derecho de autor",
+   "texto_inicio": "Todos los actos jurídicos emitidos y fundament ados en las leyes anteriores y en"
+  },
+  {
+   "id": "20090430/58/2",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "LFPDPPP expedida en 2010",
+   "texto_inicio": "En tanto el Congreso de la Unión expide la ley respectiva a la facultad que se o"
+  },
+  {
+   "id": "20090504/59/1",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "Ley General de secuestro de 2010",
+   "texto_inicio": "Las legislaciones en materia de secuestro de las entidades federativas, continua"
+  },
+  {
+   "id": "20090824/62/1",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "ajuste en el ejercicio 2010",
+   "texto_inicio": "Las remuneraciones que en el actual ejercicio sean superiores a la máxima establ"
+  },
+  {
+   "id": "20090824/62/2",
+   "clase": "GASTADO",
+   "confianza": "media",
+   "razon": "encargos en funciones en 2009, ya concluidos",
+   "texto_inicio": "A partir del ejercicio fiscal del año siguiente a aquél en que haya entrado en v"
+  },
+  {
+   "id": "20110606/66/2",
+   "clase": "VIGENTE",
+   "confianza": "media",
+   "razon": "amparos anteriores a 2011 posiblemente en trámite",
+   "texto_inicio": "Los juicios de amparo iniciados con anterioridad a la entrada en vigor del prese"
+  },
+  {
+   "id": "20110610/67/5",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "investigaciones del art. 97 de 2011 concluidas",
+   "texto_inicio": "Los casos previstos en el segundo párrafo del artículo 97 constitucional, que es"
+  },
+  {
+   "id": "20120209/74/1",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "plazo hasta el ciclo 2021–2022",
+   "texto_inicio": "La obligatoriedad del Estado de garantizar la educación media superior, como deb"
+  },
+  {
+   "id": "20120209/74/2",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "obligación presupuestal recurrente",
+   "texto_inicio": "Para dar cumplimiento al principio de obligatoriedad, en los presupuestos federa"
+  },
+  {
+   "id": "20120625/75/1",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "plazo de seis meses (2012)",
+   "texto_inicio": "El Congreso de la Unión deberá realizar las reformas a las leyes secundarias que"
+  },
+  {
+   "id": "20120625/75/2",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "leyes secundarias reformadas",
+   "texto_inicio": "Las autoridades federales podrán ejercer la facultad de atracción a que se refie"
+  },
+  {
+   "id": "20130226/79/3",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "INEE de 2013; también extinto en 2019",
+   "texto_inicio": "Los recursos materiales y financieros, así como los trabajadores adscritos al or"
+  },
+  {
+   "id": "20130611/81/1",
+   "clase": "GASTADO",
+   "confianza": "media",
+   "razon": "medidas de competencia a cargo del IFT, extinto",
+   "texto_inicio": "Las medidas de fomento a la competencia en televisión, radio, telefonía y servic"
+  },
+  {
+   "id": "20130611/81/8",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "resoluciones de preponderancia de 2014",
+   "texto_inicio": "En relació n con las resoluciones a que se refieren las fracciones III y IV del "
+  },
+  {
+   "id": "20130611/81/10",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "atribuciones del IFT, extinto",
+   "texto_inicio": "Para que la publicidad en radio y televisión sea equilibrada, la ley dotará al I"
+  },
+  {
+   "id": "20130611/81/12",
+   "clase": "VIGENTE",
+   "confianza": "media",
+   "razon": "previsión presupuestal recurrente",
+   "texto_inicio": "La Cám ara de Diputados, en el Presupuesto de Egresos de la Federación, aprobará"
+  },
+  {
+   "id": "20130611/81/13",
+   "clase": "VIGENTE",
+   "confianza": "media",
+   "razon": "política pública continua",
+   "texto_inicio": "El Ejecutivo Federal tendrá a su cargo la política de inclusión digital universa"
+  },
+  {
+   "id": "20130611/81/14",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "cesión de concesión CFE→Telecomm (2014)",
+   "texto_inicio": "La Comisión Federal de Electricidad cederá totalmente a Telecomunicaciones de Mé"
+  },
+  {
+   "id": "20130611/81/16",
+   "clase": "VIGENTE",
+   "confianza": "media",
+   "razon": "metas de cobertura universal en curso",
+   "texto_inicio": "En el marco del Sistema Nacional de Planeación Democrática, el Ejecutivo Federal"
+  },
+  {
+   "id": "20130930/83/1",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "derogatoria",
+   "texto_inicio": "Quedará sin efecto toda disposición que contravenga el presente Decreto."
+  },
+  {
+   "id": "20131008/84/2",
+   "clase": "VIGENTE",
+   "confianza": "media",
+   "razon": "procesos anteriores al CNPP en trámite",
+   "texto_inicio": "Los procedimientos penales iniciados con anterioridad a la entrada en vigor de l"
+  },
+  {
+   "id": "20131220/85/2",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "conversión de Pemex y CFE (plazo de 2 años)",
+   "texto_inicio": "La ley establecerá la forma y plazos, los cuales no podrán exceder dos años a pa"
+  },
+  {
+   "id": "20131220/85/4",
+   "clase": "GASTADO",
+   "confianza": "media",
+   "razon": "régimen de 2013 superado por la reforma energética de 2024",
+   "texto_inicio": "Las empresas productivas del Estado que cuenten con una asignación o suscriban u"
+  },
+  {
+   "id": "20131220/85/6",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "plazo del transitorio cuarto (2014)",
+   "texto_inicio": "Para promover la participación de cadenas productivas nacionales y locales, la l"
+  },
+  {
+   "id": "20131220/85/7",
+   "clase": "VIGENTE",
+   "confianza": "media",
+   "razon": "preferencia permanente de actividades estratégicas",
+   "texto_inicio": "Derivado de su carácter estratégico, las actividades de exploración y extracción"
+  },
+  {
+   "id": "20131220/85/8",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "plazo del transitorio cuarto",
+   "texto_inicio": "Dentro del plazo previsto en el transitorio cuarto del presente Decreto, el Cong"
+  },
+  {
+   "id": "20131220/85/9",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "plazo del transitorio cuarto",
+   "texto_inicio": "Dentro del plazo previsto en el tr ansitorio cuarto del presente Decreto, el Con"
+  },
+  {
+   "id": "20131220/85/10",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "plazo del transitorio cuarto",
+   "texto_inicio": "Dentro del plazo previsto en el transitorio cuarto del present e Decreto, el Con"
+  },
+  {
+   "id": "20131220/85/11",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "plazo del transitorio cuarto; CNH y CRE extintas en 2025",
+   "texto_inicio": "Dentro del mismo plazo previsto en el transit orio cuarto del presente Decreto, "
+  },
+  {
+   "id": "20131220/85/14",
+   "clase": "VIGENTE",
+   "confianza": "media",
+   "razon": "integración permanente del Fondo Mexicano del Petróleo",
+   "texto_inicio": "El Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo contará co"
+  },
+  {
+   "id": "20131220/85/18",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "ASEA creada en 2014",
+   "texto_inicio": "Dentro del plazo previsto en el transitorio cuarto del presente Decre to, el Con"
+  },
+  {
+   "id": "20131220/85/19",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "plazo del transitorio cuarto",
+   "texto_inicio": "Dentro del plazo previsto en el transitorio cuarto de este Decreto, el Congreso "
+  },
+  {
+   "id": "20131220/85/20",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "plazo del transitorio cuarto",
+   "texto_inicio": "Dentro del plazo previsto en el transitorio cuarto del presente Decreto, el Cong"
+  },
+  {
+   "id": "20140207/88/5",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "el organismo garante (INAI) se extinguió",
+   "texto_inicio": "El organismo garante que establece el artículo 6o. de esta Constitución podrá ej"
+  },
+  {
+   "id": "20140207/88/6",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "INAI extinto",
+   "texto_inicio": "En tanto se determina la instancia responsable encargada de atender los temas en"
+  },
+  {
+   "id": "20140207/88/7",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "INAI extinto",
+   "texto_inicio": "En tanto el Congreso de la Unión expide las reformas a las leyes respectivas en "
+  },
+  {
+   "id": "20140210/89/2",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "plazo de la LXII Legislatura (2014)",
+   "texto_inicio": "El Congreso de la Unión deberá expedir, durante el segundo periodo de sesiones o"
+  },
+  {
+   "id": "20140210/89/5",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "lineamientos del INE de 2014",
+   "texto_inicio": "Una vez integrado y a partir de que entren en vigor las normas previstas en el T"
+  },
+  {
+   "id": "20140210/89/6",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "transferencia IFE→INE",
+   "texto_inicio": "Los recursos humanos, presupuestales, financieros y materiales del Instituto Fed"
+  },
+  {
+   "id": "20140210/89/7",
+   "clase": "GASTADO",
+   "confianza": "media",
+   "razon": "delegación inicial de 2014",
+   "texto_inicio": "Una vez integrado el Instituto Nacional Electoral y a partir de que entren en vi"
+  },
+  {
+   "id": "20140210/89/8",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "designaciones OPLE de 2014",
+   "texto_inicio": "El Consejo General del Instituto Nacional Electoral designará a los nuev os cons"
+  },
+  {
+   "id": "20140210/89/9",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "nombramientos de 2014",
+   "texto_inicio": "Los Magistrados de los órganos jurisdiccionales locales en materia electoral, qu"
+  },
+  {
+   "id": "20140210/89/15",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "declaratoria de autonomía de la FGR (2018)",
+   "texto_inicio": "Las adiciones, reformas y derogaciones que se hacen a los artículos 28; 29, párr"
+  },
+  {
+   "id": "20140210/89/18",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "transferencia PGR→FGR",
+   "texto_inicio": "A partir de la entrada en vigor de las reformas a que se refiere el transitorio "
+  },
+  {
+   "id": "20140617/90/3",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "obligación continua de informar defunciones",
+   "texto_inicio": "La Secretaría de Gobernación a través del Registro Nacional de Población, remiti"
+  },
+  {
+   "id": "20140617/91/1",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "derogatoria",
+   "texto_inicio": "Las disposiciones que contravengan el presente Decreto quedarán sin efecto."
+  },
+  {
+   "id": "20150526/95/3",
+   "clase": "VIGENTE",
+   "confianza": "media",
+   "razon": "obligaciones de deuda previas a 2015 aún vigentes",
+   "texto_inicio": "Las Entidades Federativas y los Municipios se sujetarán a las disposiciones de e"
+  },
+  {
+   "id": "20150526/95/7",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "Ley de Disciplina Financiera de 2016",
+   "texto_inicio": "La ley reglamentaria a que se refiere el Artículo 73, fracción VIII, inciso 3o. "
+  },
+  {
+   "id": "20150527/96/2",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "LOTFJA de 2016",
+   "texto_inicio": "La ley a que se refiere la fracción XXIX -H del artículo 73 de la C onstitución,"
+  },
+  {
+   "id": "20150527/96/5",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "leyes de 2016 expedidas",
+   "texto_inicio": "En tanto se expiden y reforman las leyes a que se refiere el Segundo Transitorio"
+  },
+  {
+   "id": "20150527/96/6",
+   "clase": "VIGENTE",
+   "confianza": "media",
+   "razon": "conformación continua de sistemas locales",
+   "texto_inicio": "Los sistemas anticorrupción de las entidades federativas deberán conformarse de "
+  },
+  {
+   "id": "20150527/96/7",
+   "clase": "VIGENTE",
+   "confianza": "media",
+   "razon": "periodos de magistrados del TFJA posiblemente en curso",
+   "texto_inicio": "Los Magistrados del Tribunal Federal de Justicia Fiscal y Administrativa que hay"
+  },
+  {
+   "id": "20150527/96/8",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "transferencia de recursos al TFJA",
+   "texto_inicio": "Los recursos humanos, materiales, financieros y presupues tales con que cuenta e"
+  },
+  {
+   "id": "20150527/96/9",
+   "clase": "VIGENTE",
+   "confianza": "media",
+   "razon": "protege derechos laborales",
+   "texto_inicio": "Los trabajadores de base que se encuentren prestando sus servicios en el Tribuna"
+  },
+  {
+   "id": "20150527/96/10",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "regla interpretativa permanente",
+   "texto_inicio": "La ley reglamentaria del segundo párrafo del artículo 113 Constitucional, reform"
+  },
+  {
+   "id": "20150702/97/2",
+   "clase": "GASTADO",
+   "confianza": "media",
+   "razon": "procedimientos de adolescentes anteriores a 2016",
+   "texto_inicio": "Los procedimientos de justicia para adolescentes y la ejecución de las medidas s"
+  },
+  {
+   "id": "20150702/97/3",
+   "clase": "VIGENTE",
+   "confianza": "media",
+   "razon": "obligación presupuestal recurrente (cita a la ALDF: referencia rota)",
+   "texto_inicio": "El Congreso de la Unión, las Legislaturas de los Estados y la Asamblea Legislati"
+  },
+  {
+   "id": "20150710/98/2",
+   "clase": "VIGENTE",
+   "confianza": "media",
+   "razon": "procesos con la legislación anterior en trámite",
+   "texto_inicio": "La legislación en materia de desaparición forzada de personas, otras formas de p"
+  },
+  {
+   "id": "20160127/99/1",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "valor inicial de la UMA (2016)",
+   "texto_inicio": "El valor inicial diario de la Unidad de Medida y Actualización, a la fecha de en"
+  },
+  {
+   "id": "20160127/99/2",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "alias permanente salario mínimo→UMA",
+   "texto_inicio": "A la fecha de entrada en vigor del presente Decreto, todas las menciones al sala"
+  },
+  {
+   "id": "20160127/99/5",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "créditos Infonavit vigentes",
+   "texto_inicio": "Los créditos vigentes a la entrada en vigor del presente Decreto cuyos montos se"
+  },
+  {
+   "id": "20160127/99/7",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "créditos FOVI vigentes",
+   "texto_inicio": "En los créditos, garantías, coberturas y otros esquemas financieros otorgados o "
+  },
+  {
+   "id": "20160127/99/8",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "derogatoria",
+   "texto_inicio": "Se abrogan todas las disposiciones que se opongan a lo establecido en el present"
+  },
+  {
+   "id": "20160129/100/1",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "leyes del DF que siguen rigiendo en la CDMX",
+   "texto_inicio": "Las normas de esta Constitución y los ordenamientos legales aplicables al Distri"
+  },
+  {
+   "id": "20170205/103/2",
+   "clase": "GASTADO",
+   "confianza": "media",
+   "razon": "la ley general de registros civiles no se ha expedido y el plazo venció",
+   "texto_inicio": "La ley general en materia de registros civiles a que se refiere la fracción XXIX"
+  },
+  {
+   "id": "20170205/103/3",
+   "clase": "GASTADO",
+   "confianza": "media",
+   "razon": "Ley General MASC de 2024",
+   "texto_inicio": "La legislación federal y local en materia de mecanismos alternativos de solución"
+  },
+  {
+   "id": "20170205/103/4",
+   "clase": "GASTADO",
+   "confianza": "media",
+   "razon": "ajuste a la Ley General MASC",
+   "texto_inicio": "La legislación en materia de mecanismos alternativos de solución de controversia"
+  },
+  {
+   "id": "20170205/103/5",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "Ley General de Mejora Regulatoria de 2018",
+   "texto_inicio": "La ley general en materia de mejora regulatoria a que se refiere el art ículo 73"
+  },
+  {
+   "id": "20170205/103/6",
+   "clase": "GASTADO",
+   "confianza": "media",
+   "razon": "plazo vencido para la ley de justicia cívica",
+   "texto_inicio": "La ley general en materia de justicia cívica e itinerante a que se refiere el ar"
+  },
+  {
+   "id": "20170224/104/1",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "plazo de un año (2017–18)",
+   "texto_inicio": "El Congreso de la Unión y las legislaturas de las entidades federativas deberán "
+  },
+  {
+   "id": "20170224/104/2",
+   "clase": "VIGENTE",
+   "confianza": "media",
+   "razon": "las Juntas siguen tramitando asuntos heredados",
+   "texto_inicio": "En tanto se instituyen e inician opera ciones los tribunales laborales, los Cent"
+  },
+  {
+   "id": "20170224/104/3",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "terna del CFCRL presentada",
+   "texto_inicio": "Dentro del plazo a que se refiere el artículo segundo transitorio de este Decret"
+  },
+  {
+   "id": "20170224/104/5",
+   "clase": "GASTADO",
+   "confianza": "media",
+   "razon": "transferencia de expedientes",
+   "texto_inicio": "Las autoridades competentes y las Juntas de Conciliación y Arbitraje deberán tra"
+  },
+  {
+   "id": "20170915/105/4",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "CNPCyF en implementación gradual hasta 2027",
+   "texto_inicio": "La legislación procesa l civil y familiar de la Federación y de las entidades fe"
+  },
+  {
+   "id": "20190314/107/2",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "Ley Nacional de Extinción de Dominio de 2019",
+   "texto_inicio": "La Ley Federal de Extinción de Dominio, Reglamentaria del artículo 22 de la Cons"
+  },
+  {
+   "id": "20190314/107/3",
+   "clase": "VIGENTE",
+   "confianza": "media",
+   "razon": "procesos con la ley anterior en trámite",
+   "texto_inicio": "Los procesos en ma teria de extinción de dominio iniciados con fundamento en la "
+  },
+  {
+   "id": "20190326/108/1",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "Guardia Nacional constituida en 2019",
+   "texto_inicio": "La Guardia Nacional se constituirá a l a entrada en vigor del presente Decreto c"
+  },
+  {
+   "id": "20190326/108/2",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "derechos de elementos asignados",
+   "texto_inicio": "Los elementos de las policías Militar y Naval, así como otros elementos de mando"
+  },
+  {
+   "id": "20190326/108/3",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "leyes de 2019 expedidas",
+   "texto_inicio": "Al expedir las leyes a que se refiere la fracción XXIII del artículo 73 de esta "
+  },
+  {
+   "id": "20190326/108/5",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "periodo de 5 años (2019–2024)",
+   "texto_inicio": "Durante el periodo a que se refiere el artículo anterior, para la conformación y"
+  },
+  {
+   "id": "20190412/109/1",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "plazo de 90 días (2019)",
+   "texto_inicio": "Para los efectos a que se refiere el párrafo segundo del artículo 19, materia de"
+  },
+  {
+   "id": "20190412/109/3",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "evaluación a los 5 años (2024)",
+   "texto_inicio": "La prisión preventiva oficiosa, deberá evaluarse para determinar la continuidad "
+  },
+  {
+   "id": "20190412/109/4",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "regla interpretativa permanente",
+   "texto_inicio": "La aplicación de las normas relativas al artículo 19 en los supuestos delictivos"
+  },
+  {
+   "id": "20190515/110/2",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "efecto inmediato",
+   "texto_inicio": "Quedan sin efectos los actos referidos a la aplicación de la Ley General del Ser"
+  },
+  {
+   "id": "20190515/110/12",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "descentralización educativa de la CDMX pendiente",
+   "texto_inicio": "La Autoridad Educativa Federal mantendrá sus facultades y atribuc iones correspo"
+  },
+  {
+   "id": "20190515/110/13",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "obligación presupuestal anual",
+   "texto_inicio": "La legislación secundaria, en los aspect os que así lo ameriten, determinará la "
+  },
+  {
+   "id": "20190515/110/14",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "régimen laboral permanente",
+   "texto_inicio": "Con la entrada en vigor de las presentes disposiciones, los derechos laborales d"
+  },
+  {
+   "id": "20190515/110/15",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "LGE de 2019 expedida",
+   "texto_inicio": "La ley secundaria definirá que, dentro de los consejos técnicos e scolares, se i"
+  },
+  {
+   "id": "20190606/111/2",
+   "clase": "VIGENTE",
+   "confianza": "media",
+   "razon": "paridad progresiva en designaciones",
+   "texto_inicio": "La observancia del principio de paridad de género a que se refiere el artículo 4"
+  },
+  {
+   "id": "20190606/111/3",
+   "clase": "GASTADO",
+   "confianza": "media",
+   "razon": "reformas locales de paridad",
+   "texto_inicio": "Las legislaturas de las entidades federativas, en el ámbito de su competencia, d"
+  },
+  {
+   "id": "20191220/113/2",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "definición interpretativa permanente",
+   "texto_inicio": "Para efectos de la revocación de mandato a que hace referencia esta Constitución"
+  },
+  {
+   "id": "20191220/113/4",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "previsión presupuestal recurrente",
+   "texto_inicio": "El ejercicio de las atribuciones que esta Constitución le confiere al Instituto "
+  },
+  {
+   "id": "20200508/115/2",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "piso presupuestal recurrente",
+   "texto_inicio": "El monto de los recursos asignados, en el Presupuesto de Egresos de la Federació"
+  },
+  {
+   "id": "20210311/119/3",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "previsión presupuestal recurrente",
+   "texto_inicio": "Las erogaciones que se generen con motivo de la entrada en vigor del presente De"
+  },
+  {
+   "id": "20210311/119/4",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "conversión de tribunales (2021–22); CJF extinto",
+   "texto_inicio": "En ejercicio de sus facultades regulatorias, el Consejo de la Judicatura Federal"
+  },
+  {
+   "id": "20210311/119/5",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "sistema de precedentes en vigor desde 2021",
+   "texto_inicio": "El sistema de creación de jurisprudencia por precedentes, que se incorpora como "
+  },
+  {
+   "id": "20210311/119/6",
+   "clase": "GASTADO",
+   "confianza": "media",
+   "razon": "recursos en trámite en 2021",
+   "texto_inicio": "Los recursos de reclamación y los de revisión administrativa en contra de las de"
+  },
+  {
+   "id": "20210528/124/3",
+   "clase": "VIGENTE",
+   "confianza": "media",
+   "razon": "ley general de seguridad privada pendiente",
+   "texto_inicio": "Los asuntos en trámite hasta el momento en que entre e n vigor la ley general en"
+  },
+  {
+   "id": "20221118/125/1",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "fondo permanente",
+   "texto_inicio": "A partir de la entrada en vigor del presente Decreto, el Consejo Nacional de Seg"
+  },
+  {
+   "id": "20221118/125/2",
+   "clase": "VIGENTE",
+   "confianza": "media",
+   "razon": "procedimientos de 2022 posiblemente en trámite",
+   "texto_inicio": "Los procedimientos en trámite y pendientes de resolución en el Poder Judicial de"
+  },
+  {
+   "id": "20240915/131/2",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "periodos que vencen en 2033 y 2036",
+   "texto_inicio": "El periodo de las Ministras y Ministros de la Suprema Corte de Justici a de la N"
+  },
+  {
+   "id": "20240915/131/8",
+   "clase": "GASTADO",
+   "confianza": "media",
+   "razon": "efecto inmediato sobre procedimientos de 2024",
+   "texto_inicio": "Los procedimientos que a l momento de la entrada en vigor del presente Decreto e"
+  },
+  {
+   "id": "20240915/131/10",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "regla interpretativa permanente",
+   "texto_inicio": "Para la interpretación y aplicación de este Decreto, los órganos del Estado y to"
+  },
+  {
+   "id": "20240930/132/2",
+   "clase": "GASTADO",
+   "confianza": "media",
+   "razon": "reclasificación de 2024",
+   "texto_inicio": "El personal militar y naval que integra la Guardia Nacional, será reclasificado "
+  },
+  {
+   "id": "20240930/132/3",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "regla vigente de designación",
+   "texto_inicio": "La persona titular de la Comandancia de la Guardia Nacional, que debe ostentar e"
+  },
+  {
+   "id": "20240930/132/5",
+   "clase": "GASTADO",
+   "confianza": "media",
+   "razon": "transferencias de 2024",
+   "texto_inicio": "El Ejecutivo Federal dispondrá lo conducente para que: I. El personal procedente"
+  },
+  {
+   "id": "20240930/132/6",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "ejercicio fiscal 2024",
+   "texto_inicio": "Las erogaciones que se generen con motivo de la entrada en vigor del presente De"
+  },
+  {
+   "id": "20240930/133/5",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "ejercicio fiscal 2024",
+   "texto_inicio": "Las erogaciones que se generen con motivo de la reforma efectuada por este Decre"
+  },
+  {
+   "id": "20240930/133/6",
+   "clase": "GASTADO",
+   "confianza": "media",
+   "razon": "traducción de 2024",
+   "texto_inicio": "El Poder Ejecutivo Federal dispondrá que el texto normativo íntegro del present "
+  },
+  {
+   "id": "20240930/133/7",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "regla interpretativa permanente",
+   "texto_inicio": "Para la interpretación de lo dispuesto en este Decreto, se tomarán en cuenta lo "
+  },
+  {
+   "id": "20241031/135/2",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "derogatoria",
+   "texto_inicio": "Se derogan los artículos Transitorios del Decreto por el que se reforman y adici"
+  },
+  {
+   "id": "20241031/136/1",
+   "clase": "GASTADO",
+   "confianza": "media",
+   "razon": "efecto inmediato sobre asuntos en trámite",
+   "texto_inicio": "Los asuntos que se encuentren en trámite deberán resolverse conforme a las dispo"
+  },
+  {
+   "id": "20241202/138/4",
+   "clase": "VIGENTE",
+   "confianza": "media",
+   "razon": "restricción presupuestal sin término",
+   "texto_inicio": "Las erogaciones que se generen con motivo de este Decreto, se realizarán con car"
+  },
+  {
+   "id": "20241202/139/2",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "plazo de 180 días (2024–25)",
+   "texto_inicio": "Con el objeto de reivindicar la orientación social del Instit uto, en un periodo"
+  },
+  {
+   "id": "20241202/140/2",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "ejercicio fiscal 2024",
+   "texto_inicio": "Las erogaciones que se generen con motivo de la entrada en vigor del presente De"
+  },
+  {
+   "id": "20241220/141/2",
+   "clase": "GASTADO",
+   "confianza": "media",
+   "razon": "destino de ahorros de la extinción (2025)",
+   "texto_inicio": "Las economías y ahorros que se generen con la extinción de los entes públicos ma"
+  },
+  {
+   "id": "20241220/141/4",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "los actos de entes extintos conservan efectos",
+   "texto_inicio": "Una vez que entre en vigor la legislación a la que hace r eferencia el artículo "
+  },
+  {
+   "id": "20241220/141/6",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "protege derechos laborales",
+   "texto_inicio": "Los derechos lab orales de las personas servidoras públicas serán respetados en "
+  },
+  {
+   "id": "20241220/141/11",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "efecto inmediato",
+   "texto_inicio": "A partir de la entrada en vigor del presente Decr eto, la entidad paraestatal de"
+  },
+  {
+   "id": "20241231/143/3",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "ejercicio fiscal 2025",
+   "texto_inicio": "Las erogaciones que se generen con motivo de la entrada en vigor del presente De"
+  },
+  {
+   "id": "20250117/144/4",
+   "clase": "GASTADO",
+   "confianza": "alta",
+   "razon": "ejercicio fiscal 2025",
+   "texto_inicio": "Las erogaciones que se generen con motivo de la entrada en vigor del presente De"
+  },
+  {
+   "id": "20250401/147/1",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "aplica desde 2030",
+   "texto_inicio": "Las reformas a los artículos 55, fracción VIII; 82, fracción VIII; 115, fracción"
+  },
+  {
+   "id": "20250401/147/2",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "aplica desde 2030",
+   "texto_inicio": "Las reformas a los artículos 59; 115, fracción I, párrafo segundo; 116, párrafo "
+  },
+  {
+   "id": "20250415/149/2",
+   "clase": "GASTADO",
+   "confianza": "media",
+   "razon": "ley nacional de simplificación expedida en 2025",
+   "texto_inicio": "La ley nacional a que se refiere el artículo 73, fracción XXIX -Y, de esta Const"
+  },
+  {
+   "id": "20251009/150/2",
+   "clase": "VIGENTE",
+   "confianza": "media",
+   "razon": "ley general de extorsión pendiente o reciente",
+   "texto_inicio": "Las disposiciones legales de la Federación y de las entidades federativas en mat"
+  },
+  {
+   "id": "20260303/152/2",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "gradualidad hasta 2030",
+   "texto_inicio": "La duración de la jornada laboral a que se refiere el artículo 123, Apartado A, "
+  },
+  {
+   "id": "20260303/152/3",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "garantía permanente",
+   "texto_inicio": "En ningún caso la reducción de la jornada labora l implicará la disminución de s"
+  },
+  {
+   "id": "20260410/153/1",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "ajuste en curso (2026)",
+   "texto_inicio": "A partir de la entrada en vigor del presente Decreto todas las jubilaciones o pe"
+  },
+  {
+   "id": "20260410/153/3",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "regla continua",
+   "texto_inicio": "Las aportaciones que realice el Estado a cuentas individuales o planes complemen"
+  },
+  {
+   "id": "20260410/153/5",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "restricción presupuestal sin término",
+   "texto_inicio": "Las erogaciones que se generen con motivo de la entrada en vigor del presente De"
+  },
+  {
+   "id": "20260423/154/2",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "reducción 2027–2030",
+   "texto_inicio": "A partir del ejercicio fiscal inm ediato siguiente a la entrada en vigor del pre"
+  },
+  {
+   "id": "20260423/154/3",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "ajuste anual",
+   "texto_inicio": "El Instituto Nacional Electoral, los organismos públicos locales electorales y l"
+  },
+  {
+   "id": "20260423/154/4",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "efectos en la legislatura siguiente",
+   "texto_inicio": "Las legislaturas de las entidades federativas preverán los ajustes necesarios a "
+  },
+  {
+   "id": "20260423/154/5",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "efectos en el periodo municipal siguiente",
+   "texto_inicio": "La integración de los Ayuntamientos establecida en lo dispuesto en el artículo 1"
+  },
+  {
+   "id": "20260423/154/6",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "destino recurrente de ahorros",
+   "texto_inicio": "Los recursos públicos que resulten como economías o ahorros en los presupuesto s"
+  },
+  {
+   "id": "20260506/155/2",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "ley general de feminicidio pendiente",
+   "texto_inicio": "Las disposiciones legales de la Federación y de las entidades federativas en mat"
+  },
+  {
+   "id": "20260602/156/2",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "elección judicial de 2028",
+   "texto_inicio": "La jornada electoral de las elecciones judiciales federal y locales se celebrará"
+  },
+  {
+   "id": "20260602/156/4",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "legislación secundaria pendiente",
+   "texto_inicio": "La legislación secundaria regulará la int egración, funcionamiento y competencia"
+  },
+  {
+   "id": "20260602/156/6",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "periodos 2028–2036",
+   "texto_inicio": "El periodo de las Magistradas y Magistrados de Circuito y las Juezas y Jue ces d"
+  },
+  {
+   "id": "20260602/157/2",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "adecuaciones de 2026 en curso",
+   "texto_inicio": "El Instituto Nacional Electoral, los organismos públicos locales electorales, el"
+  },
+  {
+   "id": "20261007/158/1",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "aplica desde 2028",
+   "texto_inicio": "Lo dispuesto en este Decreto será aplicable a partir del proceso electoral corre"
+  },
+  {
+   "id": "20261007/158/2",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "regla continua",
+   "texto_inicio": "Lo dispuesto en este Decreto no será aplica ble a quienes se encuentren en ejerc"
+  },
+  {
+   "id": "20261007/158/4",
+   "clase": "VIGENTE",
+   "confianza": "alta",
+   "razon": "validez continua de certificados",
+   "texto_inicio": "Los certificados de nacionalidad mexicana expedidos con anterioridad a la entrad"
+  }
+ ]
+}

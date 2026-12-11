@@ -11,7 +11,8 @@ Clasificación (ver `scripts/transitorios.py`):
 * `agotado`: efecto instantáneo ya consumado ("entrará en vigor al día siguiente…").
 * `vencido`: tenía plazo o fecha, y ya pasó ("en un plazo de 180 días…").
 * `vigente`: el plazo o la fecha aún no llega, o es un régimen permanente.
-* `indeterminado`: ninguna regla aplica; requiere lectura humana.
+* `indeterminado`: ninguna regla aplica; requiere lectura humana. (Tras la revisión de
+  `data/revision/transitorios_manual.json` no queda ninguno.)
 -/
 
 namespace Leanstitucion
@@ -26,6 +27,8 @@ structure Transitorio where
   clase : ClaseTransitorio
   /-- Fecha límite calculada (plazo o fecha explícita), si la hay. -/
   limite : Option Fecha := none
+  /-- Clasificado por lectura con confianza media: podría estar en la otra clase. -/
+  dudoso : Bool := false
   deriving Repr
 
 namespace Transitorio
