@@ -1,0 +1,29 @@
+-- GENERADO por scripts/generar_lean_historia.py desde la compilación de la SCJN. No editar.
+import Leanstitucion.Historia.Mutacion
+
+set_option maxRecDepth 100000
+
+namespace Leanstitucion.Historia.Datos
+open Leanstitucion.Historia
+
+/-- DOF 06-06-2023: 4 ediciones. -/
+def a091_r01 : Reforma := ⟨20230606, [
+    ⟨19, 10, ⟨0x6f697261746572636553, 10⟩⟩,
+    ⟨30, 3, ⟨0x6564, 2⟩⟩,
+    ⟨33, 8, ⟨0x6f6461747345, 6⟩⟩,
+    ⟨135, 7, ⟨0x6f636e696369746e696576, 11⟩⟩], 163, 0x7928b30d19c1a2b31dc34c7e2b1a1794⟩
+
+/-- Historia del art. 91: 1 reformas, 4 ediciones. -/
+def a091 : Historia := ⟨"91",
+  ⟨0x2e736f64696c706d756320736fb1c3612061746e696572742072656e6574207920736f68636572656420737573206564206f6963696372656a65206e65207261747365202c6f746e65696d6963616e20726f70206f6e61636978656d206f6e6164616475696320726573203a6572656975716572206573206f68636170736544206c6564206f697261746572636573207265732061726150202d2e3139202e747241, 162⟩,
+  [a091_r01],
+  ⟨0x2e736f64696c706d756320736fb1c361206f636e696369746e6965762072656e6574207920736f68636572656420737573206564206f6963696372656a65206e65207261747365202c6f746e65696d6963616e20726f70206f6e61636978656d206f6e6164616475696320726573203a6572656975716572206573206f6461747345206564206f697261746572636553207265732061726150202d2e3139202e747241, 163⟩⟩
+
+/-- Repetir las reformas desde 1917 pasa por cada versión de la SCJN y llega, byte por byte, al texto vigente. -/
+theorem a091_ok : a091.ok = true := by decide +kernel
+
+/-- Clasificación de mutantes de este artículo: 5 mutantes, 4 rechazados,
+1 sobrevivientes equivalentes y 0 no equivalentes. -/
+theorem a091_clasificacion : a091.clasificacion = ⟨5, 4, 1, 0, 1⟩ := by decide +kernel
+
+end Leanstitucion.Historia.Datos

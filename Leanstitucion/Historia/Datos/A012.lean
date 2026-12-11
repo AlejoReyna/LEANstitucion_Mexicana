@@ -1,0 +1,22 @@
+-- GENERADO por scripts/generar_lean_historia.py desde la compilación de la SCJN. No editar.
+import Leanstitucion.Historia.Mutacion
+
+set_option maxRecDepth 100000
+
+namespace Leanstitucion.Historia.Datos
+open Leanstitucion.Historia
+
+/-- Historia del art. 12: 0 reformas, 0 ediciones. -/
+def a012 : Historia := ⟨"12",
+  ⟨0x2e73adc36170206f72746f2072656975716c61756320726f7020736f646167726f746f20736f6c2061206f6e75676c61206f746365666520a1c372616420657320696e202c736f69726174696465726568207365726f6e6f68207920736176697461676f727265727020696e202c617a656c626f6e20656420736f6c7574adc374206ea1c372656465636e6f63206573206f6e20736f6e61636978654d20736f64696e5520736f646174734520736f6c206e45202d2e3231202e747241, 189⟩,
+  [],
+  ⟨0x2e73adc36170206f72746f2072656975716c61756320726f7020736f646167726f746f20736f6c2061206f6e75676c61206f746365666520a1c372616420657320696e202c736f69726174696465726568207365726f6e6f68207920736176697461676f727265727020696e202c617a656c626f6e20656420736f6c7574adc374206ea1c372656465636e6f63206573206f6e20736f6e61636978654d20736f64696e5520736f646174734520736f6c206e45202d2e3231202e747241, 189⟩⟩
+
+/-- Repetir las reformas desde 1917 pasa por cada versión de la SCJN y llega, byte por byte, al texto vigente. -/
+theorem a012_ok : a012.ok = true := by decide +kernel
+
+/-- Clasificación de mutantes de este artículo: 0 mutantes, 0 rechazados,
+0 sobrevivientes equivalentes y 0 no equivalentes. -/
+theorem a012_clasificacion : a012.clasificacion = ⟨0, 0, 0, 0, 0⟩ := by decide +kernel
+
+end Leanstitucion.Historia.Datos

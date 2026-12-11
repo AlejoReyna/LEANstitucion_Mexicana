@@ -1,0 +1,1764 @@
+{
+  "identicos": 84,
+  "total": 136,
+  "articulos": [
+    {
+      "articulo": 1,
+      "identico": false,
+      "similitud": 0.99962,
+      "diferencias": [
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "-"
+        }
+      ]
+    },
+    {
+      "articulo": 2,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 3,
+      "identico": false,
+      "similitud": 0.99724,
+      "diferencias": [
+        {
+          "op": "delete",
+          "camara": "a.Párrafotercero.Sederog",
+          "scjn": ""
+        },
+        {
+          "op": "delete",
+          "camara": "Sederoga.",
+          "scjn": ""
+        },
+        {
+          "op": "delete",
+          "camara": ".Sederoga",
+          "scjn": ""
+        },
+        {
+          "op": "delete",
+          "camara": "Sederoga",
+          "scjn": ""
+        }
+      ]
+    },
+    {
+      "articulo": 4,
+      "identico": false,
+      "similitud": 0.99992,
+      "diferencias": [
+        {
+          "op": "delete",
+          "camara": "-",
+          "scjn": ""
+        }
+      ]
+    },
+    {
+      "articulo": 5,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 6,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 7,
+      "identico": false,
+      "similitud": 0.9993,
+      "diferencias": [
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "-"
+        }
+      ]
+    },
+    {
+      "articulo": 8,
+      "identico": false,
+      "similitud": 0.99864,
+      "diferencias": [
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "-"
+        }
+      ]
+    },
+    {
+      "articulo": 9,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 10,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 11,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 12,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 13,
+      "identico": false,
+      "similitud": 0.99451,
+      "diferencias": [
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "-"
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "(sic)"
+        }
+      ]
+    },
+    {
+      "articulo": 14,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 15,
+      "identico": false,
+      "similitud": 0.99856,
+      "diferencias": [
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "-"
+        }
+      ]
+    },
+    {
+      "articulo": 16,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 17,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 18,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 19,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 20,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 21,
+      "identico": false,
+      "similitud": 0.99991,
+      "diferencias": [
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "-"
+        }
+      ]
+    },
+    {
+      "articulo": 22,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 23,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 24,
+      "identico": false,
+      "similitud": 0.99924,
+      "diferencias": [
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "-"
+        }
+      ]
+    },
+    {
+      "articulo": 25,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 26,
+      "identico": false,
+      "similitud": 0.99892,
+      "diferencias": [
+        {
+          "op": "delete",
+          "camara": "Sederoga",
+          "scjn": ""
+        }
+      ]
+    },
+    {
+      "articulo": 27,
+      "identico": false,
+      "similitud": 0.99774,
+      "diferencias": [
+        {
+          "op": "replace",
+          "camara": ";",
+          "scjn": "."
+        },
+        {
+          "op": "replace",
+          "camara": ";",
+          "scjn": "."
+        },
+        {
+          "op": "replace",
+          "camara": ";",
+          "scjn": "."
+        },
+        {
+          "op": "replace",
+          "camara": ";",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "delete",
+          "camara": "(Sederoga)",
+          "scjn": ""
+        },
+        {
+          "op": "delete",
+          "camara": "(Sederoga)",
+          "scjn": ""
+        },
+        {
+          "op": "delete",
+          "camara": "(Sederoga)",
+          "scjn": ""
+        },
+        {
+          "op": "delete",
+          "camara": "(Sederoga)",
+          "scjn": ""
+        },
+        {
+          "op": "delete",
+          "camara": "(Sederoga)",
+          "scjn": ""
+        },
+        {
+          "op": "replace",
+          "camara": ";",
+          "scjn": "."
+        },
+        {
+          "op": "delete",
+          "camara": "(Sederoga)",
+          "scjn": ""
+        },
+        {
+          "op": "replace",
+          "camara": ";",
+          "scjn": "."
+        },
+        {
+          "op": "delete",
+          "camara": "DOF03-02-1983",
+          "scjn": ""
+        }
+      ]
+    },
+    {
+      "articulo": 28,
+      "identico": false,
+      "similitud": 0.99564,
+      "diferencias": [
+        {
+          "op": "replace",
+          "camara": "é",
+          "scjn": "e"
+        },
+        {
+          "op": "delete",
+          "camara": "DOF20-08-1993",
+          "scjn": ""
+        },
+        {
+          "op": "delete",
+          "camara": "reformadoDOF27-05-2015)(antesadicionadosDOF11-06-2013)reformadoDOF10-02-2014,29-01-2016)",
+          "scjn": ""
+        }
+      ]
+    },
+    {
+      "articulo": 29,
+      "identico": false,
+      "similitud": 0.99977,
+      "diferencias": [
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "-"
+        }
+      ]
+    },
+    {
+      "articulo": 30,
+      "identico": false,
+      "similitud": 0.99872,
+      "diferencias": [
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        }
+      ]
+    },
+    {
+      "articulo": 31,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 32,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 33,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 34,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 35,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 36,
+      "identico": false,
+      "similitud": 0.99888,
+      "diferencias": [
+        {
+          "op": "replace",
+          "camara": ",",
+          "scjn": ";"
+        }
+      ]
+    },
+    {
+      "articulo": 37,
+      "identico": false,
+      "similitud": 0.99791,
+      "diferencias": [
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "replace",
+          "camara": ";",
+          "scjn": "."
+        }
+      ]
+    },
+    {
+      "articulo": 38,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 39,
+      "identico": false,
+      "similitud": 0.99771,
+      "diferencias": [
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "-"
+        }
+      ]
+    },
+    {
+      "articulo": 40,
+      "identico": false,
+      "similitud": 0.9993,
+      "diferencias": [
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "-"
+        }
+      ]
+    },
+    {
+      "articulo": 41,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 42,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 43,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 44,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 45,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 46,
+      "identico": false,
+      "similitud": 0.99903,
+      "diferencias": [
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "-"
+        }
+      ]
+    },
+    {
+      "articulo": 47,
+      "identico": false,
+      "similitud": 0.94167,
+      "diferencias": [
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "-"
+        },
+        {
+          "op": "delete",
+          "camara": "DOF05-02-1917",
+          "scjn": ""
+        }
+      ]
+    },
+    {
+      "articulo": 48,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 49,
+      "identico": false,
+      "similitud": 0.99878,
+      "diferencias": [
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "-"
+        }
+      ]
+    },
+    {
+      "articulo": 50,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 51,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 52,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 53,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 54,
+      "identico": false,
+      "similitud": 0.99895,
+      "diferencias": [
+        {
+          "op": "replace",
+          "camara": ".",
+          "scjn": ";"
+        },
+        {
+          "op": "replace",
+          "camara": ".",
+          "scjn": ";"
+        }
+      ]
+    },
+    {
+      "articulo": 55,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 56,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 57,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 58,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 59,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 60,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 61,
+      "identico": false,
+      "similitud": 0.99819,
+      "diferencias": [
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "-"
+        }
+      ]
+    },
+    {
+      "articulo": 62,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 63,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 64,
+      "identico": false,
+      "similitud": 0.99698,
+      "diferencias": [
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "-"
+        }
+      ]
+    },
+    {
+      "articulo": 65,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 66,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 67,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 68,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 69,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 70,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 71,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 72,
+      "identico": false,
+      "similitud": 0.99684,
+      "diferencias": [
+        {
+          "op": "delete",
+          "camara": "DOF05-02-1917",
+          "scjn": ""
+        },
+        {
+          "op": "delete",
+          "camara": "DOF24-11-1923",
+          "scjn": ""
+        }
+      ]
+    },
+    {
+      "articulo": 73,
+      "identico": false,
+      "similitud": 0.99231,
+      "diferencias": [
+        {
+          "op": "replace",
+          "camara": ";",
+          "scjn": "."
+        },
+        {
+          "op": "delete",
+          "camara": ".Derogada",
+          "scjn": ""
+        },
+        {
+          "op": "delete",
+          "camara": "Derogada.",
+          "scjn": ""
+        },
+        {
+          "op": "delete",
+          "camara": "Derogada;ReformadaDOF08-10-1974,06-12-1977,28-12-1982,10-08-1987,06-04-1990,25-10-1993.DerogadaDOF22-08-1996",
+          "scjn": ""
+        },
+        {
+          "op": "replace",
+          "camara": ";17-11-1982,20-08-1993,20-07-2007",
+          "scjn": "."
+        },
+        {
+          "op": "delete",
+          "camara": ".Derogada",
+          "scjn": ""
+        },
+        {
+          "op": "replace",
+          "camara": ";",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "-"
+        },
+        {
+          "op": "delete",
+          "camara": "DOF13-12-1934,13-01-1966,21-09-2000,30-04-2009,26-02-2013,29-01-2016,15-05-2019",
+          "scjn": ""
+        },
+        {
+          "op": "delete",
+          "camara": "09-08-2012",
+          "scjn": ""
+        },
+        {
+          "op": "delete",
+          "camara": "DOF07-05-2008.ReformadaDOF29-01-2016",
+          "scjn": ""
+        },
+        {
+          "op": "replace",
+          "camara": "o",
+          "scjn": "º"
+        },
+        {
+          "op": "replace",
+          "camara": "o",
+          "scjn": "º"
+        },
+        {
+          "op": "replace",
+          "camara": "o",
+          "scjn": "º"
+        },
+        {
+          "op": "replace",
+          "camara": "o",
+          "scjn": "º"
+        },
+        {
+          "op": "replace",
+          "camara": "o",
+          "scjn": "º"
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        }
+      ]
+    },
+    {
+      "articulo": 74,
+      "identico": false,
+      "similitud": 0.99703,
+      "diferencias": [
+        {
+          "op": "replace",
+          "camara": ";",
+          "scjn": "."
+        },
+        {
+          "op": "replace",
+          "camara": ";reformadoDOF17-03-1987)",
+          "scjn": "."
+        }
+      ]
+    },
+    {
+      "articulo": 75,
+      "identico": false,
+      "similitud": 0.99946,
+      "diferencias": [
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "-"
+        }
+      ]
+    },
+    {
+      "articulo": 76,
+      "identico": false,
+      "similitud": 0.98863,
+      "diferencias": [
+        {
+          "op": "replace",
+          "camara": ";",
+          "scjn": "."
+        },
+        {
+          "op": "delete",
+          "camara": "FracciónreubicadaporaplicacióndelareformaDOF20-08-1928",
+          "scjn": ""
+        },
+        {
+          "op": "delete",
+          "camara": "Sederoga.",
+          "scjn": ""
+        },
+        {
+          "op": "delete",
+          "camara": "15-10-2025",
+          "scjn": ""
+        },
+        {
+          "op": "delete",
+          "camara": "Sederoga",
+          "scjn": ""
+        }
+      ]
+    },
+    {
+      "articulo": 77,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 78,
+      "identico": false,
+      "similitud": 0.99462,
+      "diferencias": [
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "-"
+        },
+        {
+          "op": "delete",
+          "camara": ".Derogada",
+          "scjn": ""
+        },
+        {
+          "op": "delete",
+          "camara": "Sederoga.",
+          "scjn": ""
+        }
+      ]
+    },
+    {
+      "articulo": 79,
+      "identico": false,
+      "similitud": 0.9973,
+      "diferencias": [
+        {
+          "op": "delete",
+          "camara": ".",
+          "scjn": ""
+        },
+        {
+          "op": "delete",
+          "camara": "31-12-1994,30-07-1999CapítuloIIIDelPoderEjecutivo",
+          "scjn": ""
+        }
+      ]
+    },
+    {
+      "articulo": 80,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 81,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 82,
+      "identico": false,
+      "similitud": 0.99884,
+      "diferencias": [
+        {
+          "op": "replace",
+          "camara": ".",
+          "scjn": ";"
+        },
+        {
+          "op": "replace",
+          "camara": ".",
+          "scjn": ";"
+        }
+      ]
+    },
+    {
+      "articulo": 83,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 84,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 85,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 86,
+      "identico": false,
+      "similitud": 0.99642,
+      "diferencias": [
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "-"
+        }
+      ]
+    },
+    {
+      "articulo": 87,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 88,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 89,
+      "identico": false,
+      "similitud": 0.99742,
+      "diferencias": [
+        {
+          "op": "replace",
+          "camara": ";",
+          "scjn": "."
+        },
+        {
+          "op": "delete",
+          "camara": "Sederoga",
+          "scjn": ""
+        },
+        {
+          "op": "delete",
+          "camara": "Sederoga",
+          "scjn": ""
+        }
+      ]
+    },
+    {
+      "articulo": 90,
+      "identico": false,
+      "similitud": 0.99169,
+      "diferencias": [
+        {
+          "op": "delete",
+          "camara": "DOF02-08-2007",
+          "scjn": ""
+        }
+      ]
+    },
+    {
+      "articulo": 91,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 92,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 93,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 94,
+      "identico": false,
+      "similitud": 0.99729,
+      "diferencias": [
+        {
+          "op": "delete",
+          "camara": "28-12-1982,10-08-1987",
+          "scjn": ""
+        }
+      ]
+    },
+    {
+      "articulo": 95,
+      "identico": false,
+      "similitud": 0.99679,
+      "diferencias": [
+        {
+          "op": "delete",
+          "camara": "Sederoga",
+          "scjn": ""
+        }
+      ]
+    },
+    {
+      "articulo": 96,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 97,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 98,
+      "identico": false,
+      "similitud": 0.9955,
+      "diferencias": [
+        {
+          "op": "delete",
+          "camara": "22-08-1996,15-09-2024",
+          "scjn": ""
+        }
+      ]
+    },
+    {
+      "articulo": 99,
+      "identico": false,
+      "similitud": 0.98833,
+      "diferencias": [
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "personaldelTribunalregirásusrelacionesdetrabajoconformealasdisposicionesaplicablesalPoderJudicialdelaFederaciónyalasreglasespecialesyexcepcionesqueseñalelaley.El"
+        }
+      ]
+    },
+    {
+      "articulo": 100,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 101,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 102,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 103,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 104,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 105,
+      "identico": false,
+      "similitud": 0.99561,
+      "diferencias": [
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "delete",
+          "camara": "Sederoga",
+          "scjn": ""
+        },
+        {
+          "op": "delete",
+          "camara": "Sederoga",
+          "scjn": ""
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "delete",
+          "camara": "Sederoga",
+          "scjn": ""
+        },
+        {
+          "op": "delete",
+          "camara": "Sederoga",
+          "scjn": ""
+        }
+      ]
+    },
+    {
+      "articulo": 106,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 107,
+      "identico": false,
+      "similitud": 0.99898,
+      "diferencias": [
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "replace",
+          "camara": ";",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "replace",
+          "camara": ";",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "replace",
+          "camara": ";",
+          "scjn": "."
+        },
+        {
+          "op": "delete",
+          "camara": "Sederoga;",
+          "scjn": ""
+        },
+        {
+          "op": "delete",
+          "camara": "Sederoga.",
+          "scjn": ""
+        }
+      ]
+    },
+    {
+      "articulo": 108,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 109,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 110,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 111,
+      "identico": false,
+      "similitud": 0.99528,
+      "diferencias": [
+        {
+          "op": "delete",
+          "camara": "DOF28-12-1982",
+          "scjn": ""
+        },
+        {
+          "op": "delete",
+          "camara": "DOF28-12-1982",
+          "scjn": ""
+        }
+      ]
+    },
+    {
+      "articulo": 112,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 113,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 114,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 115,
+      "identico": false,
+      "similitud": 0.9972,
+      "diferencias": [
+        {
+          "op": "delete",
+          "camara": "DOF03-02-1983",
+          "scjn": ""
+        },
+        {
+          "op": "replace",
+          "camara": ";",
+          "scjn": "."
+        },
+        {
+          "op": "replace",
+          "camara": ";",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "replace",
+          "camara": ";",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "replace",
+          "camara": ";",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "replace",
+          "camara": ";",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "replace",
+          "camara": ";",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "replace",
+          "camara": ";",
+          "scjn": "."
+        }
+      ]
+    },
+    {
+      "articulo": 116,
+      "identico": false,
+      "similitud": 0.99992,
+      "diferencias": [
+        {
+          "op": "replace",
+          "camara": ";y",
+          "scjn": "."
+        }
+      ]
+    },
+    {
+      "articulo": 117,
+      "identico": false,
+      "similitud": 0.99586,
+      "diferencias": [
+        {
+          "op": "delete",
+          "camara": ".Derogada",
+          "scjn": ""
+        },
+        {
+          "op": "delete",
+          "camara": "DOF05-02-1917",
+          "scjn": ""
+        }
+      ]
+    },
+    {
+      "articulo": 118,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 119,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 120,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 121,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 122,
+      "identico": false,
+      "similitud": 0.99673,
+      "diferencias": [
+        {
+          "op": "delete",
+          "camara": "24-08-2009,27-04-2010,09-08-2012,27-12-2013,07-02-2014,10-02-2014,27-05-2015,29-01-2016TítuloSextoDelTrabajoydelaPrevisiónSocial",
+          "scjn": ""
+        }
+      ]
+    },
+    {
+      "articulo": 123,
+      "identico": false,
+      "similitud": 0.99663,
+      "diferencias": [
+        {
+          "op": "delete",
+          "camara": "cambiosDOF01-04-2025",
+          "scjn": ""
+        },
+        {
+          "op": "replace",
+          "camara": ";",
+          "scjn": "."
+        },
+        {
+          "op": "replace",
+          "camara": ";",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "replace",
+          "camara": ".",
+          "scjn": ";"
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "delete",
+          "camara": "DOF09-01-1978",
+          "scjn": ""
+        },
+        {
+          "op": "replace",
+          "camara": ";",
+          "scjn": "."
+        },
+        {
+          "op": "delete",
+          "camara": "DOF21-11-1962",
+          "scjn": ""
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "("
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "("
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "("
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "."
+        },
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "("
+        }
+      ]
+    },
+    {
+      "articulo": 124,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 125,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 126,
+      "identico": false,
+      "similitud": 0.99507,
+      "diferencias": [
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "-"
+        }
+      ]
+    },
+    {
+      "articulo": 127,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 128,
+      "identico": false,
+      "similitud": 0.99672,
+      "diferencias": [
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "-"
+        }
+      ]
+    },
+    {
+      "articulo": 129,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 130,
+      "identico": false,
+      "similitud": 0.99918,
+      "diferencias": [
+        {
+          "op": "replace",
+          "camara": ".",
+          "scjn": ";"
+        },
+        {
+          "op": "replace",
+          "camara": ".",
+          "scjn": ";"
+        }
+      ]
+    },
+    {
+      "articulo": 131,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 132,
+      "identico": false,
+      "similitud": 0.99872,
+      "diferencias": [
+        {
+          "op": "insert",
+          "camara": "",
+          "scjn": "-"
+        }
+      ]
+    },
+    {
+      "articulo": 133,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 134,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    },
+    {
+      "articulo": 135,
+      "identico": false,
+      "similitud": 0.97689,
+      "diferencias": [
+        {
+          "op": "delete",
+          "camara": "ReformadoDOF29-01-2016",
+          "scjn": ""
+        }
+      ]
+    },
+    {
+      "articulo": 136,
+      "identico": true,
+      "similitud": 1.0,
+      "diferencias": []
+    }
+  ]
+}

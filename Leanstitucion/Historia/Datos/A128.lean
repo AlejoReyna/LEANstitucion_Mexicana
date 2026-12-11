@@ -1,0 +1,22 @@
+-- GENERADO por scripts/generar_lean_historia.py desde la compilación de la SCJN. No editar.
+import Leanstitucion.Historia.Mutacion
+
+set_option maxRecDepth 100000
+
+namespace Leanstitucion.Historia.Datos
+open Leanstitucion.Historia
+
+/-- Historia del art. 128: 0 reformas, 0 ediciones. -/
+def a128 : Historia := ⟨"128",
+  ⟨0x2e6e656e616d6520616c6c652065642065757120736579656c2073616c2079206eb3c3696375746974736e6f4320616c20726164726175672065642061747365746f727020616c20a1c372617473657270202c6f677261636e65207573206564206eb3c3697365736f702072616d6f74206564207365746e61202c616e75676c61206eb3c369637065637865206e6973202c6f63696c62bac370206f6972616e6f69636e7566206f646f54202d202e383231202e747241, 183⟩,
+  [],
+  ⟨0x2e6e656e616d6520616c6c652065642065757120736579656c2073616c2079206eb3c3696375746974736e6f4320616c20726164726175672065642061747365746f727020616c20a1c372617473657270202c6f677261636e65207573206564206eb3c3697365736f702072616d6f74206564207365746e61202c616e75676c61206eb3c369637065637865206e6973202c6f63696c62bac370206f6972616e6f69636e7566206f646f54202d202e383231202e747241, 183⟩⟩
+
+/-- Repetir las reformas desde 1917 pasa por cada versión de la SCJN y llega, byte por byte, al texto vigente. -/
+theorem a128_ok : a128.ok = true := by decide +kernel
+
+/-- Clasificación de mutantes de este artículo: 0 mutantes, 0 rechazados,
+0 sobrevivientes equivalentes y 0 no equivalentes. -/
+theorem a128_clasificacion : a128.clasificacion = ⟨0, 0, 0, 0, 0⟩ := by decide +kernel
+
+end Leanstitucion.Historia.Datos

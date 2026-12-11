@@ -1,0 +1,32 @@
+-- GENERADO por scripts/generar_lean_historia.py desde la compilación de la SCJN. No editar.
+import Leanstitucion.Historia.Mutacion
+
+set_option maxRecDepth 100000
+
+namespace Leanstitucion.Historia.Datos
+open Leanstitucion.Historia
+
+/-- DOF 15-12-1986: 3 ediciones. -/
+def t18_r01 : Reforma := ⟨19861215, [
+    ⟨30, 9, ⟨0x7365726f64616e6573, 9⟩⟩,
+    ⟨101, 7, ⟨0x6eb3c3696e55, 6⟩⟩,
+    ⟨180, 5, ⟨0x2e31393931206564206572627574636f206564203133206c612038383931206564206572626d656974706573206564202e6f31206c65642073656e6f69636e7566206e65206ea1c37261727564202c726167756c206f646e75676573206e6520736f646172626d6f6e20736f6c206ea1c372657320657571202c61727574616c736967654c2056494c20616c2061726170206e616a696c652065732065757120736f6c2079202c34393931, 171⟩⟩], 351, 0x558760063bffb83b12e8aecf04b9a2c7⟩
+
+/-- DOF 06-04-1990: 1 ediciones. -/
+def t18_r02 : Reforma := ⟨19900406, [
+    ⟨9, 342, ⟨0x2d2e4f564154434f4d49434544, 13⟩⟩], 22, 0x434f4d49434544204f4caf9fe800d4e9⟩
+
+/-- Historia del transitorio 18 de 1917: 2 reformas, 4 ediciones. -/
+def t18 : Historia := ⟨"T18",
+  ⟨0x2e34393931206564206572627574636f206564203133206c612038383931206564206572626d656974706573206564202e6f31206c65642073656e6f69636e7566206e65206ea1c37261727564202c6eb3c3696e5520616c206564206f736572676e6f43206c6564207361727574616c736967654c20564c20792056494c2073616c2061206e616a696c6520657320657571207365726f64616e655320736f4c202d2e204f564154434f204f4d49434544204f4c554349545241, 186⟩,
+  [t18_r01, t18_r02],
+  ⟨0x2d2e4f564154434f4d49434544204f4c554349545241, 22⟩⟩
+
+/-- Repetir las reformas desde 1917 pasa por cada versión de la SCJN y llega, byte por byte, al texto vigente. -/
+theorem t18_ok : t18.ok = true := by decide +kernel
+
+/-- Clasificación de mutantes de este artículo: 10 mutantes, 9 rechazados,
+1 sobrevivientes equivalentes y 0 no equivalentes. -/
+theorem t18_clasificacion : t18.clasificacion = ⟨10, 9, 1, 0, 1⟩ := by decide +kernel
+
+end Leanstitucion.Historia.Datos

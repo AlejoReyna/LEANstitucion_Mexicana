@@ -1,5 +1,8 @@
 /.lake/
 /data/raw/
+# Intermedio de 7 MB: se regenera con descargar_scjn.py + historia_scjn.py.
+# Los textos quedan en Leanstitucion/Historia/Datos/ (verificados por el kernel).
+/data/processed/historia.json
 __pycache__/
 *.pyc
 .venv/

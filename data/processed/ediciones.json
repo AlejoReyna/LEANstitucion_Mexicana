@@ -1,0 +1,2029 @@
+{
+  "articulos": 155,
+  "reformas": 881,
+  "ediciones": 16383,
+  "mutantes": {
+    "total": 4405,
+    "rechazados": 4038,
+    "supervivientesEquivalentes": 367,
+    "supervivientesNoEquivalentes": 0,
+    "equivalentes": 367
+  },
+  "por_articulo": {
+    "1": {
+      "reformas": 3,
+      "ediciones": 18,
+      "bytes_original": 230,
+      "bytes_vigente": 1585,
+      "mutantes": {
+        "total": 15,
+        "rechazados": 15,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "2": {
+      "reformas": 6,
+      "ediciones": 341,
+      "bytes_original": 212,
+      "bytes_vigente": 18315,
+      "mutantes": {
+        "total": 30,
+        "rechazados": 28,
+        "supervivientesEquivalentes": 2,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 2
+      }
+    },
+    "3": {
+      "reformas": 14,
+      "ediciones": 385,
+      "bytes_original": 536,
+      "bytes_vigente": 10933,
+      "mutantes": {
+        "total": 70,
+        "rechazados": 64,
+        "supervivientesEquivalentes": 6,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 6
+      }
+    },
+    "4": {
+      "reformas": 24,
+      "ediciones": 149,
+      "bytes_original": 668,
+      "bytes_vigente": 7502,
+      "mutantes": {
+        "total": 120,
+        "rechazados": 116,
+        "supervivientesEquivalentes": 4,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 4
+      }
+    },
+    "5": {
+      "reformas": 6,
+      "ediciones": 38,
+      "bytes_original": 1651,
+      "bytes_vigente": 2625,
+      "mutantes": {
+        "total": 30,
+        "rechazados": 26,
+        "supervivientesEquivalentes": 4,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 4
+      }
+    },
+    "6": {
+      "reformas": 7,
+      "ediciones": 99,
+      "bytes_original": 226,
+      "bytes_vigente": 8446,
+      "mutantes": {
+        "total": 35,
+        "rechazados": 33,
+        "supervivientesEquivalentes": 2,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 2
+      }
+    },
+    "7": {
+      "reformas": 1,
+      "ediciones": 23,
+      "bytes_original": 750,
+      "bytes_vigente": 864,
+      "mutantes": {
+        "total": 5,
+        "rechazados": 5,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "8": {
+      "reformas": 0,
+      "ediciones": 0,
+      "bytes_original": 447,
+      "bytes_vigente": 447,
+      "mutantes": {
+        "total": 0,
+        "rechazados": 0,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "9": {
+      "reformas": 0,
+      "ediciones": 0,
+      "bytes_original": 609,
+      "bytes_vigente": 609,
+      "mutantes": {
+        "total": 0,
+        "rechazados": 0,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "10": {
+      "reformas": 2,
+      "ediciones": 27,
+      "bytes_original": 394,
+      "bytes_vigente": 434,
+      "mutantes": {
+        "total": 10,
+        "rechazados": 10,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "11": {
+      "reformas": 2,
+      "ediciones": 18,
+      "bytes_original": 599,
+      "bytes_vigente": 841,
+      "mutantes": {
+        "total": 10,
+        "rechazados": 10,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "12": {
+      "reformas": 0,
+      "ediciones": 0,
+      "bytes_original": 189,
+      "bytes_vigente": 189,
+      "mutantes": {
+        "total": 0,
+        "rechazados": 0,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "13": {
+      "reformas": 1,
+      "ediciones": 3,
+      "bytes_original": 611,
+      "bytes_vigente": 660,
+      "mutantes": {
+        "total": 5,
+        "rechazados": 5,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "14": {
+      "reformas": 1,
+      "ediciones": 3,
+      "bytes_original": 794,
+      "bytes_vigente": 782,
+      "mutantes": {
+        "total": 5,
+        "rechazados": 4,
+        "supervivientesEquivalentes": 1,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 1
+      }
+    },
+    "15": {
+      "reformas": 1,
+      "ediciones": 7,
+      "bytes_original": 383,
+      "bytes_vigente": 421,
+      "mutantes": {
+        "total": 5,
+        "rechazados": 5,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "16": {
+      "reformas": 10,
+      "ediciones": 131,
+      "bytes_original": 1961,
+      "bytes_vigente": 6874,
+      "mutantes": {
+        "total": 50,
+        "rechazados": 47,
+        "supervivientesEquivalentes": 3,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 3
+      }
+    },
+    "17": {
+      "reformas": 6,
+      "ediciones": 24,
+      "bytes_original": 373,
+      "bytes_vigente": 2680,
+      "mutantes": {
+        "total": 30,
+        "rechazados": 29,
+        "supervivientesEquivalentes": 1,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 1
+      }
+    },
+    "18": {
+      "reformas": 8,
+      "ediciones": 133,
+      "bytes_original": 417,
+      "bytes_vigente": 4333,
+      "mutantes": {
+        "total": 40,
+        "rechazados": 37,
+        "supervivientesEquivalentes": 3,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 3
+      }
+    },
+    "19": {
+      "reformas": 7,
+      "ediciones": 117,
+      "bytes_original": 1180,
+      "bytes_vigente": 4856,
+      "mutantes": {
+        "total": 35,
+        "rechazados": 33,
+        "supervivientesEquivalentes": 2,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 2
+      }
+    },
+    "20": {
+      "reformas": 9,
+      "ediciones": 369,
+      "bytes_original": 3283,
+      "bytes_vigente": 9315,
+      "mutantes": {
+        "total": 45,
+        "rechazados": 42,
+        "supervivientesEquivalentes": 3,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 3
+      }
+    },
+    "21": {
+      "reformas": 10,
+      "ediciones": 154,
+      "bytes_original": 736,
+      "bytes_vigente": 7113,
+      "mutantes": {
+        "total": 50,
+        "rechazados": 47,
+        "supervivientesEquivalentes": 3,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 3
+      }
+    },
+    "22": {
+      "reformas": 7,
+      "ediciones": 108,
+      "bytes_original": 844,
+      "bytes_vigente": 2304,
+      "mutantes": {
+        "total": 35,
+        "rechazados": 33,
+        "supervivientesEquivalentes": 2,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 2
+      }
+    },
+    "23": {
+      "reformas": 0,
+      "ediciones": 0,
+      "bytes_original": 241,
+      "bytes_vigente": 241,
+      "mutantes": {
+        "total": 0,
+        "rechazados": 0,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "24": {
+      "reformas": 2,
+      "ediciones": 30,
+      "bytes_original": 428,
+      "bytes_vigente": 789,
+      "mutantes": {
+        "total": 10,
+        "rechazados": 9,
+        "supervivientesEquivalentes": 1,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 1
+      }
+    },
+    "25": {
+      "reformas": 8,
+      "ediciones": 70,
+      "bytes_original": 146,
+      "bytes_vigente": 4348,
+      "mutantes": {
+        "total": 40,
+        "rechazados": 39,
+        "supervivientesEquivalentes": 1,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 1
+      }
+    },
+    "26": {
+      "reformas": 7,
+      "ediciones": 65,
+      "bytes_original": 323,
+      "bytes_vigente": 4469,
+      "mutantes": {
+        "total": 35,
+        "rechazados": 33,
+        "supervivientesEquivalentes": 2,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 2
+      }
+    },
+    "27": {
+      "reformas": 26,
+      "ediciones": 950,
+      "bytes_original": 14052,
+      "bytes_vigente": 23550,
+      "mutantes": {
+        "total": 130,
+        "rechazados": 115,
+        "supervivientesEquivalentes": 15,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 15
+      }
+    },
+    "28": {
+      "reformas": 15,
+      "ediciones": 319,
+      "bytes_original": 2324,
+      "bytes_vigente": 14199,
+      "mutantes": {
+        "total": 75,
+        "rechazados": 72,
+        "supervivientesEquivalentes": 3,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 3
+      }
+    },
+    "29": {
+      "reformas": 4,
+      "ediciones": 42,
+      "bytes_original": 929,
+      "bytes_vigente": 2632,
+      "mutantes": {
+        "total": 20,
+        "rechazados": 18,
+        "supervivientesEquivalentes": 2,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 2
+      }
+    },
+    "30": {
+      "reformas": 5,
+      "ediciones": 68,
+      "bytes_original": 1256,
+      "bytes_vigente": 948,
+      "mutantes": {
+        "total": 25,
+        "rechazados": 23,
+        "supervivientesEquivalentes": 2,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 2
+      }
+    },
+    "31": {
+      "reformas": 7,
+      "ediciones": 39,
+      "bytes_original": 984,
+      "bytes_vigente": 1064,
+      "mutantes": {
+        "total": 35,
+        "rechazados": 33,
+        "supervivientesEquivalentes": 2,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 2
+      }
+    },
+    "32": {
+      "reformas": 4,
+      "ediciones": 93,
+      "bytes_original": 713,
+      "bytes_vigente": 1517,
+      "mutantes": {
+        "total": 20,
+        "rechazados": 18,
+        "supervivientesEquivalentes": 2,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 2
+      }
+    },
+    "33": {
+      "reformas": 1,
+      "ediciones": 26,
+      "bytes_original": 501,
+      "bytes_vigente": 525,
+      "mutantes": {
+        "total": 5,
+        "rechazados": 5,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "34": {
+      "reformas": 2,
+      "ediciones": 7,
+      "bytes_original": 253,
+      "bytes_vigente": 215,
+      "mutantes": {
+        "total": 10,
+        "rechazados": 9,
+        "supervivientesEquivalentes": 1,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 1
+      }
+    },
+    "35": {
+      "reformas": 8,
+      "ediciones": 87,
+      "bytes_original": 528,
+      "bytes_vigente": 9048,
+      "mutantes": {
+        "total": 40,
+        "rechazados": 35,
+        "supervivientesEquivalentes": 5,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 5
+      }
+    },
+    "36": {
+      "reformas": 6,
+      "ediciones": 22,
+      "bytes_original": 679,
+      "bytes_vigente": 1080,
+      "mutantes": {
+        "total": 30,
+        "rechazados": 26,
+        "supervivientesEquivalentes": 4,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 4
+      }
+    },
+    "37": {
+      "reformas": 4,
+      "ediciones": 83,
+      "bytes_original": 532,
+      "bytes_vigente": 1440,
+      "mutantes": {
+        "total": 20,
+        "rechazados": 17,
+        "supervivientesEquivalentes": 3,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 3
+      }
+    },
+    "38": {
+      "reformas": 1,
+      "ediciones": 4,
+      "bytes_original": 922,
+      "bytes_vigente": 1579,
+      "mutantes": {
+        "total": 5,
+        "rechazados": 4,
+        "supervivientesEquivalentes": 1,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 1
+      }
+    },
+    "39": {
+      "reformas": 0,
+      "ediciones": 0,
+      "bytes_original": 261,
+      "bytes_vigente": 261,
+      "mutantes": {
+        "total": 0,
+        "rechazados": 0,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "40": {
+      "reformas": 3,
+      "ediciones": 6,
+      "bytes_original": 290,
+      "bytes_vigente": 854,
+      "mutantes": {
+        "total": 15,
+        "rechazados": 15,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "41": {
+      "reformas": 16,
+      "ediciones": 751,
+      "bytes_original": 392,
+      "bytes_vigente": 28083,
+      "mutantes": {
+        "total": 80,
+        "rechazados": 77,
+        "supervivientesEquivalentes": 3,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 3
+      }
+    },
+    "42": {
+      "reformas": 2,
+      "ediciones": 14,
+      "bytes_original": 261,
+      "bytes_vigente": 624,
+      "mutantes": {
+        "total": 10,
+        "rechazados": 10,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "43": {
+      "reformas": 9,
+      "ediciones": 32,
+      "bytes_original": 443,
+      "bytes_vigente": 490,
+      "mutantes": {
+        "total": 45,
+        "rechazados": 45,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "44": {
+      "reformas": 2,
+      "ediciones": 21,
+      "bytes_original": 259,
+      "bytes_vigente": 330,
+      "mutantes": {
+        "total": 10,
+        "rechazados": 9,
+        "supervivientesEquivalentes": 1,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 1
+      }
+    },
+    "45": {
+      "reformas": 6,
+      "ediciones": 13,
+      "bytes_original": 165,
+      "bytes_vigente": 151,
+      "mutantes": {
+        "total": 30,
+        "rechazados": 27,
+        "supervivientesEquivalentes": 3,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 3
+      }
+    },
+    "46": {
+      "reformas": 3,
+      "ediciones": 37,
+      "bytes_original": 153,
+      "bytes_vigente": 626,
+      "mutantes": {
+        "total": 15,
+        "rechazados": 13,
+        "supervivientesEquivalentes": 2,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 2
+      }
+    },
+    "47": {
+      "reformas": 0,
+      "ediciones": 0,
+      "bytes_original": 134,
+      "bytes_vigente": 134,
+      "mutantes": {
+        "total": 0,
+        "rechazados": 0,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "48": {
+      "reformas": 1,
+      "ediciones": 6,
+      "bytes_original": 229,
+      "bytes_vigente": 466,
+      "mutantes": {
+        "total": 5,
+        "rechazados": 5,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "49": {
+      "reformas": 2,
+      "ediciones": 12,
+      "bytes_original": 359,
+      "bytes_vigente": 496,
+      "mutantes": {
+        "total": 10,
+        "rechazados": 10,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "50": {
+      "reformas": 0,
+      "ediciones": 0,
+      "bytes_original": 170,
+      "bytes_vigente": 170,
+      "mutantes": {
+        "total": 0,
+        "rechazados": 0,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "51": {
+      "reformas": 2,
+      "ediciones": 6,
+      "bytes_original": 150,
+      "bytes_vigente": 177,
+      "mutantes": {
+        "total": 10,
+        "rechazados": 9,
+        "supervivientesEquivalentes": 1,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 1
+      }
+    },
+    "52": {
+      "reformas": 9,
+      "ediciones": 76,
+      "bytes_original": 348,
+      "bytes_vigente": 402,
+      "mutantes": {
+        "total": 45,
+        "rechazados": 40,
+        "supervivientesEquivalentes": 5,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 5
+      }
+    },
+    "53": {
+      "reformas": 4,
+      "ediciones": 18,
+      "bytes_original": 65,
+      "bytes_vigente": 908,
+      "mutantes": {
+        "total": 20,
+        "rechazados": 19,
+        "supervivientesEquivalentes": 1,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 1
+      }
+    },
+    "54": {
+      "reformas": 8,
+      "ediciones": 247,
+      "bytes_original": 99,
+      "bytes_vigente": 2305,
+      "mutantes": {
+        "total": 40,
+        "rechazados": 38,
+        "supervivientesEquivalentes": 2,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 2
+      }
+    },
+    "55": {
+      "reformas": 11,
+      "ediciones": 105,
+      "bytes_original": 1145,
+      "bytes_vigente": 3022,
+      "mutantes": {
+        "total": 55,
+        "rechazados": 50,
+        "supervivientesEquivalentes": 5,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 5
+      }
+    },
+    "56": {
+      "reformas": 6,
+      "ediciones": 39,
+      "bytes_original": 249,
+      "bytes_vigente": 1061,
+      "mutantes": {
+        "total": 30,
+        "rechazados": 29,
+        "supervivientesEquivalentes": 1,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 1
+      }
+    },
+    "57": {
+      "reformas": 0,
+      "ediciones": 0,
+      "bytes_original": 63,
+      "bytes_vigente": 63,
+      "mutantes": {
+        "total": 0,
+        "rechazados": 0,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "58": {
+      "reformas": 3,
+      "ediciones": 26,
+      "bytes_original": 121,
+      "bytes_vigente": 167,
+      "mutantes": {
+        "total": 15,
+        "rechazados": 13,
+        "supervivientesEquivalentes": 2,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 2
+      }
+    },
+    "59": {
+      "reformas": 3,
+      "ediciones": 49,
+      "bytes_original": 180,
+      "bytes_vigente": 463,
+      "mutantes": {
+        "total": 15,
+        "rechazados": 14,
+        "supervivientesEquivalentes": 1,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 1
+      }
+    },
+    "60": {
+      "reformas": 6,
+      "ediciones": 213,
+      "bytes_original": 160,
+      "bytes_vigente": 1499,
+      "mutantes": {
+        "total": 30,
+        "rechazados": 29,
+        "supervivientesEquivalentes": 1,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 1
+      }
+    },
+    "61": {
+      "reformas": 1,
+      "ediciones": 1,
+      "bytes_original": 163,
+      "bytes_vigente": 333,
+      "mutantes": {
+        "total": 5,
+        "rechazados": 5,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "62": {
+      "reformas": 1,
+      "ediciones": 3,
+      "bytes_original": 554,
+      "bytes_vigente": 567,
+      "mutantes": {
+        "total": 5,
+        "rechazados": 5,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "63": {
+      "reformas": 3,
+      "ediciones": 17,
+      "bytes_original": 1263,
+      "bytes_vigente": 3063,
+      "mutantes": {
+        "total": 15,
+        "rechazados": 14,
+        "supervivientesEquivalentes": 1,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 1
+      }
+    },
+    "64": {
+      "reformas": 0,
+      "ediciones": 0,
+      "bytes_original": 200,
+      "bytes_vigente": 200,
+      "mutantes": {
+        "total": 0,
+        "rechazados": 0,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "65": {
+      "reformas": 6,
+      "ediciones": 39,
+      "bytes_original": 1090,
+      "bytes_vigente": 580,
+      "mutantes": {
+        "total": 30,
+        "rechazados": 29,
+        "supervivientesEquivalentes": 1,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 1
+      }
+    },
+    "66": {
+      "reformas": 2,
+      "ediciones": 37,
+      "bytes_original": 382,
+      "bytes_vigente": 663,
+      "mutantes": {
+        "total": 10,
+        "rechazados": 10,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "67": {
+      "reformas": 1,
+      "ediciones": 13,
+      "bytes_original": 423,
+      "bytes_vigente": 372,
+      "mutantes": {
+        "total": 5,
+        "rechazados": 5,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "68": {
+      "reformas": 0,
+      "ediciones": 0,
+      "bytes_original": 499,
+      "bytes_vigente": 499,
+      "mutantes": {
+        "total": 0,
+        "rechazados": 0,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "69": {
+      "reformas": 4,
+      "ediciones": 32,
+      "bytes_original": 455,
+      "bytes_vigente": 1185,
+      "mutantes": {
+        "total": 20,
+        "rechazados": 18,
+        "supervivientesEquivalentes": 2,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 2
+      }
+    },
+    "70": {
+      "reformas": 1,
+      "ediciones": 1,
+      "bytes_original": 334,
+      "bytes_vigente": 760,
+      "mutantes": {
+        "total": 5,
+        "rechazados": 5,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "71": {
+      "reformas": 3,
+      "ediciones": 30,
+      "bytes_original": 493,
+      "bytes_vigente": 1394,
+      "mutantes": {
+        "total": 15,
+        "rechazados": 13,
+        "supervivientesEquivalentes": 2,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 2
+      }
+    },
+    "72": {
+      "reformas": 2,
+      "ediciones": 30,
+      "bytes_original": 4626,
+      "bytes_vigente": 5054,
+      "mutantes": {
+        "total": 10,
+        "rechazados": 9,
+        "supervivientesEquivalentes": 1,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 1
+      }
+    },
+    "73": {
+      "reformas": 93,
+      "ediciones": 1619,
+      "bytes_original": 9617,
+      "bytes_vigente": 24970,
+      "mutantes": {
+        "total": 465,
+        "rechazados": 409,
+        "supervivientesEquivalentes": 56,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 56
+      }
+    },
+    "74": {
+      "reformas": 18,
+      "ediciones": 223,
+      "bytes_original": 971,
+      "bytes_vigente": 5575,
+      "mutantes": {
+        "total": 90,
+        "rechazados": 78,
+        "supervivientesEquivalentes": 12,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 12
+      }
+    },
+    "75": {
+      "reformas": 1,
+      "ediciones": 1,
+      "bytes_original": 384,
+      "bytes_vigente": 1118,
+      "mutantes": {
+        "total": 5,
+        "rechazados": 5,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "76": {
+      "reformas": 20,
+      "ediciones": 208,
+      "bytes_original": 2262,
+      "bytes_vigente": 4359,
+      "mutantes": {
+        "total": 100,
+        "rechazados": 91,
+        "supervivientesEquivalentes": 9,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 9
+      }
+    },
+    "77": {
+      "reformas": 2,
+      "ediciones": 27,
+      "bytes_original": 467,
+      "bytes_vigente": 845,
+      "mutantes": {
+        "total": 10,
+        "rechazados": 9,
+        "supervivientesEquivalentes": 1,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 1
+      }
+    },
+    "78": {
+      "reformas": 11,
+      "ediciones": 68,
+      "bytes_original": 248,
+      "bytes_vigente": 2126,
+      "mutantes": {
+        "total": 55,
+        "rechazados": 52,
+        "supervivientesEquivalentes": 3,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 3
+      }
+    },
+    "79": {
+      "reformas": 15,
+      "ediciones": 378,
+      "bytes_original": 1133,
+      "bytes_vigente": 11172,
+      "mutantes": {
+        "total": 75,
+        "rechazados": 71,
+        "supervivientesEquivalentes": 4,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 4
+      }
+    },
+    "80": {
+      "reformas": 0,
+      "ediciones": 0,
+      "bytes_original": 162,
+      "bytes_vigente": 162,
+      "mutantes": {
+        "total": 0,
+        "rechazados": 0,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "81": {
+      "reformas": 1,
+      "ediciones": 2,
+      "bytes_original": 101,
+      "bytes_vigente": 228,
+      "mutantes": {
+        "total": 5,
+        "rechazados": 4,
+        "supervivientesEquivalentes": 1,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 1
+      }
+    },
+    "82": {
+      "reformas": 11,
+      "ediciones": 79,
+      "bytes_original": 707,
+      "bytes_vigente": 2124,
+      "mutantes": {
+        "total": 55,
+        "rechazados": 49,
+        "supervivientesEquivalentes": 6,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 6
+      }
+    },
+    "83": {
+      "reformas": 5,
+      "ediciones": 46,
+      "bytes_original": 462,
+      "bytes_vigente": 381,
+      "mutantes": {
+        "total": 25,
+        "rechazados": 24,
+        "supervivientesEquivalentes": 1,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 1
+      }
+    },
+    "84": {
+      "reformas": 5,
+      "ediciones": 97,
+      "bytes_original": 1769,
+      "bytes_vigente": 2945,
+      "mutantes": {
+        "total": 25,
+        "rechazados": 23,
+        "supervivientesEquivalentes": 2,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 2
+      }
+    },
+    "85": {
+      "reformas": 4,
+      "ediciones": 61,
+      "bytes_original": 997,
+      "bytes_vigente": 849,
+      "mutantes": {
+        "total": 20,
+        "rechazados": 18,
+        "supervivientesEquivalentes": 2,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 2
+      }
+    },
+    "86": {
+      "reformas": 0,
+      "ediciones": 0,
+      "bytes_original": 170,
+      "bytes_vigente": 170,
+      "mutantes": {
+        "total": 0,
+        "rechazados": 0,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "87": {
+      "reformas": 1,
+      "ediciones": 1,
+      "bytes_original": 522,
+      "bytes_vigente": 1005,
+      "mutantes": {
+        "total": 5,
+        "rechazados": 5,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "88": {
+      "reformas": 2,
+      "ediciones": 9,
+      "bytes_original": 124,
+      "bytes_vigente": 396,
+      "mutantes": {
+        "total": 10,
+        "rechazados": 10,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "89": {
+      "reformas": 22,
+      "ediciones": 172,
+      "bytes_original": 2692,
+      "bytes_vigente": 4233,
+      "mutantes": {
+        "total": 110,
+        "rechazados": 94,
+        "supervivientesEquivalentes": 16,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 16
+      }
+    },
+    "90": {
+      "reformas": 3,
+      "ediciones": 14,
+      "bytes_original": 239,
+      "bytes_vigente": 945,
+      "mutantes": {
+        "total": 15,
+        "rechazados": 15,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "91": {
+      "reformas": 1,
+      "ediciones": 4,
+      "bytes_original": 162,
+      "bytes_vigente": 163,
+      "mutantes": {
+        "total": 5,
+        "rechazados": 4,
+        "supervivientesEquivalentes": 1,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 1
+      }
+    },
+    "92": {
+      "reformas": 2,
+      "ediciones": 17,
+      "bytes_original": 464,
+      "bytes_vigente": 201,
+      "mutantes": {
+        "total": 10,
+        "rechazados": 8,
+        "supervivientesEquivalentes": 2,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 2
+      }
+    },
+    "93": {
+      "reformas": 6,
+      "ediciones": 44,
+      "bytes_original": 337,
+      "bytes_vigente": 1323,
+      "mutantes": {
+        "total": 30,
+        "rechazados": 27,
+        "supervivientesEquivalentes": 3,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 3
+      }
+    },
+    "94": {
+      "reformas": 17,
+      "ediciones": 315,
+      "bytes_original": 1353,
+      "bytes_vigente": 4664,
+      "mutantes": {
+        "total": 85,
+        "rechazados": 80,
+        "supervivientesEquivalentes": 5,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 5
+      }
+    },
+    "95": {
+      "reformas": 6,
+      "ediciones": 63,
+      "bytes_original": 865,
+      "bytes_vigente": 1529,
+      "mutantes": {
+        "total": 30,
+        "rechazados": 27,
+        "supervivientesEquivalentes": 3,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 3
+      }
+    },
+    "96": {
+      "reformas": 4,
+      "ediciones": 208,
+      "bytes_original": 613,
+      "bytes_vigente": 10344,
+      "mutantes": {
+        "total": 20,
+        "rechazados": 20,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "97": {
+      "reformas": 12,
+      "ediciones": 302,
+      "bytes_original": 2935,
+      "bytes_vigente": 3851,
+      "mutantes": {
+        "total": 60,
+        "rechazados": 53,
+        "supervivientesEquivalentes": 7,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 7
+      }
+    },
+    "98": {
+      "reformas": 8,
+      "ediciones": 170,
+      "bytes_original": 933,
+      "bytes_vigente": 2821,
+      "mutantes": {
+        "total": 40,
+        "rechazados": 39,
+        "supervivientesEquivalentes": 1,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 1
+      }
+    },
+    "99": {
+      "reformas": 9,
+      "ediciones": 261,
+      "bytes_original": 280,
+      "bytes_vigente": 8409,
+      "mutantes": {
+        "total": 45,
+        "rechazados": 42,
+        "supervivientesEquivalentes": 3,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 3
+      }
+    },
+    "100": {
+      "reformas": 8,
+      "ediciones": 257,
+      "bytes_original": 257,
+      "bytes_vigente": 10417,
+      "mutantes": {
+        "total": 40,
+        "rechazados": 39,
+        "supervivientesEquivalentes": 1,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 1
+      }
+    },
+    "101": {
+      "reformas": 5,
+      "ediciones": 61,
+      "bytes_original": 431,
+      "bytes_vigente": 2167,
+      "mutantes": {
+        "total": 25,
+        "rechazados": 23,
+        "supervivientesEquivalentes": 2,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 2
+      }
+    },
+    "102": {
+      "reformas": 9,
+      "ediciones": 200,
+      "bytes_original": 1596,
+      "bytes_vigente": 8547,
+      "mutantes": {
+        "total": 45,
+        "rechazados": 41,
+        "supervivientesEquivalentes": 4,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 4
+      }
+    },
+    "103": {
+      "reformas": 3,
+      "ediciones": 28,
+      "bytes_original": 370,
+      "bytes_vigente": 645,
+      "mutantes": {
+        "total": 15,
+        "rechazados": 13,
+        "supervivientesEquivalentes": 2,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 2
+      }
+    },
+    "104": {
+      "reformas": 10,
+      "ediciones": 150,
+      "bytes_original": 1320,
+      "bytes_vigente": 1661,
+      "mutantes": {
+        "total": 50,
+        "rechazados": 45,
+        "supervivientesEquivalentes": 5,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 5
+      }
+    },
+    "105": {
+      "reformas": 16,
+      "ediciones": 218,
+      "bytes_original": 344,
+      "bytes_vigente": 6208,
+      "mutantes": {
+        "total": 80,
+        "rechazados": 72,
+        "supervivientesEquivalentes": 8,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 8
+      }
+    },
+    "106": {
+      "reformas": 3,
+      "ediciones": 20,
+      "bytes_original": 219,
+      "bytes_vigente": 302,
+      "mutantes": {
+        "total": 15,
+        "rechazados": 14,
+        "supervivientesEquivalentes": 1,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 1
+      }
+    },
+    "107": {
+      "reformas": 21,
+      "ediciones": 1109,
+      "bytes_original": 7165,
+      "bytes_vigente": 18331,
+      "mutantes": {
+        "total": 105,
+        "rechazados": 91,
+        "supervivientesEquivalentes": 14,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 14
+      }
+    },
+    "108": {
+      "reformas": 11,
+      "ediciones": 88,
+      "bytes_original": 671,
+      "bytes_vigente": 2183,
+      "mutantes": {
+        "total": 55,
+        "rechazados": 53,
+        "supervivientesEquivalentes": 2,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 2
+      }
+    },
+    "109": {
+      "reformas": 2,
+      "ediciones": 55,
+      "bytes_original": 829,
+      "bytes_vigente": 6970,
+      "mutantes": {
+        "total": 10,
+        "rechazados": 10,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "110": {
+      "reformas": 9,
+      "ediciones": 186,
+      "bytes_original": 600,
+      "bytes_vigente": 2798,
+      "mutantes": {
+        "total": 45,
+        "rechazados": 42,
+        "supervivientesEquivalentes": 3,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 3
+      }
+    },
+    "111": {
+      "reformas": 13,
+      "ediciones": 234,
+      "bytes_original": 1679,
+      "bytes_vigente": 3328,
+      "mutantes": {
+        "total": 65,
+        "rechazados": 63,
+        "supervivientesEquivalentes": 2,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 2
+      }
+    },
+    "112": {
+      "reformas": 1,
+      "ediciones": 10,
+      "bytes_original": 127,
+      "bytes_vigente": 505,
+      "mutantes": {
+        "total": 5,
+        "rechazados": 5,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "113": {
+      "reformas": 5,
+      "ediciones": 84,
+      "bytes_original": 175,
+      "bytes_vigente": 2779,
+      "mutantes": {
+        "total": 25,
+        "rechazados": 25,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "114": {
+      "reformas": 2,
+      "ediciones": 11,
+      "bytes_original": 100,
+      "bytes_vigente": 992,
+      "mutantes": {
+        "total": 10,
+        "rechazados": 8,
+        "supervivientesEquivalentes": 2,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 2
+      }
+    },
+    "115": {
+      "reformas": 19,
+      "ediciones": 406,
+      "bytes_original": 1648,
+      "bytes_vigente": 12667,
+      "mutantes": {
+        "total": 95,
+        "rechazados": 88,
+        "supervivientesEquivalentes": 7,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 7
+      }
+    },
+    "116": {
+      "reformas": 22,
+      "ediciones": 320,
+      "bytes_original": 190,
+      "bytes_vigente": 22997,
+      "mutantes": {
+        "total": 110,
+        "rechazados": 93,
+        "supervivientesEquivalentes": 17,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 17
+      }
+    },
+    "117": {
+      "reformas": 6,
+      "ediciones": 37,
+      "bytes_original": 1543,
+      "bytes_vigente": 3182,
+      "mutantes": {
+        "total": 30,
+        "rechazados": 25,
+        "supervivientesEquivalentes": 5,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 5
+      }
+    },
+    "118": {
+      "reformas": 0,
+      "ediciones": 0,
+      "bytes_original": 498,
+      "bytes_vigente": 498,
+      "mutantes": {
+        "total": 0,
+        "rechazados": 0,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "119": {
+      "reformas": 4,
+      "ediciones": 43,
+      "bytes_original": 377,
+      "bytes_vigente": 1365,
+      "mutantes": {
+        "total": 20,
+        "rechazados": 19,
+        "supervivientesEquivalentes": 1,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 1
+      }
+    },
+    "120": {
+      "reformas": 1,
+      "ediciones": 3,
+      "bytes_original": 108,
+      "bytes_vigente": 144,
+      "mutantes": {
+        "total": 5,
+        "rechazados": 5,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "121": {
+      "reformas": 1,
+      "ediciones": 28,
+      "bytes_original": 1297,
+      "bytes_vigente": 1358,
+      "mutantes": {
+        "total": 5,
+        "rechazados": 5,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "122": {
+      "reformas": 21,
+      "ediciones": 1292,
+      "bytes_original": 318,
+      "bytes_vigente": 23738,
+      "mutantes": {
+        "total": 105,
+        "rechazados": 92,
+        "supervivientesEquivalentes": 13,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 13
+      }
+    },
+    "123": {
+      "reformas": 36,
+      "ediciones": 922,
+      "bytes_original": 11087,
+      "bytes_vigente": 31858,
+      "mutantes": {
+        "total": 180,
+        "rechazados": 163,
+        "supervivientesEquivalentes": 17,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 17
+      }
+    },
+    "124": {
+      "reformas": 1,
+      "ediciones": 2,
+      "bytes_original": 156,
+      "bytes_vigente": 229,
+      "mutantes": {
+        "total": 5,
+        "rechazados": 5,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "125": {
+      "reformas": 1,
+      "ediciones": 3,
+      "bytes_original": 245,
+      "bytes_vigente": 257,
+      "mutantes": {
+        "total": 5,
+        "rechazados": 5,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "126": {
+      "reformas": 0,
+      "ediciones": 0,
+      "bytes_original": 120,
+      "bytes_vigente": 120,
+      "mutantes": {
+        "total": 0,
+        "rechazados": 0,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "127": {
+      "reformas": 5,
+      "ediciones": 74,
+      "bytes_original": 461,
+      "bytes_vigente": 4232,
+      "mutantes": {
+        "total": 25,
+        "rechazados": 24,
+        "supervivientesEquivalentes": 1,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 1
+      }
+    },
+    "128": {
+      "reformas": 0,
+      "ediciones": 0,
+      "bytes_original": 183,
+      "bytes_vigente": 183,
+      "mutantes": {
+        "total": 0,
+        "rechazados": 0,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "129": {
+      "reformas": 1,
+      "ediciones": 8,
+      "bytes_original": 425,
+      "bytes_vigente": 443,
+      "mutantes": {
+        "total": 5,
+        "rechazados": 5,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "130": {
+      "reformas": 2,
+      "ediciones": 88,
+      "bytes_original": 4557,
+      "bytes_vigente": 2914,
+      "mutantes": {
+        "total": 10,
+        "rechazados": 9,
+        "supervivientesEquivalentes": 1,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 1
+      }
+    },
+    "131": {
+      "reformas": 3,
+      "ediciones": 12,
+      "bytes_original": 533,
+      "bytes_vigente": 1053,
+      "mutantes": {
+        "total": 15,
+        "rechazados": 15,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "132": {
+      "reformas": 0,
+      "ediciones": 0,
+      "bytes_original": 476,
+      "bytes_vigente": 476,
+      "mutantes": {
+        "total": 0,
+        "rechazados": 0,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "133": {
+      "reformas": 2,
+      "ediciones": 14,
+      "bytes_original": 425,
+      "bytes_vigente": 488,
+      "mutantes": {
+        "total": 10,
+        "rechazados": 9,
+        "supervivientesEquivalentes": 1,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 1
+      }
+    },
+    "134": {
+      "reformas": 6,
+      "ediciones": 76,
+      "bytes_original": 251,
+      "bytes_vigente": 4302,
+      "mutantes": {
+        "total": 30,
+        "rechazados": 29,
+        "supervivientesEquivalentes": 1,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 1
+      }
+    },
+    "135": {
+      "reformas": 2,
+      "ediciones": 4,
+      "bytes_original": 507,
+      "bytes_vigente": 571,
+      "mutantes": {
+        "total": 10,
+        "rechazados": 9,
+        "supervivientesEquivalentes": 1,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 1
+      }
+    },
+    "136": {
+      "reformas": 0,
+      "ediciones": 0,
+      "bytes_original": 525,
+      "bytes_vigente": 525,
+      "mutantes": {
+        "total": 0,
+        "rechazados": 0,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "T1": {
+      "reformas": 0,
+      "ediciones": 0,
+      "bytes_original": 1106,
+      "bytes_vigente": 1106,
+      "mutantes": {
+        "total": 0,
+        "rechazados": 0,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "T2": {
+      "reformas": 0,
+      "ediciones": 0,
+      "bytes_original": 498,
+      "bytes_vigente": 498,
+      "mutantes": {
+        "total": 0,
+        "rechazados": 0,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "T3": {
+      "reformas": 0,
+      "ediciones": 0,
+      "bytes_original": 223,
+      "bytes_vigente": 223,
+      "mutantes": {
+        "total": 0,
+        "rechazados": 0,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "T4": {
+      "reformas": 0,
+      "ediciones": 0,
+      "bytes_original": 227,
+      "bytes_vigente": 227,
+      "mutantes": {
+        "total": 0,
+        "rechazados": 0,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "T5": {
+      "reformas": 0,
+      "ediciones": 0,
+      "bytes_original": 438,
+      "bytes_vigente": 438,
+      "mutantes": {
+        "total": 0,
+        "rechazados": 0,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "T6": {
+      "reformas": 0,
+      "ediciones": 0,
+      "bytes_original": 1086,
+      "bytes_vigente": 1086,
+      "mutantes": {
+        "total": 0,
+        "rechazados": 0,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "T7": {
+      "reformas": 0,
+      "ediciones": 0,
+      "bytes_original": 316,
+      "bytes_vigente": 316,
+      "mutantes": {
+        "total": 0,
+        "rechazados": 0,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "T8": {
+      "reformas": 0,
+      "ediciones": 0,
+      "bytes_original": 147,
+      "bytes_vigente": 147,
+      "mutantes": {
+        "total": 0,
+        "rechazados": 0,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "T9": {
+      "reformas": 0,
+      "ediciones": 0,
+      "bytes_original": 258,
+      "bytes_vigente": 258,
+      "mutantes": {
+        "total": 0,
+        "rechazados": 0,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "T10": {
+      "reformas": 0,
+      "ediciones": 0,
+      "bytes_original": 370,
+      "bytes_vigente": 370,
+      "mutantes": {
+        "total": 0,
+        "rechazados": 0,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "T11": {
+      "reformas": 0,
+      "ediciones": 0,
+      "bytes_original": 224,
+      "bytes_vigente": 224,
+      "mutantes": {
+        "total": 0,
+        "rechazados": 0,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "T12": {
+      "reformas": 0,
+      "ediciones": 0,
+      "bytes_original": 362,
+      "bytes_vigente": 362,
+      "mutantes": {
+        "total": 0,
+        "rechazados": 0,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "T13": {
+      "reformas": 0,
+      "ediciones": 0,
+      "bytes_original": 208,
+      "bytes_vigente": 208,
+      "mutantes": {
+        "total": 0,
+        "rechazados": 0,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "T14": {
+      "reformas": 1,
+      "ediciones": 5,
+      "bytes_original": 100,
+      "bytes_vigente": 54,
+      "mutantes": {
+        "total": 5,
+        "rechazados": 5,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "T15": {
+      "reformas": 0,
+      "ediciones": 0,
+      "bytes_original": 295,
+      "bytes_vigente": 295,
+      "mutantes": {
+        "total": 0,
+        "rechazados": 0,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "T16": {
+      "reformas": 0,
+      "ediciones": 0,
+      "bytes_original": 461,
+      "bytes_vigente": 461,
+      "mutantes": {
+        "total": 0,
+        "rechazados": 0,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "T17": {
+      "reformas": 2,
+      "ediciones": 15,
+      "bytes_original": 186,
+      "bytes_vigente": 197,
+      "mutantes": {
+        "total": 10,
+        "rechazados": 10,
+        "supervivientesEquivalentes": 0,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 0
+      }
+    },
+    "T18": {
+      "reformas": 2,
+      "ediciones": 4,
+      "bytes_original": 186,
+      "bytes_vigente": 22,
+      "mutantes": {
+        "total": 10,
+        "rechazados": 9,
+        "supervivientesEquivalentes": 1,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 1
+      }
+    },
+    "T19": {
+      "reformas": 1,
+      "ediciones": 1,
+      "bytes_original": 213,
+      "bytes_vigente": 14,
+      "mutantes": {
+        "total": 5,
+        "rechazados": 3,
+        "supervivientesEquivalentes": 2,
+        "supervivientesNoEquivalentes": 0,
+        "equivalentes": 2
+      }
+    }
+  }
+}
