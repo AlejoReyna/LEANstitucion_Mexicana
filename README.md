@@ -1,6 +1,8 @@
 <div align="center">
 
-# 🇲🇽 LEANstitución Mexicana
+<img src="assets/lean.png" alt="LEANstitución Mexicana" width="260">
+
+# LEANstitución Mexicana
 
 ### La Constitución Política de los Estados Unidos Mexicanos, compilada.
 ### Con warnings.
