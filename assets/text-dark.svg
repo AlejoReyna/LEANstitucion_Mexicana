@@ -1,60 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 370" width="840" height="370" role="img" aria-label="Share of the CPEUM's words that are spent, and reform transitory words by presidential term" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 370" width="840" height="370" role="img" aria-label="Proporción de palabras gastadas de la CPEUM y palabras de transitorios de reforma por sexenio" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
   <defs><pattern id="rayas" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#656c76"/><rect width="2.5" height="6" fill="#3d444d"/></pattern><clipPath id="barra"><rect x="0" y="30" width="840" height="28" rx="5"/></clipPath></defs>
-  <text x="0" y="16" font-size="15" font-weight="600" fill="#f0f6fc">All 130,225 words of the CPEUM, by status</text>
+  <text x="0" y="16" font-size="15" font-weight="600" fill="#f0f6fc">Las 130,225 palabras de la CPEUM, por estado</text>
   <g clip-path="url(#barra)">
-    <rect x="0.0" y="30" width="493.6" height="28" fill="#656c76"><title>Articles in force: 76,755 words (58.9%)</title></rect>
-    <rect x="495.1" y="30" width="12.4" height="28" fill="#ff6a69"><title>Articles, spent: 2,155 words (1.7%)</title></rect>
-    <rect x="509.0" y="30" width="85.0" height="28" fill="url(#rayas)"><title>Transitories in force: 13,403 words (10.3%)</title></rect>
-    <rect x="595.5" y="30" width="243.0" height="28" fill="#f0883e"><title>Transitories, spent: 37,912 words (29.1%)</title></rect>
+    <rect x="0.0" y="30" width="493.6" height="28" fill="#656c76"><title>Artículos vigentes: 76,755 palabras (58.9%)</title></rect>
+    <rect x="495.1" y="30" width="12.4" height="28" fill="#ff6a69"><title>Artículos gastados: 2,155 palabras (1.7%)</title></rect>
+    <rect x="509.0" y="30" width="85.0" height="28" fill="url(#rayas)"><title>Transitorios vigentes: 13,403 palabras (10.3%)</title></rect>
+    <rect x="595.5" y="30" width="243.0" height="28" fill="#f0883e"><title>Transitorios gastados: 37,912 palabras (29.1%)</title></rect>
   </g>
   <rect x="0" y="70" width="10" height="10" rx="2" fill="#656c76"/>
-  <text x="16" y="79" font-size="13" fill="#f0f6fc">Articles in force</text>
-  <text x="16" y="97" font-size="13" fill="#9198a1">58.9% · 76,755 words</text>
+  <text x="16" y="79" font-size="13" fill="#f0f6fc">Artículos vigentes</text>
+  <text x="16" y="97" font-size="13" fill="#9198a1">58.9% · 76,755 palabras</text>
   <rect x="210" y="70" width="10" height="10" rx="2" fill="#ff6a69"/>
-  <text x="226" y="79" font-size="13" fill="#f0f6fc">Articles, spent</text>
-  <text x="226" y="97" font-size="13" fill="#9198a1">1.7% · 2,155 words</text>
+  <text x="226" y="79" font-size="13" fill="#f0f6fc">Artículos gastados</text>
+  <text x="226" y="97" font-size="13" fill="#9198a1">1.7% · 2,155 palabras</text>
   <rect x="420" y="70" width="10" height="10" rx="2" fill="url(#rayas)"/>
-  <text x="436" y="79" font-size="13" fill="#f0f6fc">Transitories in force</text>
-  <text x="436" y="97" font-size="13" fill="#9198a1">10.3% · 13,403 words</text>
+  <text x="436" y="79" font-size="13" fill="#f0f6fc">Transitorios vigentes</text>
+  <text x="436" y="97" font-size="13" fill="#9198a1">10.3% · 13,403 palabras</text>
   <rect x="630" y="70" width="10" height="10" rx="2" fill="#f0883e"/>
-  <text x="646" y="79" font-size="13" fill="#f0f6fc">Transitories, spent</text>
-  <text x="646" y="97" font-size="13" fill="#9198a1">29.1% · 37,912 words</text>
-  <text x="0" y="138" font-size="15" font-weight="600" fill="#f0f6fc">Reform transitories, by the term that published them</text>
+  <text x="646" y="79" font-size="13" fill="#f0f6fc">Transitorios gastados</text>
+  <text x="646" y="97" font-size="13" fill="#9198a1">29.1% · 37,912 palabras</text>
+  <text x="0" y="138" font-size="15" font-weight="600" fill="#f0f6fc">Transitorios de reforma, por el sexenio que los publicó</text>
   <text x="0" y="163" font-size="13" fill="#f0f6fc">Salinas</text>
   <text x="96" y="163" font-size="12" fill="#9198a1">1988–94</text>
-  <rect x="176" y="151" width="17.5" height="16" rx="3" fill="#f0883e"><title>Salinas: 1,020 words spent</title></rect>
-  <rect x="195.0" y="151" width="1.0" height="16" rx="3" fill="url(#rayas)"><title>Salinas: 21 words in force</title></rect>
-  <text x="203.8" y="163" font-size="12" fill="#9198a1">1,041 · 98.0% spent · 6 decrees</text>
+  <rect x="176" y="151" width="17.5" height="16" rx="3" fill="#f0883e"><title>Salinas: 1,020 palabras gastadas</title></rect>
+  <rect x="195.0" y="151" width="1.0" height="16" rx="3" fill="url(#rayas)"><title>Salinas: 21 palabras vigentes</title></rect>
+  <text x="203.8" y="163" font-size="12" fill="#9198a1">1,041 · 98.0% gastado · 6 decretos</text>
   <text x="0" y="191" font-size="13" fill="#f0f6fc">Zedillo</text>
   <text x="96" y="191" font-size="12" fill="#9198a1">1994–2000</text>
-  <rect x="176" y="179" width="64.1" height="16" rx="3" fill="#f0883e"><title>Zedillo: 3,743 words spent</title></rect>
-  <rect x="241.6" y="179" width="3.5" height="16" rx="3" fill="url(#rayas)"><title>Zedillo: 203 words in force</title></rect>
-  <text x="253.6" y="191" font-size="12" fill="#9198a1">3,946 · 94.9% spent · 18 decrees</text>
+  <rect x="176" y="179" width="64.1" height="16" rx="3" fill="#f0883e"><title>Zedillo: 3,743 palabras gastadas</title></rect>
+  <rect x="241.6" y="179" width="3.5" height="16" rx="3" fill="url(#rayas)"><title>Zedillo: 203 palabras vigentes</title></rect>
+  <text x="253.6" y="191" font-size="12" fill="#9198a1">3,946 · 94.9% gastado · 18 decretos</text>
   <text x="0" y="219" font-size="13" fill="#f0f6fc">Fox</text>
   <text x="96" y="219" font-size="12" fill="#9198a1">2000–06</text>
-  <rect x="176" y="207" width="25.6" height="16" rx="3" fill="#f0883e"><title>Fox: 1,494 words spent</title></rect>
-  <rect x="203.1" y="207" width="5.2" height="16" rx="3" fill="url(#rayas)"><title>Fox: 305 words in force</title></rect>
-  <text x="216.8" y="219" font-size="12" fill="#9198a1">1,799 · 83.0% spent · 17 decrees</text>
+  <rect x="176" y="207" width="25.6" height="16" rx="3" fill="#f0883e"><title>Fox: 1,494 palabras gastadas</title></rect>
+  <rect x="203.1" y="207" width="5.2" height="16" rx="3" fill="url(#rayas)"><title>Fox: 305 palabras vigentes</title></rect>
+  <text x="216.8" y="219" font-size="12" fill="#9198a1">1,799 · 83.0% gastado · 17 decretos</text>
   <text x="0" y="247" font-size="13" fill="#f0f6fc">Calderón</text>
   <text x="96" y="247" font-size="12" fill="#9198a1">2006–12</text>
-  <rect x="176" y="235" width="70.6" height="16" rx="3" fill="#f0883e"><title>Calderón: 4,125 words spent</title></rect>
-  <rect x="248.1" y="235" width="3.7" height="16" rx="3" fill="url(#rayas)"><title>Calderón: 219 words in force</title></rect>
-  <text x="260.4" y="247" font-size="12" fill="#9198a1">4,344 · 95.0% spent · 38 decrees</text>
+  <rect x="176" y="235" width="70.6" height="16" rx="3" fill="#f0883e"><title>Calderón: 4,125 palabras gastadas</title></rect>
+  <rect x="248.1" y="235" width="3.7" height="16" rx="3" fill="url(#rayas)"><title>Calderón: 219 palabras vigentes</title></rect>
+  <text x="260.4" y="247" font-size="12" fill="#9198a1">4,344 · 95.0% gastado · 38 decretos</text>
   <text x="0" y="275" font-size="13" fill="#f0f6fc">Peña Nieto</text>
   <text x="96" y="275" font-size="12" fill="#9198a1">2012–18</text>
-  <rect x="176" y="263" width="317.9" height="16" rx="3" fill="#f0883e"><title>Peña Nieto: 18,570 words spent</title></rect>
-  <rect x="495.4" y="263" width="86.1" height="16" rx="3" fill="url(#rayas)"><title>Peña Nieto: 5,026 words in force</title></rect>
-  <text x="590.0" y="275" font-size="12" fill="#9198a1">23,596 · 78.7% spent · 28 decrees</text>
+  <rect x="176" y="263" width="317.9" height="16" rx="3" fill="#f0883e"><title>Peña Nieto: 18,570 palabras gastadas</title></rect>
+  <rect x="495.4" y="263" width="86.1" height="16" rx="3" fill="url(#rayas)"><title>Peña Nieto: 5,026 palabras vigentes</title></rect>
+  <text x="590.0" y="275" font-size="12" fill="#9198a1">23,596 · 78.7% gastado · 28 decretos</text>
   <text x="0" y="303" font-size="13" fill="#f0f6fc">López Obrador</text>
   <text x="96" y="303" font-size="12" fill="#9198a1">2018–24</text>
-  <rect x="176" y="291" width="103.7" height="16" rx="3" fill="#f0883e"><title>López Obrador: 6,056 words spent</title></rect>
-  <rect x="281.2" y="291" width="89.9" height="16" rx="3" fill="url(#rayas)"><title>López Obrador: 5,249 words in force</title></rect>
-  <text x="379.6" y="303" font-size="12" fill="#9198a1">11,305 · 53.6% spent · 27 decrees</text>
+  <rect x="176" y="291" width="103.7" height="16" rx="3" fill="#f0883e"><title>López Obrador: 6,056 palabras gastadas</title></rect>
+  <rect x="281.2" y="291" width="89.9" height="16" rx="3" fill="url(#rayas)"><title>López Obrador: 5,249 palabras vigentes</title></rect>
+  <text x="379.6" y="303" font-size="12" fill="#9198a1">11,305 · 53.6% gastado · 27 decretos</text>
   <text x="0" y="331" font-size="13" fill="#f0f6fc">Sheinbaum</text>
   <text x="96" y="331" font-size="12" fill="#9198a1">2024–</text>
-  <rect x="176" y="319" width="49.7" height="16" rx="3" fill="#f0883e"><title>Sheinbaum: 2,904 words spent</title></rect>
-  <rect x="227.2" y="319" width="40.7" height="16" rx="3" fill="url(#rayas)"><title>Sheinbaum: 2,380 words in force</title></rect>
-  <text x="276.5" y="331" font-size="12" fill="#9198a1">5,284 · 55.0% spent · 25 decrees</text>
+  <rect x="176" y="319" width="49.7" height="16" rx="3" fill="#f0883e"><title>Sheinbaum: 2,904 palabras gastadas</title></rect>
+  <rect x="227.2" y="319" width="40.7" height="16" rx="3" fill="url(#rayas)"><title>Sheinbaum: 2,380 palabras vigentes</title></rect>
+  <text x="276.5" y="331" font-size="12" fill="#9198a1">5,284 · 55.0% gastado · 25 decretos</text>
   <line x1="175.5" y1="146" x2="175.5" y2="340" stroke="#3d444d"/>
-  <text x="0" y="362" font-size="12" fill="#9198a1">Source: CPEUM, Cámara de Diputados, DOF 07-10-2026. The PDF carries reform transitories from 1993 on.</text>
+  <text x="0" y="362" font-size="12" fill="#9198a1">Fuente: CPEUM, Cámara de Diputados, DOF 07-10-2026. El PDF trae los transitorios de reforma de 1993 en adelante.</text>
 </svg>

@@ -86,10 +86,10 @@ def tiles(d: dict, c: dict) -> str:
     total = d["art_total"] + d["tr_total"]
     spent = d["art_muertas"] + d["tr_gastado"]
     fichas = [
-        (pct(spent, total), "of the text is spent:", "it regulates the past"),
-        ("94 ⟂ 97", "a contradiction", "proved by the kernel"),
-        (n(d["tr_n"]), "reform transitories,", f"{pct(d['tr_gastado'], d['tr_total'])} of them spent"),
-        (str(d["sic"]), "typos marked (sic)", "in the official text"),
+        (pct(spent, total), "del texto está gastado:", "regula el pasado"),
+        ("94 ⟂ 97", "una contradicción", "demostrada por el kernel"),
+        (n(d["tr_n"]), "transitorios de reforma,", f"{pct(d['tr_gastado'], d['tr_total'])} gastados"),
+        (str(d["sic"]), "erratas marcadas (sic)", "en el texto oficial"),
     ]
     out, w, gap = [], 200, 13
     for i, (num, l1, l2) in enumerate(fichas):
@@ -108,23 +108,23 @@ def tiles(d: dict, c: dict) -> str:
 def barras(d: dict, c: dict) -> str:
     total = d["art_total"] + d["tr_total"]
     capas = [
-        ("Articles in force", d["art_total"] - d["art_muertas"], c["vigente"]),
-        ("Articles, spent", d["art_muertas"], c["art"]),
-        ("Transitories in force", d["tr_total"] - d["tr_gastado"], "url(#rayas)"),
-        ("Transitories, spent", d["tr_gastado"], c["trans"]),
+        ("Artículos vigentes", d["art_total"] - d["art_muertas"], c["vigente"]),
+        ("Artículos gastados", d["art_muertas"], c["art"]),
+        ("Transitorios vigentes", d["tr_total"] - d["tr_gastado"], "url(#rayas)"),
+        ("Transitorios gastados", d["tr_gastado"], c["trans"]),
     ]
     out = [
         f'  <defs><pattern id="rayas" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
         f'<rect width="6" height="6" fill="{c["vigente"]}"/><rect width="2.5" height="6" fill="{c["borde"]}"/></pattern>'
         f'<clipPath id="barra"><rect x="0" y="30" width="840" height="28" rx="5"/></clipPath></defs>',
-        f'  <text x="0" y="16" font-size="15" font-weight="600" fill="{c["texto"]}">All {n(total)} words of the CPEUM, by status</text>',
+        f'  <text x="0" y="16" font-size="15" font-weight="600" fill="{c["texto"]}">Las {n(total)} palabras de la CPEUM, por estado</text>',
         '  <g clip-path="url(#barra)">',
     ]
     x = 0.0
     for nombre, v, color in capas:
         w = 840 * v / total
         out.append(f'    <rect x="{x:.1f}" y="30" width="{max(w - 1.5, 0):.1f}" height="28" fill="{color}">'
-                   f'<title>{nombre}: {n(v)} words ({pct(v, total)})</title></rect>')
+                   f'<title>{nombre}: {n(v)} palabras ({pct(v, total)})</title></rect>')
         x += w
     out.append("  </g>")
     for i, (nombre, v, color) in enumerate(capas):
@@ -132,14 +132,14 @@ def barras(d: dict, c: dict) -> str:
         out += [
             f'  <rect x="{lx}" y="70" width="10" height="10" rx="2" fill="{color}"/>',
             f'  <text x="{lx + 16}" y="79" font-size="13" fill="{c["texto"]}">{nombre}</text>',
-            f'  <text x="{lx + 16}" y="97" font-size="13" fill="{c["tenue"]}">{pct(v, total)} · {n(v)} words</text>',
+            f'  <text x="{lx + 16}" y="97" font-size="13" fill="{c["tenue"]}">{pct(v, total)} · {n(v)} palabras</text>',
         ]
     # Segunda gráfica: palabras de transitorios por sexenio en que se publicó el decreto.
     y0, alto_fila = 150, 28
     maximo = max(s["gastado"] + s["vigente"] for s in d["sexenios"])
     escala = 404 / maximo
     out.append(f'  <text x="0" y="{y0 - 12}" font-size="15" font-weight="600" fill="{c["texto"]}">'
-               f'Reform transitories, by the term that published them</text>')
+               f'Transitorios de reforma, por el sexenio que los publicó</text>')
     for k, s in enumerate(d["sexenios"]):
         y = y0 + k * alto_fila
         wg, wv = s["gastado"] * escala, s["vigente"] * escala
@@ -148,19 +148,19 @@ def barras(d: dict, c: dict) -> str:
             f'  <text x="0" y="{y + 13}" font-size="13" fill="{c["texto"]}">{s["nombre"]}</text>',
             f'  <text x="96" y="{y + 13}" font-size="12" fill="{c["tenue"]}">{s["anios"]}</text>',
             f'  <rect x="176" y="{y + 1}" width="{max(wg, 1):.1f}" height="16" rx="3" fill="{c["trans"]}">'
-            f'<title>{s["nombre"]}: {n(s["gastado"])} words spent</title></rect>',
+            f'<title>{s["nombre"]}: {n(s["gastado"])} palabras gastadas</title></rect>',
             f'  <rect x="{176 + wg + 1.5:.1f}" y="{y + 1}" width="{max(wv, 1):.1f}" height="16" rx="3" fill="url(#rayas)">'
-            f'<title>{s["nombre"]}: {n(s["vigente"])} words in force</title></rect>',
+            f'<title>{s["nombre"]}: {n(s["vigente"])} palabras vigentes</title></rect>',
             f'  <text x="{176 + wg + wv + 10:.1f}" y="{y + 13}" font-size="12" fill="{c["tenue"]}">'
-            f'{n(tot)} · {pct(s["gastado"], tot) if tot else "—"} spent · {s["decretos"]} decrees</text>',
+            f'{n(tot)} · {pct(s["gastado"], tot) if tot else "—"} gastado · {s["decretos"]} decretos</text>',
         ]
     ultimo = y0 + len(d["sexenios"]) * alto_fila
     out += [
         f'  <line x1="175.5" y1="{y0 - 4}" x2="175.5" y2="{ultimo - 6}" stroke="{c["borde"]}"/>',
-        f'  <text x="0" y="{ultimo + 16}" font-size="12" fill="{c["tenue"]}">Source: CPEUM, Cámara de Diputados, '
-        f'DOF 07-10-2026. The PDF carries reform transitories from 1993 on.</text>',
+        f'  <text x="0" y="{ultimo + 16}" font-size="12" fill="{c["tenue"]}">Fuente: CPEUM, Cámara de Diputados, '
+        f'DOF 07-10-2026. El PDF trae los transitorios de reforma de 1993 en adelante.</text>',
     ]
-    return svg(840, ultimo + 24, "Share of the CPEUM's words that are spent, and reform transitory words by presidential term", out)
+    return svg(840, ultimo + 24, "Proporción de palabras gastadas de la CPEUM y palabras de transitorios de reforma por sexenio", out)
 
 
 def main() -> None:
