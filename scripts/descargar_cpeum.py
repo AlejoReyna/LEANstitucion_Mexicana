@@ -32,7 +32,12 @@ FUENTES = {
 AGENTE = "LEANstitucion-Mexicana/0.1 (+investigacion academica; texto de dominio publico)"
 
 
-def bajar(url: str, destino, intentos: int = 3) -> None:
+# Código de salida cuando el servidor no responde (EX_TEMPFAIL de sysexits.h):
+# el CI lo distingue de un fallo real y sólo emite una advertencia.
+SIN_RED = 75
+
+
+def bajar(url: str, destino, intentos: int = 4) -> None:
     for i in range(intentos):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": AGENTE})
@@ -41,8 +46,9 @@ def bajar(url: str, destino, intentos: int = 3) -> None:
             return
         except Exception as e:  # noqa: BLE001 — reintentamos cualquier fallo de red
             print(f"  intento {i + 1} falló: {e}", file=sys.stderr)
-            time.sleep(2 * (i + 1))
-    raise SystemExit(f"No se pudo descargar {url}")
+            time.sleep(10 * (i + 1))
+    print(f"No se pudo descargar {url}", file=sys.stderr)
+    sys.exit(SIN_RED)
 
 
 def main() -> None:

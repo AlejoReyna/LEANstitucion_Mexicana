@@ -5,6 +5,7 @@ on:
   pull_request:
   schedule:
     - cron: "0 12 * * 1"   # cada lunes: ¿hubo reforma nueva?
+  workflow_dispatch:
 
 jobs:
   lean:
@@ -20,6 +21,7 @@ jobs:
 
   datos:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -27,6 +29,15 @@ jobs:
       - run: pip install -r requirements.txt
       - name: ¿Cambió el texto vigente?
         run: |
-          python3 scripts/descargar_cpeum.py --solo-pdf
+          # Si diputados.gob.mx no responde (código 75) no es culpa del repo:
+          # se avisa y se omite la verificación. Cualquier otro fallo sí rompe el CI.
+          python3 scripts/descargar_cpeum.py --solo-pdf || {
+            rc=$?
+            if [ "$rc" -eq 75 ]; then
+              echo "::warning title=Fuente no disponible::diputados.gob.mx no respondió; no se verificó el texto vigente."
+              exit 0
+            fi
+            exit "$rc"
+          }
           python3 scripts/extraer_texto.py data/raw/*/CPEUM.pdf
           python3 scripts/verificar_fragmentos.py
